@@ -1,8 +1,9 @@
 import Image from "next/image";
-import React,{useState} from "react";
+import React,{useState,useEffect} from "react";
 export default function ProfileSection() {
-  const pages = [1, 2,3,4,5,6];
+  const pages = [1, 2,3,4,5,6,7,8,9,10];
   const [flip,setFlip] = useState(0);
+  const [loading,setLoading]=useState(true);
   const flipPlusPage = ()=>{ 
     if (flip < pages.length) {
        setFlip(prev => prev + 1);
@@ -15,21 +16,42 @@ export default function ProfileSection() {
     }
       console.log('page no is =>',flip);
   }
+  useEffect(()=>{
+    setLoading(false);
+  },[]);
+  if(loading){
+    return (
+      <>
+        <section className="profile mb-10">
+          <div className="container text-center">
+            <h6>Loading...</h6>
+          </div>
+        </section>
+      </>
+    )
+  }
+
   return (
     <>
       <section className="profile mb-10">
-         <div className="container">
+         <div className="container pr">
+          <div className="sec-title text-center">
+            <div className="sec-title__top justify-content-center">
+              <span className="line-left"></span>
+              <h6 className="sec-title__tagline bw-split-in-right">About Us</h6>
+              <span className=""></span>
+              </div>
+              <h3 className="sec-title__title bw-split-in-left">Visionaries behind MBK</h3>
+          </div>
              <div className="cover">
               <div className="book">
                 <label className="book__page book__page--1" onClick={()=>{flipMinusPage()}}>
                   <img src="/images/profile/01(565x800).jpg" alt="" />
                 </label>
 
-                <label  className={ `book__page book__page--4 logo_watermark_r`} onClick={()=>{flipPlusPage()}}>
-                  <div className="page__content ptx">
-                      <h2 className="text-1">Last Page</h2>
-                        
-                        
+                <label  className={ `book__page book__page--4 th-bg`} onClick={()=>{flipPlusPage()}}>
+                  <div className="page__content-1  ptx df-c">
+                      <h2 className="text-white w-100 text-center">The End</h2>
                     {/* <div className="page__number">3</div> */}
                   </div>
                 </label>
@@ -319,7 +341,7 @@ to redefine the meaning of growth - one divine creation at a time.
                         </div>
                       </div>
                       <div className="d-flex pt-2 abt-footer">
-                        <div className=" fc">
+                        <div className="fc">
                           <img src="/images/profile/small_icon_2.png" alt="mbk" />
                           <h6>Guided by blessings.</h6>
                         </div>
@@ -424,7 +446,148 @@ to redefine the meaning of growth - one divine creation at a time.
                       </div>
                     </div>
                   </div>
-                  <div className="book__page-back logo_watermark_l">
+
+                 
+                <div className="book__page-back logo_watermark_l">
+                    <div className="page__content brd-l">
+                        <div className="row">
+                          <div className="col-lg-5 z-9">
+                              <Image className="img-b" src={'/images/profile/akshay.jpg'} width={350} height={900} alt="Akshay Khatana" />
+                          </div>
+                          <div className="col-lg-7 pr">
+                              <div className="name-h">
+                                <span className="name">Akshay Khatana</span>
+                                <span className="title">Managing Director</span>
+                              </div>
+                              <p className="abt-txt nt ftl-12 ">
+                                <b>Mr. Akshay Khatana</b> brings youthful energy, modern
+                                design sensibility, and strategic foresight to MBK’s
+                                leadership. A new-age thinker with a deep
+                                understanding of the evolving real estate landscape,
+                                he combines innovation with practicality to redefine
+                                how luxury living is envisioned and experienced. With
+                                a strong background in real estate land development,
+                                investment, and business strategy, Mr. Khatana has
+                                been instrumental in identifying high-potential
+                                opportunities and aligning them with 
+                              </p>
+                          </div>
+                          <div className="col-lg-12">
+                            <p  className="abt-txt exp ftl-12 text-justify">
+                               MBK’s long-term vision for sustainable and transformative growth. His
+                                entrepreneurial mindset and creative foresight have
+                                enabled MBK to expand its horizons and adapt to the
+                                changing aspirations of modern buyers. He believes
+                                that true luxury lies in a balance of design excellence,
+                                functionality, and emotional connection. This
+                                philosophy is reflected in every MBK project — where
+                                contemporary architecture meets cultural depth, 
+                                and where aesthetics are seamlessly integrated with comfort, technology, and
+                                sustainability. His leadership ensures that MBK is not only a brand that builds
+                                properties but one that crafts experiences and legacies. Mr. Khatana’s approach to
+                                leadership is collaborative, transparent, and driven by innovation. He continuously
+                                encourages his teams to challenge convention, think creatively, and push
+                                boundaries — resulting in developments that stand out for their originality and
+                                enduring value. His ability to combine global design trends with Indian sensibilities
+                                has become a hallmark of MBK’s architectural identity. Each project developed
+                                under his guidance reflects an attention to detail that prioritizes the human
+                                experience, offering spaces that inspire pride, harmony, and belonging. Under his
+                                visionary leadership, MBK continues to strengthen its position as a new-generation
+                                developer that embodies both luxury and purpose. He emphasizes the importance
+                                of environmentally responsible design, integrating green technologies, waterpositive systems, and nature-driven planning into every project. His focus on
+                                sustainability ensures that MBK’s developments not only elevate lifestyles but also
+                                contribute positively to communities and the environment. Mr. Khatana’s forwardthinking approach has redefined MBK’s core philosophy — that real estate is not
+                                merely about construction, but about creating spaces that tell stories, nurture wellbeing, and inspire connection. His deep understanding of consumer aspirations
+                                enables MBK to anticipate future trends, ensuring that every development remains
+                                timeless and relevant for generations. Through his leadership, MBK has become
+                                synonymous with innovation, trust, and transformative growth. Each project under
+                                his direction sets new benchmarks in luxury, design innovation, and sustainability,
+                                reaffirming MBK’s commitment to excellence. He envisions MBK as a global brand
+                                that reflects India’s progressive spirit while preserving its rich heritage — a company
+                                that builds not just landmarks, but lasting impressions. Driven by his passion,
+                                precision, and progressive mindset, Mr. Akshay Khatana continues to guide MBK
+                                toward a future defined by luxury with purpose, architecture with emotion, and
+                                development with vision — shaping the next chapter of real estate in India through
+                                creativity, responsibility, and innovation.
+
+                            </p>
+                          </div>
+                        </div>
+                    </div>
+                  </div>
+                </label>
+
+                <label className={`book__page book__page--9 ${flip>=6?'page_show':''}`} >
+                  <div className="book__page-front logo_watermark_r">
+                    <div className="page__content brd-r">
+                      <div className="row">
+                        <div className="col-lg-7 pr">
+                              <div className="name-r">
+                                <span className="name-ri">Sachin Sharma</span>
+                                <span className="title-ri">Joint Managing Director</span>
+                              </div>
+                              <p className="abt-txt nt ftl-12 text-justify">
+                               <b>Mr. Sachin Sharma</b> is a seasoned professional
+                                  with a rich and diverse background in real estate
+                                  investment, land development, construction
+                                  management, infrastructure development, and
+                                  operations. With decades of hands-on
+                                  experience and a visionary outlook, he has
+                                  played a pivotal role in transforming ideas into
+                                  architectural realities that stand as testaments to
+                                  precision, sustainability, and excellence. His
+                                  technical expertise and executional discipline
+                                  ensure that every MBK project upholds the
+                                  highest standards of design innovation,
+                                  environmental harmony, and structural integrity.
+                                  Known for his strategic foresight and practical
+                                  insight, Mr. Sharma brings together creativity and
+                                  technical mastery to drive MBK’s mission
+                                  
+                              </p>
+                          </div>
+                        <div className="col-lg-5 z-9">
+                          <Image className="img-b-r" src={'/images/profile/sachin.jpg'} width={350} height={900} alt="Sachin Sharma" />
+                        </div>
+                        <div className="col-lg-12">
+                            <p  className="abt-txt exp_r ftl-12 text-justify">
+                              forward. He believes that true leadership in real
+                              estate goes beyond building structures - it lies in
+                              creating ecosystems that enrich lives, inspire communities, and leave a lasting
+                              legacy. His hands-on approach ensures that every detail, from concept to
+                              completion, reflects perfection and purpose. Guided by his belief in meticulous
+                              planning and flawless execution, he leads teams with clarity, commitment, and
+                              collaboration, ensuring seamless integration between architecture, engineering,
+                              and design aesthetics. Under his leadership, MBK has emerged as a symbol of
+                              trust, quality, and forward-thinking development. Each project under his
+                              supervision is a harmonious blend of modern luxury, functional design, and
+                              sustainable innovation, designed to meet the aspirations of today while
+                              anticipating the needs of tomorrow. He emphasizes the importance of green
+                              architecture, energy efficiency, and community-centric layouts, ensuring that
+                              every MBK creation not only stands the test of time but also contributes positively
+                              to its surroundings. Mr. Sharma’s philosophy aligns deeply with MBK’s promise of
+                              perfection, efficiency, and enduring value. He envisions MBK not just as a
+                              developer of luxury spaces, but as a creator of holistic environments that nurture
+                              well-being, foster social connection, and celebrate architectural excellence. His
+                              approach to leadership is rooted in integrity, discipline, and an unrelenting pursuit
+                              of quality, qualities that have shaped MBK’s identity in the competitive world of
+                              real estate. Under his guidance, MBK continues to set new benchmarks in luxury
+                              real estate, consistently creating spaces that inspire, endure, and elevate
+                              lifestyles. From expansive farm estates and modern residential enclaves to
+                              integrated townships and infrastructure projects, his influence can be seen in
+                              MBK’s growing portfolio of iconic developments. Each creation reflects his
+                              unwavering belief that great design is not just about beauty—it’s about balance,
+                              purpose, and sustainability. Through innovation, dedication, and visionary
+                              leadership, Mr. Sachin Sharma has positioned MBK as a name synonymous with
+                              sophistication, sustainability, and timeless elegance—a brand that transforms
+                              every project into a living experience, every structure into a legacy, and every
+                              vision into reality.
+                            </p>
+                        </div>    
+                      </div>
+                    </div>
+                  </div>
+                   <div className="book__page-back logo_watermark_l">
                     <div className="page__content brd-l">
                         <div className="row">
                           <div className="col-lg-5 z-9">
@@ -433,9 +596,9 @@ to redefine the meaning of growth - one divine creation at a time.
                           <div className="col-lg-7 pr">
                               <div className="name-h">
                                 <span className="name">Amit Kumar Gehlot</span>
-                                <span className="title">Chairman</span>
+                                <span className="title">Mentor</span>
                               </div>
-                              <p className="abt-txt nt ft-12">
+                              <p className="abt-txt nt ft-12 ">
                                 Mr. Amit Kumar Gehlot is widely recognized as one of
                                 the most influential and forward-thinking leaders in
                                 India’s real estate landscape — a visionary whose
@@ -460,7 +623,7 @@ to redefine the meaning of growth - one divine creation at a time.
                               </p>
                           </div>
                           <div className="col-lg-12">
-                            <p  className="abt-txt exp ft-12">
+                            <p  className="abt-txt exp ft-12 text-justify">
                               India
                                 and abroad. He is known as a man of his word —
                                 admired for delivering beyond expectations
@@ -487,23 +650,8 @@ to redefine the meaning of growth - one divine creation at a time.
                         </div>
                     </div>
                   </div>
-                </label>
+                  
 
-                <label className={`book__page book__page--9 ${flip>=6?'page_show':''}`} >
-                  <div className="book__page-front logo_watermark_r">
-                    <div className="page__content df-c">
-                      <div className="row">
-                        <div className="col-lg-12 z-9">
-                           <h2 className="text-1">Page 12</h2>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                  <div className="book__page-back logo_watermark_l">
-                    <div className="page__content">
-                        <h2 className="text-1">Page 13</h2>
-                    </div>
-                  </div>
                 </label>
 
                 <label className={`book__page book__page--10 ${flip>=7?'page_show':''}`} >
@@ -511,24 +659,301 @@ to redefine the meaning of growth - one divine creation at a time.
                     <div className="page__content df-c">
                       <div className="row">
                         <div className="col-lg-12 z-9">
-                           <h2 className="text-1">Page 14</h2>
+                           <div className="award-th">
+                              <span className="text-white z-9 award-txt">70+ Awards with huge media coverage</span>
+                           </div>
+                           <Image className="m-auto" src={'/images/profile/awards.png'} width={450} height={600} alt="awards" />
+                           <Image className="m-auto" src={'/images/profile/awards_logos.png'} width={700} height={300} alt="awards" />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div className="book__page-back logo_watermark_l_v">
+                    <div className="page__content">
+                      <div className="row">
+                        <div className="col-lg-12">
+                            <h3 className="txt-th v-h3">Vision, Mission & Core Values</h3>
+                        </div>
+                        <div className="col-lg-12 pr">
+                          <div className="vision_heading">
+                            <span>
+                              <h6>Vision</h6>
+                            </span>
+                          </div>
+                        </div>
+                        <div className="col-lg-12 pr">
+                            <p className="vis-text">
+                              To be India's most trusted and admired luxury real estate
+                              brand, where divine inspiration meets
+                              world-class innovation.
+                              Our vision is to create landmark destinations that embody
+                              prosperity, balance, and timeless beauty, transforming the
+                              way people live, invest, and experience real estate.
+                            </p>
+                          </div>
+                      </div>
+                      <div className="row">
+                        <div className="col-lg-12 pr">
+                          <div className="vision_heading">
+                            <span>
+                              <h6>Mission</h6>
+                            </span>
+                          </div>
+                        </div>
+                        <div className="col-lg-12 pr">
+                          <p className="vis-text">
+                            At MBK Luxury Real Estate Group, our mission is to blend
+                            spirituality with sophistication, delivering developments that
+                            inspire pride and prosperity.
+                            We strive to craft each project
+                            with precision, integrity, and a deep sense of purpose - turning every square foot into a sanctuary of growth,
+                            harmony, and excellence.
+                          </p>
+                        </div>
+                      </div>
+
+                      <div className="row">
+                        <div className="col-lg-12 pr">
+                          <div className="vision_heading">
+                            <span>
+                              <h6>Core Value</h6>
+                            </span>
+                          </div>
+                        </div>
+                        <div className="col-lg-12 pr">
+                          <p className="vis-text">
+                           <b>Faith and Purpose:</b> Every MBK creation begins with divine
+                            blessings and is guided by a higher purpose that aligns vision
+                            with virtue.
+                          </p>
+                          <p className="vis-text-2">
+                            <b>Integrity and Trust:</b>
+                            We build relationships as strong as the
+                            structures
+                            we create, grounded in honesty, transparency, and
+                            respect.
+                          </p>
+                          <p className="vis-text-2">
+                            <b>Innovation and Excellence:</b>
+                            Continuous evolution drives us to
+                            deliver design brilliance, sustainable practices, and globalquality craftsmanship.
+                          </p>
+                          <p className="vis-text-2">
+                            <b>Prosperity and Growth:</b>          
+                            We believe in creating long-term
+                            value for our clients, partners, and
+                            communities through
+                            ethical and intelligent development. 
+                          </p>
+                          <p className="vis-text-2">
+                            <b>Legacy and Longevity:</b>          
+                            Our projects are more than properties; they are living legacies designed to inspire generations to come.
+                          </p>
+                          <p className="vis-text-2">
+                            <b>MBK Luxury Real Estate Group:</b>          
+                             Building a Future Blessed by Faith, Strengthened by Vision, and Defined by Excellence.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </label>
+                <label className={`book__page book__page--11 ${flip>=8?'page_show':''}`} >
+                  <div className="book__page-front logo_watermark_r_v">
+                    <div className="page__content no-content"></div>
+                  </div>
+                  <div className="book__page-back bv_watermark_l">
+                    <div className="page__content">
+                        <div className="box-1">
+                            <h6>Hospitality</h6>
+                            <p className="box-p">Blending world-class service with contemporary design. We
+                                  redefine hospitality through
+                                  innovation, comfort, and
+                                  personalized experiences</p>
+                        </div>
+                        <div className="box-2">
+                            <h6>Lands</h6>
+                            <p className="box-p">
+                                Own a piece of earth where
+                                dreams take root. Land gives
+                                you space to build, breathe, and
+                                belong.
+                            </p>
+                        </div>
+                        <div className="last-box">
+                          <h5 className="box-title">Business Verticals</h5>
+                          <p className="box-p">Luxury Residential Developments – Crafting exclusive villas, gated
+                            communities, and farm estates for refined living. Commercial Real
+                            Estate – Creating premium office and retail spaces with superior
+                            design and functionality. Hospitality and Resort Living – Developing
+                            world-class resort-style communities that blend nature and
+                            wellness. Land Development and Investment – Managing strategic
+                            land acquisitions and master-planned developments.
+                            </p>
+                        </div>
+                    </div>
+                  </div>
+                </label>
+
+                <label className={`book__page book__page--12 ${flip>=9?'page_show':''}`} >
+                  <div className="book__page-front bv_watermark_r">
+                    <div className="page__content df-c">
+                      <div className="row">
+                        <div className="col-lg-12 z-9">
+                           <div className="box-3">
+                            <h6>Farm Houses</h6>
+                            <p className="box-p">
+                              Escape the city and embrace
+                              serene living surrounded by
+                              nature. Our farmhouses blend
+                              rustic charm with modern luxury
+                              for a life of pure tranquility.
+                            </p>
+                        </div>
+                        <div className="box-4">
+                            <h6>Resorts</h6>
+                            <p className="box-p">
+                              Where luxury meets nature in
+                                perfect harmony. Our resorts
+                                offer curated experiences
+                                designed to rejuvenate your
+                                mind, body, and soul.</p>
+                        </div>
+                        <div className="box-5">
+                            <h6>Villas</h6>
+                            <p className="box-p">
+                              Where architecture meets artistry
+                              and every corner reflects your
+                              refined taste. Our villas redefine
+                              luxury living with space, serenity,
+                              and sophistication.
+                            </p>
+                        </div>
                         </div>
                       </div>
                     </div>
                   </div>
                   <div className="book__page-back logo_watermark_l">
                     <div className="page__content">
-                        <h2 className="text-1">Page 15</h2>
+                        <div className="row">
+                          <div className="col-lg-12">
+                            <h4 className="prom-title">The MBK Promise</h4>
+                          </div>
+                        </div>
+                        <div className="row df-c">
+                          <div className="col-lg-8">
+                           <p className="text-p">
+                            <b>Faith in Relationships and Communities:</b><br/>
+                            We believe in faith as the foundation of strong
+                            relationships and thriving communities. In every real estate
+                            journey, we prioritize trust, connection, and a deep
+                            commitment to the people we serve.
+                           </p>
+                          </div>
+                          <div className="col-lg-4">
+                            <Image src={'/images/profile/P-01.png'} width={768} height={577} alt="The Mbk Promise" />
+                          </div>
+                        </div>
+                        <div className="row df-c">
+                          <div className="col-lg-4">
+                           <Image src={'/images/profile/P-02.png'} width={768} height={577} alt="The Mbk Promise" />
+                          </div>
+                          <div className="col-lg-8">
+                            <p className="text-p">Integrity as our culture: It guides every decision, every
+                            deal, and every client interaction. We build trust through
+                            transparency, honesty, and an unwavering commitment
+                            to doing what's right.
+                            </p>
+                          </div>
+                        </div>
+                        <div className="row df-c">
+                          <div className="col-lg-8">
+                           <p className="text-p">Innovation as our constant: Innovation is our constant,
+                              empowering us to deliver smarter, faster, and more
+                              personalized real estate experiences. From cutting-edge
+                              marketing to data-driven decisions, we embrace new ways
+                              to add value for our clients every day.</p>
+                          </div>
+                          <div className="col-lg-4">
+                                <Image src={'/images/profile/P-03.png'} width={768} height={577} alt="The Mbk Promise" />
+                          </div>
+                        </div>
+                        <div className="row df-c">
+                          <div className="col-lg-4">
+                           <Image src={'/images/profile/P-04.png'} width={768} height={577} alt="The Mbk Promise" />
+                          </div>
+                          <div className="col-lg-8">
+                            <p className="text-p">Luxury as our language: Luxury is our language, spoken
+                            through timeless design, premium finishes, and
+                            exceptional attention to detail. Every space is crafted to
+                            offer not just comfort, but a statement of elegance and
+                            elevated living.</p>
+                          </div>
+                        </div>
+                        <div className="row df-c">
+                          <div className="col-lg-8">
+                           <p className="text-p">Legacy is our promise: Building more than homes, we
+                              create enduring value that stands the test of time. Every
+                              project is a commitment to quality, vision, and a lasting
+                              impact on the communities we serve.</p>
+                          </div>
+                          <div className="col-lg-4">
+                              <Image src={'/images/profile/P-05.png'} width={768} height={577} alt="The Mbk Promise" />
+                          </div>
+                        </div>
+
                     </div>
                   </div>
                 </label>
 
-
-                
-               
-
+                <label className={`book__page book__page--13 ${flip>=10?'page_show':''}`} >
+                  <div className="book__page-front logo_watermark_r">
+                    <div className="page__content mt-4">
+                      <div className="row df-c">
+                        <div className="col-lg-6">
+                          <h4 className="prom-title-1">Corporate Social Responsibility</h4>
+                          <p className="text-p">
+                              MBK believes in giving back to society.
+                              Through education, healthcare, and
+                              environmental initiatives, MBK strives to
+                              uplift communities and build a more
+                              sustainable future for all.
+                          </p>
+                        </div>
+                        <div className="col-lg-6">
+                          <Image src={'/images/profile/P-06.png'} width={768} height={577} alt="The Mbk Promise" />
+                        </div>
+                      </div>
+                      <div className="row df-c">
+                        <div className="col-lg-6">
+                          <h4 className="prom-title-1">Sustainability & Design Philosophy</h4>
+                          <p className="text-p">
+                              MBK’s design philosophy combines
+                              modern architecture with environmental
+                              consciousness. Every project uses
+                              energy-efficient systems, green
+                              landscapes, and water-positive designs,
+                              ensuring minimal environmental impact
+                              and maximum comfort.
+                          </p>
+                        </div>
+                        <div className="col-lg-6">
+                          <Image src={'/images/profile/P-07.png'} width={768} height={577} alt="The Mbk Promise" />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="book__page-back full-page">
+                    <Image src="/images/profile/01(565x800).jpg" alt="MBK" width={565} height={801}/>
+                  </div>
+                </label>
 
               </div>
+            </div>
+            <div className="book-controls">
+              <button className="book-prev" onClick={()=>{flipMinusPage()}}><i className="icon-angle-small-right"></i></button>
+              <button className="book-next" onClick={()=>{flipPlusPage()}}><i className="icon-angle-small-right"></i></button>
             </div>
          </div>
       </section>

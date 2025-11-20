@@ -7001,6 +7001,35 @@ body.megamenu-popup-active .mobile-nav__content {
   border-color: var(--zoomvilla-base, #e66507);
   transform: translateY(-3px);
 }
+
+.social-links {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 10px;
+  margin-top: 30px;
+}
+.social-links a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: transparent;
+  border: 1px solid #92918F;
+  color: #92918F;
+  font-size: 16px;
+  line-height: 1;
+  transition: all 0.3s ease-in-out;
+}
+.social-links a:hover {
+  background-color: var(--zoomvilla-base, #e66507);
+  color: var(--zoomvilla-white, #FFFFFF);
+  border-color: var(--zoomvilla-base, #e66507);
+  transform: translateY(-3px);
+}
+
 .footer-widget__title {
   color: var(--zoomvilla-white, #FFFFFF);
   font-family: var(--zoomvilla-heading-font, "Readex Pro", sans-serif);

@@ -20,7 +20,6 @@ const [scrolled, setScrolled] = useState(false);
     return () => window.removeEventListener("scroll", handleScroll);
     
   }, []);
-
   return (
     <>
          <header className={`main-header main-header--one sticky-header sticky-header--normal ${scrolled ? "sticky-header--cloned active" : ""}`}>
@@ -125,6 +124,12 @@ const [scrolled, setScrolled] = useState(false);
                 <a href="https://linkedin.com/"><i className="fab fa-linkedin-in" aria-hidden="true"></i></a>
                 <a href="https://google.com/"><i className="fab fa-google" aria-hidden="true"></i></a>
             </div> --> */}
+            <div className="social-links">
+               <a href="https://www.facebook.com/mbkgroupindia" target="_blank"><i className="fab fa-facebook-f" aria-hidden="true"></i><span className="sr-only">Facebook</span></a>
+                <a href="https://www.youtube.com/@mbkgroupindia" target="_blank"><i className="fab fa-youtube"></i> <span className="sr-only">Youtube</span></a>
+                <a href="https://www.instagram.com/mbkgroupindia" target="_blank"><i className="fab fa-instagram" aria-hidden="true"></i><span className="sr-only">Instagram</span></a>
+                <a href="https://www.linkedin.com/company/mbkgroupindia/"  target="_blank"><i className="fab fa-linkedin-in" aria-hidden="true"></i><span className="sr-only">Linkedin</span></a>
+            </div>
         </div>
     </div>
 

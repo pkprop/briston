@@ -12,13 +12,12 @@ export default function Footer() {
                                     <img src="images/logo.png" alt="MBK Group Logo" />
                                 </Link>
                                
-                                {/* <div className="footer-widget__social-links">
-                                    <a href="https://facebook.com/"><i className="fab fa-facebook-f" aria-hidden="true"></i><span className="sr-only">Facebook</span></a>
-                                    <a href="https://twitter.com/"><i className="fab fa-twitter" aria-hidden="true"></i><span className="sr-only">Twitter</span></a>
-                                    <a href="https://google.com/"><i className="fab fa-google"></i> <span className="sr-only">Google</span></a>
-                                    <a href="https://linkedin.com/"><i className="fab fa-linkedin-in" aria-hidden="true"></i><span className="sr-only">Linkedin</span></a>
-                                    <a href="https://instagram.com/"><i className="fab fa-instagram" aria-hidden="true"></i><span className="sr-only">Instagram</span></a>
-                                </div> */}
+                                <div className="footer-widget__social-links">
+                                    <a href="https://www.facebook.com/mbkgroupindia" target="_blank"><i className="fab fa-facebook-f" aria-hidden="true"></i><span className="sr-only">Facebook</span></a>
+                                    <a href="https://www.youtube.com/@mbkgroupindia" target="_blank"><i className="fab fa-youtube"></i> <span className="sr-only">Youtube</span></a>
+                                    <a href="https://www.instagram.com/mbkgroupindia" target="_blank"><i className="fab fa-instagram" aria-hidden="true"></i><span className="sr-only">Instagram</span></a>
+                                    <a href="https://www.linkedin.com/company/mbkgroupindia/"  target="_blank"><i className="fab fa-linkedin-in" aria-hidden="true"></i><span className="sr-only">Linkedin</span></a>
+                                </div>
                             </div>
                         </div>
                         <div className="col-md-4 col-lg-4 col-xl-4 wow fadeInUp" data-wow-delay="100ms">
@@ -67,7 +66,6 @@ export default function Footer() {
                                     India , Pin- 122018
                                 </p> 
                              </div>
-                           
                         </div>
                     </div>
                     <div className="row pt-4">

@@ -32,6 +32,9 @@ export default function Home() {
     <>
       <Head>
         <meta name="color-scheme" content="light" />
+        <title>MBK India Retail Projects | High-Street & Premium Retail Spaces</title>
+        <meta name="description" content="Browse MBK India’s retail projects offering high-street outlets, shopping spaces and premium retail environments designed for brands and investors."></meta>
+        <meta name="keywords" content="MBK India retail projects, retail spaces India, high street retail, shopping spaces, commercial retail outlets, premium retail developments"></meta>
         <link rel="preconnect" href="https://fonts.googleapis.com/" />
         <link rel="preconnect" href="https://fonts.gstatic.com/" />
         <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&amp;display=swap" rel="stylesheet" />

@@ -64,6 +64,7 @@
 .book__page--1 {
   cursor: pointer;
   overflow: hidden;
+  z-index:0;
 }
 .book__page--1 img {
   width: 100%;
@@ -154,6 +155,38 @@
   transform-style: preserve-3d;
   z-index: 2;
 }
+
+/* .book__page--2.page_show{
+  z-index: 1 !important;
+}
+.book__page--5.page_show{
+  z-index: 2 !important;
+}
+.book__page--6.page_show{
+  z-index: 3 !important;
+}
+.book__page--7.page_show{
+  z-index: 4 !important;
+}
+.book__page--8.page_show{
+  z-index: 5 !important;
+}
+.book__page--9.page_show{
+  z-index: 6 !important;
+}
+.book__page--10.page_show{
+  z-index: 7 !important;
+}
+.book__page--11.page_show{
+  z-index: 8 !important;
+}
+.book__page--12.page_show{
+  z-index: 9 !important;
+}
+.book__page--13.page_show{
+  z-index: 10 !important;
+} */
+
 
 
 

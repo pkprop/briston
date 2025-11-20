@@ -38,6 +38,9 @@ export default function Home() {
     <>
       <Head>
         <meta name="color-scheme" content="light" />
+        <title>Contact MBK India | Reach Out for Sales & Project Enquiries</title>
+        <meta name="description" content="Get in touch with MBK India for project details, sales enquiries, collaborations and investment opportunities across residential and commercial segments."></meta>
+        <meta name="keywords" content="Contact MBK India, project enquiries, real estate contact India, sales enquiry, property enquiries"></meta>
         <link rel="preconnect" href="https://fonts.googleapis.com/" />
         <link rel="preconnect" href="https://fonts.gstatic.com/" />
         <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&amp;display=swap" rel="stylesheet" />

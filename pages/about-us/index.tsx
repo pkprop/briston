@@ -27,6 +27,9 @@ export default function Home() {
     <>
       <Head>
        <meta name="color-scheme" content="light" />
+       <title>About MBK India | Leading Developer of Luxury Real Estate Projects</title>
+        <meta name="description" content="Learn about MBK India’s legacy in real estate development, delivering premium projects built on innovation, quality, trust and customer excellence."></meta>
+        <meta name="keywords" content="About MBK India, real estate company India, real estate developers, luxury builders India, company profile MBK"></meta>
         <link rel="preconnect" href="https://fonts.googleapis.com/" />
         <link rel="preconnect" href="https://fonts.gstatic.com/" />
         <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&amp;display=swap" rel="stylesheet" />

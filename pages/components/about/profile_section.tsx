@@ -1,21 +1,25 @@
 import Image from "next/image";
-import React,{useState,useEffect} from "react";
+import React,{useState,useEffect,useReducer} from "react";
+function reducer(state:any, action:any) {
+  const pages = [1,2,3,4,5,6,7,8,9,10];
+  switch (action.type) {
+    case 'increment':
+      if (state.count < pages.length) {
+        return { count: state.count + 1 };
+      }
+      return state;
+    case 'decrement':
+      if(state.count>0){
+        return { count: state.count - 1 };
+      }
+      return state;
+    default:
+      return state;
+  }
+}
 export default function ProfileSection() {
-  const pages = [1, 2,3,4,5,6,7,8,9,10];
-  const [flip,setFlip] = useState(0);
   const [loading,setLoading]=useState(true);
-  const flipPlusPage = ()=>{ 
-    if (flip < pages.length) {
-       setFlip(prev => prev + 1);
-    }
-      console.log('page no is =>',flip);
-  }
-  const flipMinusPage = ()=>{
-    if (flip > 0) {
-      setFlip(prev => prev - 1);
-    }
-      console.log('page no is =>',flip);
-  }
+  const [state, dispatch] = useReducer(reducer, {count:0});
   useEffect(()=>{
     setLoading(false);
   },[]);
@@ -45,18 +49,18 @@ export default function ProfileSection() {
           </div>
              <div className="cover">
               <div className="book">
-                <label className="book__page book__page--1" onClick={()=>{flipMinusPage()}}>
+                <label className="book__page book__page--1" onClick={()=>dispatch({ type: 'decrement' })}>
                   <img src="/images/profile/01(565x800).jpg" alt="" />
                 </label>
 
-                <label  className={ `book__page book__page--4 th-bg`} onClick={()=>{flipPlusPage()}}>
+                <label  className={ `book__page book__page--4 th-bg`} onClick={()=>dispatch({ type: 'increment' })}>
                   <div className="page__content-1  ptx df-c">
                       <h2 className="text-white w-100 text-center">The End</h2>
                     {/* <div className="page__number">3</div> */}
                   </div>
                 </label>
 
-                <label className={`book__page book__page--2 ${flip>=1?'page_show':''}`} >
+                <label className={`book__page book__page--2 ${state.count>=1?'page_show':''}`} >
                   <div className="book__page-front logo_watermark">
                     <div className="page__content">
                       <div className="row page-pt-6">
@@ -148,7 +152,7 @@ export default function ProfileSection() {
                   </div>
                 </label>
                   
-                <label className={`book__page book__page--5 ${flip>=2?'page_show':''}`} >
+                <label className={`book__page book__page--5 ${state.count>=2?'page_show':''}`} >
                   <div className="book__page-front logo_watermark_r">
                     <div className="page__content">
                       <h2 className="text-1">Observation</h2>
@@ -236,7 +240,7 @@ export default function ProfileSection() {
                   </div>
                 </label>
 
-                <label className={`book__page book__page--6 ${flip>=3?'page_show':''}`} >
+                <label className={`book__page book__page--6 ${state.count>=3?'page_show':''}`} >
                   <div className="book__page-front logo_watermark_r">
                     <div className="page__content">
                       <div className="row">
@@ -386,7 +390,7 @@ to redefine the meaning of growth - one divine creation at a time.
                   </div>
                 </label>
 
-                <label className={`book__page book__page--7 ${flip>=4?'page_show':''}`} >
+                <label className={`book__page book__page--7 ${state.count>=4?'page_show':''}`} >
                   <div className="book__page-front logo_watermark_r">
                     <div className="page__content">
                      <div className="row">
@@ -422,7 +426,7 @@ to redefine the meaning of growth - one divine creation at a time.
                   </div>
                 </label>
 
-                <label className={`book__page book__page--8 ${flip>=5?'page_show':''}`} >
+                <label className={`book__page book__page--8 ${state.count>=5?'page_show':''}`} >
                   <div className="book__page-front watermark_v_r">
                     <div className="page__content df-c">
                       <div className="row">
@@ -517,7 +521,7 @@ to redefine the meaning of growth - one divine creation at a time.
                   </div>
                 </label>
 
-                <label className={`book__page book__page--9 ${flip>=6?'page_show':''}`} >
+                <label className={`book__page book__page--9 ${state.count>=6?'page_show':''}`} >
                   <div className="book__page-front logo_watermark_r">
                     <div className="page__content brd-r">
                       <div className="row">
@@ -654,7 +658,7 @@ to redefine the meaning of growth - one divine creation at a time.
 
                 </label>
 
-                <label className={`book__page book__page--10 ${flip>=7?'page_show':''}`} >
+                <label className={`book__page book__page--10 ${state.count>=7?'page_show':''}`} >
                   <div className="book__page-front logo_watermark_r">
                     <div className="page__content df-c">
                       <div className="row">
@@ -759,7 +763,7 @@ to redefine the meaning of growth - one divine creation at a time.
                     </div>
                   </div>
                 </label>
-                <label className={`book__page book__page--11 ${flip>=8?'page_show':''}`} >
+                <label className={`book__page book__page--11 ${state.count>=8?'page_show':''}`} >
                   <div className="book__page-front logo_watermark_r_v">
                     <div className="page__content no-content"></div>
                   </div>
@@ -796,7 +800,7 @@ to redefine the meaning of growth - one divine creation at a time.
                   </div>
                 </label>
 
-                <label className={`book__page book__page--12 ${flip>=9?'page_show':''}`} >
+                <label className={`book__page book__page--12 ${state.count>=9?'page_show':''}`} >
                   <div className="book__page-front bv_watermark_r">
                     <div className="page__content df-c">
                       <div className="row">
@@ -907,7 +911,7 @@ to redefine the meaning of growth - one divine creation at a time.
                   </div>
                 </label>
 
-                <label className={`book__page book__page--13 ${flip>=10?'page_show':''}`} >
+                <label className={`book__page book__page--13 ${state.count>=10?'page_show':''}`} >
                   <div className="book__page-front logo_watermark_r">
                     <div className="page__content mt-4">
                       <div className="row df-c">
@@ -952,8 +956,8 @@ to redefine the meaning of growth - one divine creation at a time.
               </div>
             </div>
             <div className="book-controls">
-              <button className="book-prev" onClick={()=>{flipMinusPage()}}><i className="icon-angle-small-right"></i></button>
-              <button className="book-next" onClick={()=>{flipPlusPage()}}><i className="icon-angle-small-right"></i></button>
+              <button className="book-prev" onClick={()=>dispatch({ type: 'decrement' })}><i className="icon-angle-small-right"></i></button>
+              <button className="book-next" onClick={()=>dispatch({ type: 'increment' })}><i className="icon-angle-small-right"></i></button>
             </div>
          </div>
       </section>

@@ -3,15 +3,6 @@ import { useEffect } from "react";
 import Image from "next/image";
 import { Geist, Geist_Mono } from "next/font/google";
 import Head from "next/head";
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
 
 import Header from "./components/header";
 import Footer from "./components/footer";
@@ -36,6 +27,9 @@ export default function Home() {
     <>
       <Head>
         <meta name="color-scheme" content="light" />
+        <title>MBK India | Premium Real Estate Developers for Luxury Projects in India</title>
+        <meta name="description" content="MBK India delivers luxury residential, commercial, retail and township projects with premium design, quality construction and exceptional value."></meta>
+        <meta name="keywords" content="MBK India, real estate developer India, luxury projects India, residential projects, commercial projects, retail developments, township projects, premium real estate"></meta>
         <link rel="preconnect" href="https://fonts.googleapis.com/" />
         <link rel="preconnect" href="https://fonts.gstatic.com/" />
         <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&amp;display=swap" rel="stylesheet" />

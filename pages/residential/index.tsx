@@ -31,6 +31,9 @@ export default function Home() {
     <>
       <Head>
         <meta name="color-scheme" content="light" />
+        <title>MBK India Residential Projects | Luxury Homes & Premium Living Spaces</title>
+        <meta name="description" content="Explore MBK India’s luxury residential projects offering premium homes, modern amenities and thoughtfully designed living spaces in top locations."></meta>
+        <meta name="keywords" content="MBK India residential projects, luxury homes India, premium apartments, residential properties, modern living spaces, real estate homes India"></meta>
         <link rel="preconnect" href="https://fonts.googleapis.com/" />
         <link rel="preconnect" href="https://fonts.gstatic.com/" />
         <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&amp;display=swap" rel="stylesheet" />

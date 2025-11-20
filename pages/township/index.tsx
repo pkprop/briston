@@ -32,6 +32,9 @@ export default function Home() {
     <>
       <Head>
         <meta name="color-scheme" content="light" />
+        <title>MBK India Townships | Integrated Lifestyle & Mixed-Use Communities</title>
+        <meta name="description" content="Explore MBK India’s integrated townships featuring residential, commercial and retail zones with modern amenities for holistic lifestyle living."></meta>
+        <meta name="keywords" content="MBK India township projects, integrated townships India, mixed-use communities, residential townships, large-scale developments"></meta>
         <link rel="preconnect" href="https://fonts.googleapis.com/" />
         <link rel="preconnect" href="https://fonts.gstatic.com/" />
         <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&amp;display=swap" rel="stylesheet" />

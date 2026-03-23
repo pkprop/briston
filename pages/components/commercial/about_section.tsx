@@ -47,7 +47,7 @@ export default function AboutSection() {
                                     A New Era of Commercial Real Estate
                                 </h3>
                                 <p className="about-one__text wow fadeInUp animated" data-wow-duration="1500ms" data-wow-delay="300ms">
-                                    At MBK Group, we are setting new standards in commercial real estate development. Our projects are characterized by innovative design, sustainable practices, and a commitment to quality. We believe in creating spaces that not only meet the functional needs of businesses but also enhance the overall work environment, fostering productivity and growth.
+                                    At Briston, we are setting new standards in commercial real estate development. Our projects are characterized by innovative design, sustainable practices, and a commitment to quality. We believe in creating spaces that not only meet the functional needs of businesses but also enhance the overall work environment, fostering productivity and growth.
                                 </p>
                             </div>
                             

@@ -57,7 +57,7 @@ export default function ModernLivingSection() {
                             <div>
                                 <div style={{"opacity": 1, "transform": "none"}}>
                                     <p className="text-base font-sans max-w-md tracking-tight about-one__text wow fadeInUp animated">
-                                        MBK Group is committed to delivering high-quality retail spaces that meet the evolving needs of consumers and retailers. Our projects feature modern architecture, sustainable building practices, and state-of-the-art facilities. We focus on creating vibrant shopping environments that enhance the customer experience while providing retailers with the infrastructure they need to thrive.</p>
+                                        Briston is committed to delivering high-quality retail spaces that meet the evolving needs of consumers and retailers. Our projects feature modern architecture, sustainable building practices, and state-of-the-art facilities. We focus on creating vibrant shopping environments that enhance the customer experience while providing retailers with the infrastructure they need to thrive.</p>
                                     </div>
                                 </div>
                             </div>

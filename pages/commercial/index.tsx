@@ -33,9 +33,9 @@ export default function Home() {
     <>
       <Head>
         <meta name="color-scheme" content="light" />
-        <title>MBK India Commercial Projects | Premium Offices & Workspaces</title>
-        <meta name="description" content="Discover MBK India’s commercial projects featuring modern office spaces, business hubs and high-value commercial developments in prime city locations."></meta>
-        <meta name="keywords" content="MBK India commercial projects, office spaces India, business hubs, commercial property India, premium workspaces, corporate offices"></meta>
+        <title>Briston Commercial Projects | Premium Offices & Workspaces</title>
+        <meta name="description" content="Discover Briston commercial projects featuring modern office spaces, business hubs and high-value commercial developments in prime city locations."></meta>
+        <meta name="keywords" content="Briston commercial projects, office spaces India, business hubs, commercial property India, premium workspaces, corporate offices"></meta>
         <link rel="preconnect" href="https://fonts.googleapis.com/" />
         <link rel="preconnect" href="https://fonts.gstatic.com/" />
         <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&amp;display=swap" rel="stylesheet" />

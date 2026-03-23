@@ -70,9 +70,8 @@ export default function BestProject() {
                     <div className="item">
                         <div className="best-project-one__item">
                             <Image src="/images/16.jpg" alt="image" width={500} height={500}/>
-                            {/* <div className="best-project-one__item__popup">
-                                <a href="images/16.jpg" className="img-popup"><i className="icon-zoom-1"></i></a>
-                            </div> */}
+                           
+                           
                         </div>
                     </div>
                 </SwiperSlide>   
@@ -81,9 +80,8 @@ export default function BestProject() {
                     <div className="item">
                         <div className="best-project-one__item">
                             <Image src="/images/2.jpg" alt="image" width={500} height={500}/>
-                            {/* <div className="best-project-one__item__popup">
-                                <a href="images/2.jpg" className="img-popup"><i className="icon-zoom-1"></i></a>
-                            </div> */}
+                        
+                        
                         </div>
                     </div>
                 </SwiperSlide>
@@ -92,9 +90,8 @@ export default function BestProject() {
                     <div className="item">
                         <div className="best-project-one__item">
                             <Image src="/images/3.jpg" alt="image" width={500} height={500}/>
-                            {/* <div className="best-project-one__item__popup">
-                                <a href="images/3.jpg" className="img-popup"><i className="icon-zoom-1"></i></a>
-                            </div> */}
+                            
+                            
                         </div>
                     </div>
                 </SwiperSlide>
@@ -103,9 +100,8 @@ export default function BestProject() {
                     <div className="item">
                         <div className="best-project-one__item">
                             <Image src="/images/4.jpg" alt="image" width={500} height={500}/>
-                            {/* <div className="best-project-one__item__popup">
-                                <a href="images/4.jpg" className="img-popup"><i className="icon-zoom-1"></i></a>
-                            </div> */}
+                           
+                           
                         </div>
                     </div>
                 </SwiperSlide>
@@ -114,9 +110,8 @@ export default function BestProject() {
                     <div className="item">
                         <div className="best-project-one__item">
                             <Image src="/images/5.jpg" alt="image" width={500} height={500}/>
-                            {/* <div className="best-project-one__item__popup">
-                                <a href="images/5.jpg" className="img-popup"><i className="icon-zoom-1"></i></a>
-                            </div> */}
+                            
+                            
                         </div>
                     </div>
                 </SwiperSlide>
@@ -136,9 +131,8 @@ export default function BestProject() {
                     <div className="item">
                         <div className="best-project-one__item">
                             <Image src="/images/7.jpg" alt="image" width={500} height={500}/>
-                            {/* <div className="best-project-one__item__popup">
-                                <a href="images/7.jpg" className="img-popup"><i className="icon-zoom-1"></i></a>
-                            </div> */}
+                          
+                          
                         </div>
                     </div>
                 </SwiperSlide>
@@ -147,9 +141,8 @@ export default function BestProject() {
                     <div className="item">
                         <div className="best-project-one__item">
                             <Image src="/images/9.jpg" alt="image" width={500} height={500}/>
-                            {/* <div className="best-project-one__item__popup">
-                                <a href="images/9.jpg" className="img-popup"><i className="icon-zoom-1"></i></a>
-                            </div> */}
+                        
+                        
                         </div>
                     </div>
                 </SwiperSlide>
@@ -158,9 +151,8 @@ export default function BestProject() {
                     <div className="item">
                         <div className="best-project-one__item">
                             <Image src="/images/13.jpg" alt="image" width={500} height={500}/>
-                            {/* <div className="best-project-one__item__popup">
-                                <a href="images/13.jpg" className="img-popup"><i className="icon-zoom-1"></i></a>
-                            </div> */}
+                            
+                            
                         </div>
                     </div>
                 </SwiperSlide>
@@ -169,9 +161,8 @@ export default function BestProject() {
                     <div className="item">
                         <div className="best-project-one__item">
                             <Image src="/images/farm-house-1.jpg" alt="image" width={500} height={500} />
-                            {/* <div className="best-project-one__item__popup">
-                                <a href="images/farm-house-1.jpg" className="img-popup"><i className="icon-zoom-1"></i></a>
-                            </div> */}
+                           
+                           
                         </div>
                     </div>
                 </SwiperSlide>

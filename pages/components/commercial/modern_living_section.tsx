@@ -19,7 +19,7 @@ export default function ModernLivingSection() {
                             <div>
                                 <div style={{"opacity": 1, "transform": "none"}}>
                                     <p className="text-base font-sans max-w-md tracking-tight leading-tight wow fadeInUp animated">
-                                        At MBK Group, we are committed to redefining the commercial real estate landscape in India. Our projects are designed to meet the evolving needs of businesses and create vibrant workspaces that foster innovation and collaboration. With a focus on sustainability and modern design, we aim to set new benchmarks in commercial real estate development.
+                                        At Briston, we are committed to redefining the commercial real estate landscape in India. Our projects are designed to meet the evolving needs of businesses and create vibrant workspaces that foster innovation and collaboration. With a focus on sustainability and modern design, we aim to set new benchmarks in commercial real estate development.
                                     </p>
                                     </div>
                                 </div>

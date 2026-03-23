@@ -1,4 +1,4 @@
-
+import Image from "next/image";
 export default function AboutSection() {
   return (
     <>
@@ -7,7 +7,16 @@ export default function AboutSection() {
                 <div className="row align-items-end gutter-y-30">
                     <div className="col-lg-6">
                         <div className="about-two__thumb hover:shine">
-                            <img src="images/t1.jpg" width="1175" alt="image" />
+                            {/* <img src="images/t1.jpg" width="1175" alt="image" /> */}
+                            <Image 
+                                src="/images/t1.jpg" 
+                                alt="About Briston" 
+                                priority
+                                fetchPriority="high"
+                                // className="box-img-1"
+                                height="500"
+                                width="1175"
+                            />
                         </div>
                     </div>
                     <div className="col-lg-6">

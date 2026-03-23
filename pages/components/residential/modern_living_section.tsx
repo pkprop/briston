@@ -19,7 +19,7 @@ export default function ModernLivingSection() {
                     <div>
                         <div style={{"opacity": 1, "transform": "none"}}>
                             <p className="text-base font-sans max-w-md tracking-tight leading-tight about-one__text wow fadeInUp animated">
-                                At MBK Group, we believe in the power of well-being to transform lives. Our residences are designed around the Six Foundations of Well-Being: Sleep Well, Eat Well, Move Well, Feel Well, Work Well, and Play Well. Each element is thoughtfully integrated into your living space, creating an environment that nurtures your body and soul.
+                                At Briston, we believe in the power of well-being to transform lives. Our residences are designed around the Six Foundations of Well-Being: Sleep Well, Eat Well, Move Well, Feel Well, Work Well, and Play Well. Each element is thoughtfully integrated into your living space, creating an environment that nurtures your body and soul.
                             </p>
                             </div>
                         </div>

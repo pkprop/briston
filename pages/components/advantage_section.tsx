@@ -1,4 +1,4 @@
-
+import Image from "next/image";
 export default function AdvantageSection() {
   return (
     <>
@@ -9,7 +9,7 @@ export default function AdvantageSection() {
                     <div className="col-lg-12">
                         <div className="sec-title text-center">
                             <h2 className="sec-title__title bw-split-in-left">
-                                MBK Group is a leading real estate company with a deep commitment to the people we serve.
+                                Briston is a leading real estate company with a deep commitment to the people we serve.
                             </h2>
                         </div>
                     </div>
@@ -19,8 +19,18 @@ export default function AdvantageSection() {
                     <div className="col-lg-6 wow fadeInLeft" data-wow-duration='1500ms' data-wow-delay='300ms'>
                         <div className="about-one__image">
                             <div className="about-one__image__item">
-                                <div className="about-one__image__item__inner hover:shine">
-                                    <img src="images/1.jpg" alt="about" loading="lazy" width="100%" className="about-one__image__one" />
+                                <div className="about-one__image__item__inner hover:shine relative w-full">
+                                    {/* <img src="/images/1.jpg" alt="about" loading="lazy" width="100%" className="about-one__image__one" /> */}
+                                    <Image 
+                                        src="/images/1.jpg" 
+                                        alt="About Briston" 
+                                        priority
+                                        fill
+                                        fetchPriority="high"
+                                        className="object-cover about-one__image__one"
+                                        // height="500"
+                                        // width="1175"
+                                    />
                                 </div>
                             </div>
                             {/* <!-- <div className="about-one__image__item-two hover:shine">
@@ -33,7 +43,7 @@ export default function AdvantageSection() {
                             <div className="sec-title text-start">
                                 <div className="sec-title__top justify-content-start">
                                     <span className="line-left"></span>
-                                    <h6 className="sec-title__tagline bw-split-in-right">The MBK Advantage </h6>
+                                    <h6 className="sec-title__tagline bw-split-in-right">The Briston Advantage </h6>
                                     <span className=""></span>
                                 </div>
                                 <h3 className="sec-title__title bw-split-in-left">
@@ -41,7 +51,7 @@ export default function AdvantageSection() {
                                 </h3>
                             </div>
                             <p data-wow-duration='1500ms' data-wow-delay='300ms'>
-                               MBK Group is a leading real estate solutions company with a deep commitment to the people we serve. We take a dynamic and decisive approach to identifying high-potential property opportunities and transforming them into thriving residential and commercial projects. Our straightforward and effective business model focuses on delivering premium developments and comprehensive real estate services, from concept to completion.
+                               Briston Group is a leading real estate solutions company with a deep commitment to the people we serve. We take a dynamic and decisive approach to identifying high-potential property opportunities and transforming them into thriving residential and commercial projects. Our straightforward and effective business model focuses on delivering premium developments and comprehensive real estate services, from concept to completion.
                             </p>
                             <p  className="about-one__text wow fadeInUp" data-wow-duration='1500ms' data-wow-delay='300ms'>
                                 Headquartered in India and supported by a strong network of associate firms, we provide world-class real estate consultancy and investment guidance across the globe. In India, we assist investors, developers, and modern homeowners in establishing and expanding their property portfolios. With extensive market knowledge and experience, we guide our clients through every stage of the process, offering tailored solutions to bring their vision to life in the most efficient and impactful way possible.

@@ -8,7 +8,7 @@ export default function TopHeader() {
                 <div className="page-header__content">
                     <h2 className="page-header__title bw-split-in-right">About Us</h2>
                     <ul className="zoomvilla-breadcrumb list-unstyled">
-                        <li><a href="index.html">Home</a></li>
+                        <li><a href="/">Home</a></li>
                         <li><span>About Us</span></li>
                     </ul>
                 </div>

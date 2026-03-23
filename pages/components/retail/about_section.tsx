@@ -22,7 +22,7 @@ export default function AboutSection() {
                             Transforming Retail Landscapes
                         </h3>
                         <p className="about-one__text wow fadeInUp animated" data-wow-duration="1500ms" data-wow-delay="300ms">
-                            At MBK Group, we understand the unique challenges and opportunities in the retail sector. Our retail developments are designed to create a seamless shopping experience, with a focus on accessibility, aesthetics, and functionality. We collaborate with leading retailers to ensure that our spaces meet their specific requirements, fostering a thriving retail ecosystem that benefits both businesses and consumers.
+                            At Briston, we understand the unique challenges and opportunities in the retail sector. Our retail developments are designed to create a seamless shopping experience, with a focus on accessibility, aesthetics, and functionality. We collaborate with leading retailers to ensure that our spaces meet their specific requirements, fostering a thriving retail ecosystem that benefits both businesses and consumers.
                         </p>
                     </div>
                     <div className="col-lg-6 wow fadeInUp animated" data-wow-duration="1500ms" data-wow-delay="300ms">
@@ -49,7 +49,7 @@ export default function AboutSection() {
                             Pioneering Retail Development
                         </h3>
                         <p className="about-one__text wow fadeInUp animated" data-wow-duration="1500ms" data-wow-delay="300ms">
-                            MBK Group is committed to pioneering innovative retail solutions that redefine the shopping experience. Our projects incorporate cutting-edge technology, sustainable practices, and community engagement to create retail spaces that are not only functional but also environmentally responsible. We aim to set new standards in retail development, ensuring that our projects contribute positively to the urban landscape and the communities we serve.
+                            Briston is committed to pioneering innovative retail solutions that redefine the shopping experience. Our projects incorporate cutting-edge technology, sustainable practices, and community engagement to create retail spaces that are not only functional but also environmentally responsible. We aim to set new standards in retail development, ensuring that our projects contribute positively to the urban landscape and the communities we serve.
                         </p>
                     </div>
                     

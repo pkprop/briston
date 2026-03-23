@@ -19,8 +19,8 @@ export default function Testimonials() {
             <div className=" hover:shine wow fadeInLeft" data-wow-duration='1500ms' data-wow-delay='300ms'>
                 {/* <!-- <img className="full-image" src="assets/images/19.jpg" height="800" width="100%" alt="image"> --> */}
                   <video className="w-100 home-video" muted loop autoPlay controls={false} playsInline >
-                    <source src="https://res.cloudinary.com/dudmhx45w/video/upload/v1756981041/mbk-video_fbsgf3.mp4" type="video/mp4" />
-                    <source src="images/mbk-video.mp4" type="video/mp4" />
+                    <source src="https://res.cloudinary.com/dudmhx45w/video/upload/v1756981041/Briston-video_fbsgf3.mp4" type="video/mp4" />
+                    <source src="images/Briston-video.mp4" type="video/mp4" />
                   </video>
                   <div className="container">
                     {/* <!-- <div className="main-video-contant">

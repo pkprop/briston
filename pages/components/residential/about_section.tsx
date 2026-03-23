@@ -13,7 +13,7 @@ export default function AboutSection() {
                             A New Standard of Luxury Living
                         </h3>
                         <p className="about-one__text wow fadeInUp animated" data-wow-duration="1500ms" data-wow-delay="300ms">
-                            MBK Group redefines luxury living with its unparalleled blend of comfort, style, and wellness. Experience a lifestyle that goes beyond the ordinary, where every detail is designed to enhance your well-being and elevate your everyday life.
+                            Briston redefines luxury living with its unparalleled blend of comfort, style, and wellness. Experience a lifestyle that goes beyond the ordinary, where every detail is designed to enhance your well-being and elevate your everyday life.
                         </p>
                     </div>
                     <div className="col-lg-6 wow fadeInUp animated" data-wow-duration="1500ms" data-wow-delay="300ms">

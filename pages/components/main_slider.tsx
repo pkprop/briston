@@ -5,7 +5,7 @@ import { Autoplay, EffectFade, Pagination } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/effect-fade";
 import "swiper/css/pagination";
-
+import Image from "next/image";
 export default function MainSlider() {
     const swiperRef = useRef(null);
   return (
@@ -37,7 +37,19 @@ export default function MainSlider() {
         <div className="item ">
                     <div className="main-slider-two__item">
                         <div className="main-slider-two__bg" 
-                        style={{ backgroundImage: "url(images/t3.jpg)" }}></div>
+                        // style={{ backgroundImage: "url(images/t3.jpg)" }}
+                        >
+                          <Image 
+                              src="/images/t3.jpg" 
+                              alt="About Briston Group" 
+                              priority
+                              fill
+                              fetchPriority="high"
+                              className="object-cover"
+                              // height="500"
+                              // width="1175"
+                          />
+                        </div>
                         <div className="container">
                             <div className="row gutter-y-40 align-items-end">
                                 <div className="col-xl-8 col-lg-9 col-md-12">
@@ -57,7 +69,20 @@ export default function MainSlider() {
         <SwiperSlide>
         <div className="item">
                     <div className="main-slider-two__item">
-                        <div className="main-slider-two__bg" style={{ backgroundImage: "url(images/t4.jpg)" }}></div>
+                        <div className="main-slider-two__bg" 
+                        // style={{ backgroundImage: "url(images/t4.jpg)" }}
+                        >
+                          <Image 
+                              src="/images/t4.jpg" 
+                              alt="About Briston Group" 
+                              priority
+                              fill
+                              fetchPriority="high"
+                              className="object-cover"
+                              // height="500"
+                              // width="1175"
+                          />
+                        </div>
                         <div className="container">
                             <div className="row gutter-y-40 align-items-end">
                                 <div className="col-xl-8 col-lg-9 col-md-12">

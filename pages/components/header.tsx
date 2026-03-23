@@ -28,7 +28,8 @@ const [scrolled, setScrolled] = useState(false);
                     <div className="main-header__inner">
                         <div className="main-header__logo logo-retina">
                             <Link href="/">
-                                <img src="images/logo.png" alt="MBK Group Logo" />
+                                <img src="images/logo.png" alt="Briston Group Logo" />
+                                {/* Briston */}
                             </Link>
                         </div>
                         <div className="main-header__middle">
@@ -55,6 +56,9 @@ const [scrolled, setScrolled] = useState(false);
                                      <li className={pathname === "/about-us" ? "current" : ""}>
                                         <Link href="/about-us">About Us</Link>
                                     </li>
+                                    {/* <li className={pathname === "/company-profile" ? "current" : ""}>
+                                        <Link href="/company-profile">Company Profile</Link>
+                                    </li> */}
                                     <li className={pathname === "/contact-us" ? "current" : ""}>
                                         <Link href="/contact-us">Contact Us</Link>
                                     </li>
@@ -81,7 +85,7 @@ const [scrolled, setScrolled] = useState(false);
         <div className="mobile-nav__content">
             <span className="mobile-nav__close mobile-nav__toggler" onClick={()=>setExpanded(false)}><i className="fa fa-times"></i></span>
             <div className="logo-box">
-                <img src="/images/logo.png" alt="MBK Group Logo" width="200" height="85" />
+                <img src="/images/logo.png" alt="Briston Group Logo" width="200" height="85" />
             </div>
             <div className="mobile-nav__container">
                 <ul className="main-menu__list">
@@ -103,6 +107,9 @@ const [scrolled, setScrolled] = useState(false);
                     <li className={pathname === "/about-us" ? "current" : ""}>
                         <Link href="/about-us">About Us</Link>
                     </li>
+                     {/* <li className={pathname === "/company-profile" ? "current" : ""}>
+                        <Link href="/company-profile">Company Profile</Link>
+                    </li> */}
                     <li className={pathname === "/contact-us" ? "current" : ""}>
                         <Link href="/contact-us">Contact Us</Link>
                     </li>
@@ -111,7 +118,7 @@ const [scrolled, setScrolled] = useState(false);
             <ul className="mobile-nav__contact list-unstyled">
                 <li>
                     <span className="mobile-nav__contact__icon"><i className="fa fa-envelope"></i></span>
-                    <a href="mailto:info@mbkindia.com">info@mbkindia.com</a>
+                    <a href="mailto:info@briston.co.in">info@briston.co.in</a>
                 </li>
                 <li>
                     <span className="mobile-nav__contact__icon"><i className="fa fa-phone-alt"></i></span>
@@ -125,10 +132,10 @@ const [scrolled, setScrolled] = useState(false);
                 <a href="https://google.com/"><i className="fab fa-google" aria-hidden="true"></i></a>
             </div> --> */}
             <div className="social-links">
-               <a href="https://www.facebook.com/mbkgroupindia" target="_blank"><i className="fab fa-facebook-f" aria-hidden="true"></i><span className="sr-only">Facebook</span></a>
-                <a href="https://www.youtube.com/@mbkgroupindia" target="_blank"><i className="fab fa-youtube"></i> <span className="sr-only">Youtube</span></a>
-                <a href="https://www.instagram.com/mbkgroupindia" target="_blank"><i className="fab fa-instagram" aria-hidden="true"></i><span className="sr-only">Instagram</span></a>
-                <a href="https://www.linkedin.com/company/mbkgroupindia/"  target="_blank"><i className="fab fa-linkedin-in" aria-hidden="true"></i><span className="sr-only">Linkedin</span></a>
+               <a href="https://www.facebook.com/bristonworld" target="_blank"><i className="fab fa-facebook-f" aria-hidden="true"></i><span className="sr-only">Facebook</span></a>
+                <a href="https://www.youtube.com/@bristonworld" target="_blank"><i className="fab fa-youtube"></i> <span className="sr-only">Youtube</span></a>
+                <a href="https://www.instagram.com/bristonworld" target="_blank"><i className="fab fa-instagram" aria-hidden="true"></i><span className="sr-only">Instagram</span></a>
+                <a href="https://www.linkedin.com/company/bristonworld"  target="_blank"><i className="fab fa-linkedin-in" aria-hidden="true"></i><span className="sr-only">Linkedin</span></a>
             </div>
         </div>
     </div>
@@ -138,15 +145,15 @@ const [scrolled, setScrolled] = useState(false);
         <div className="header-right-sidebar__content">
             <span className="header-right-sidebar__close header-right-sidebar__toggler" onClick={()=>setIsOpen(false)}><i className="fa fa-times"></i></span>
             <div className="header-right-sidebar__logo-box">
-                <img src="/images/logo.png" alt="MBK Group Logo" width="200" height="85" />
+                <img src="/images/logo.png" alt="Briston Logo" width="200" height="85" />
             </div>
             <div className="header-right-sidebar__container">
                 <div className="header-right-sidebar__container__about">
                     <h3 className="header-right-sidebar__container__title">  
-                        About MBK Group
+                        About Briston
                     </h3>
                     <p className="header-right-sidebar__container__text"> 
-                        MBK Group is a leading real estate development company in India, specializing in luxury residential projects. With a commitment to excellence and innovation, we create iconic living spaces that redefine urban living. Our portfolio includes prestigious developments like in India, offering world-class amenities and unparalleled lifestyle experiences. 
+                        Briston is a leading real estate development company in India, specializing in luxury residential projects. With a commitment to excellence and innovation, we create iconic living spaces that redefine urban living. Our portfolio includes prestigious developments like in India, offering world-class amenities and unparalleled lifestyle experiences. 
                     </p>
                 </div>
                 <div className="header-right-sidebar__container__contact">
@@ -158,7 +165,7 @@ const [scrolled, setScrolled] = useState(false);
                             </div>
                             <div className="header-right-sidebar__container__list__content">
                                 <span className="header-right-sidebar__container__list__title">send email</span>
-                                <a href="mailto:info@mbkindia.com">info@mbkindia.com</a>
+                                <a href="mailto:info@briston.co.in">info@briston.co.in</a>
                             </div>
                         </li>
                         <li className="header-right-sidebar__container__list__item">

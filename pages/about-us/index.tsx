@@ -7,8 +7,9 @@ import Footer from "../components/footer";
 import TopHeader from "../components/about/top_header";
 import AboutSection from "../components/about/about_section";
 import TeamSection from "../components/about/team_section";
-import ProfileSection from "../components/about/profile_section";
-import ProfileBook from "../components/about/profile_book";
+import MobileTeamSection from "../components/about/mobile_team_section";
+
+
 import { useMediaQuery } from 'react-responsive';
 
 
@@ -27,21 +28,22 @@ export default function Home() {
     <>
       <Head>
        <meta name="color-scheme" content="light" />
-       <title>About MBK India | Leading Developer of Luxury Real Estate Projects</title>
-        <meta name="description" content="Learn about MBK India’s legacy in real estate development, delivering premium projects built on innovation, quality, trust and customer excellence."></meta>
-        <meta name="keywords" content="About MBK India, real estate company India, real estate developers, luxury builders India, company profile MBK"></meta>
+       <title>About Briston | Leading Developer of Luxury Real Estate Projects</title>
+        <meta name="description" content="Learn about Briston legacy in real estate development, delivering premium projects built on innovation, quality, trust and customer excellence."></meta>
+        <meta name="keywords" content="About Briston, real estate company India, real estate developers, luxury builders India, company profile Briston"></meta>
         <link rel="preconnect" href="https://fonts.googleapis.com/" />
         <link rel="preconnect" href="https://fonts.gstatic.com/" />
         <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&amp;display=swap" rel="stylesheet" />
         <link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@160..700&amp;family=Saira:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet" />
-        
       </Head>
     <div className="page-wrapper">
       <Header />
       <TopHeader />
       <AboutSection />
-      {!isMobile && <ProfileSection />}
-      {isMobile && <TeamSection />}
+      {/* {!isMobile && <ProfileSection />}
+      {isMobile && <TeamSection />} */}
+      {!isMobile &&<TeamSection />}
+      {isMobile && <MobileTeamSection />}
       <Footer />
     </div>
      

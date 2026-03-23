@@ -1,4 +1,4 @@
-
+import Image from "next/image";
 export default function AboutSection() {
   return (
     <>
@@ -8,7 +8,7 @@ export default function AboutSection() {
                     <div className="col-lg-12">
                         <div className="sec-title text-center">
                             <h2 className="sec-title__title bw-split-in-left">
-                                Welcome to MBK Group
+                                Welcome to Briston World
                             </h2>
                         </div>
                     </div>
@@ -18,7 +18,16 @@ export default function AboutSection() {
                         <div className="about-one__image">
                             <div className="about-one__image__item">
                                 <div className="about-one__image__item__inner hover:shine">
-                                    <img src="/images/21.jpg" alt="about" width="100%" className="about-one__image__one" />
+                                    {/* <img src="/images/21.jpg" alt="about" width="100%" className="about-one__image__one" /> */}
+                                    <Image 
+                                        src="/images/MBK-Website_About_Us.jpg" 
+                                        alt="About Briston Group" 
+                                        priority
+                                        fetchPriority="high"
+                                        className="object-cover"
+                                        height="500"
+                                        width="650"
+                                    />
                                 </div>
                                
                             </div>
@@ -42,7 +51,7 @@ export default function AboutSection() {
                                 </h3>
                             </div>
                             <p className="about-one__text wow fadeInUp" data-wow-duration='1500ms' data-wow-delay='300ms'>
-                                MBK Group is a leading real estate development company in India, specializing in luxury residential projects. With a commitment to excellence and innovation, we create iconic living spaces that redefine urban living. Our portfolio includes prestigious developments like in India, offering world-class amenities and unparalleled lifestyle experiences.
+                                Briston Group is a leading real estate development company in India, specializing in luxury residential projects. With a commitment to excellence and innovation, we create iconic living spaces that redefine urban living. Our portfolio includes prestigious developments like in India, offering world-class amenities and unparalleled lifestyle experiences.
                             </p>
                             
                             <div className="about-one__features">

@@ -26,22 +26,22 @@ export default function Page11({dispatch,page}:{dispatch:any,page:number}) {
                         <div className="col-lg-6">
                           <h4 className="prom-title-1">Corporate Social Responsibility</h4>
                           <p className="text-p">
-                              MBK believes in giving back to society.
+                              Briston believes in giving back to society.
                               Through education, healthcare, and
-                              environmental initiatives, MBK strives to
+                              environmental initiatives, Briston strives to
                               uplift communities and build a more
                               sustainable future for all.
                           </p>
                         </div>
                         <div className="col-lg-6">
-                          <Image src={'/images/profile/P-06.png'} width={768} height={577} alt="The Mbk Promise" />
+                          <Image src={'/images/profile/P-06.png'} width={768} height={577} alt="The Briston Promise" />
                         </div>
                       </div>
                       <div className="row df-c">
                         <div className="col-lg-6">
                           <h4 className="prom-title-1">Sustainability & Design Philosophy</h4>
                           <p className="text-p">
-                              MBK’s design philosophy combines
+                              Briston’s design philosophy combines
                               modern architecture with environmental
                               consciousness. Every project uses
                               energy-efficient systems, green
@@ -51,13 +51,13 @@ export default function Page11({dispatch,page}:{dispatch:any,page:number}) {
                           </p>
                         </div>
                         <div className="col-lg-6">
-                          <Image src={'/images/profile/P-07.png'} width={768} height={577} alt="The Mbk Promise" />
+                          <Image src={'/images/profile/P-07.png'} width={768} height={577} alt="The Briston Promise" />
                         </div>
                       </div>
                     </div>
                   </div>
                   <div className="book__page-back full-page">
-                    <Image src="/images/profile/01(565x800).jpg" alt="MBK" width={565} height={801}/>
+                    <Image src="/images/profile/01(565x800).jpg" alt="Briston" width={565} height={801}/>
                   </div>
                 </label>
     </>

@@ -58,7 +58,7 @@ export default function ProfileSection() {
               <h6 className="sec-title__tagline bw-split-in-right">About Us</h6>
               <span className=""></span>
               </div>
-              <h3 className="sec-title__title bw-split-in-left">Visionaries behind MBK</h3>
+              <h3 className="sec-title__title bw-split-in-left">Visionaries behind Briston</h3>
           </div>
              <div className="cover">
               <div className="book">

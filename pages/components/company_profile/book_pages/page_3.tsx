@@ -43,30 +43,30 @@ export default function Page3({dispatch,page}:{dispatch:any,page:number}) {
                       <div className="row">
                         <div className="col-lg-4">
                           <img  src="/images/profile/mahadev.png"/>
-                          <span className="mbk-t">M</span>
+                          <span className="Briston-t">M</span>
                         </div>
                         <div className="col-lg-4">
                           <img  src="/images/profile/balaji.png"/>
-                          <span className="mbk-t">B</span>
+                          <span className="Briston-t">B</span>
                         </div>
                         <div className="col-lg-4">
                           <img  src="/images/profile/khatushyam_ji.png"/>
-                          <span className="mbk-t">K</span>
+                          <span className="Briston-t">K</span>
                         </div>
                       </div>
                       <div className="row">
                           <div className="col-lg-12 pt-2">
-                              <h3 className="abt-hd">The Spirit and Symbolism Behind The MBK Identity</h3>
+                              <h3 className="abt-hd">The Spirit and Symbolism Behind The Briston Identity</h3>
                               <p className="abt-txt"><b>Where Divine Inspiration Meets Timeless Design</b></p>
-                              <p className="abt-txt">At MBK Luxury Real Estate Group, our identity is not just a mark - it is a philosophy, a divine
-                                confluence of spirituality, vision, and purpose. The name MBK is derived from sacred
+                              <p className="abt-txt">At Briston Luxury Real Estate Group, our identity is not just a mark - it is a philosophy, a divine
+                                confluence of spirituality, vision, and purpose. The name Briston is derived from sacred
                                 inspirations, symbolizing the eternal blessings and guiding forces that shape our journey in
                                 the world of real estate. Every element of our emblem - from its sacred geometry to its colors
                                 and symbols - has been thoughtfully chosen to reflect our ethos of growth, prosperity, and
                                 excellence.
                               </p>
                               <p className="abt-txt">
-                                  <b>Each letter of MBK draws its strength from revered deities, representing protection, prosperity, and progress:</b>
+                                  <b>Each letter of Briston draws its strength from revered deities, representing protection, prosperity, and progress:</b>
                               </p>
                           </div>
                       </div>
@@ -75,7 +75,7 @@ export default function Page3({dispatch,page}:{dispatch:any,page:number}) {
                             <div className="tdf">
                               <span>
                                 <img src={'/images/profile/small_icon.png'} />
-                                The Divine Foundation of MBK
+                                The Divine Foundation of Briston
                               </span>
                             </div>
                         </div>
@@ -93,12 +93,12 @@ export default function Page3({dispatch,page}:{dispatch:any,page:number}) {
                           <p className="abt-txt">
                             <b>K stands for Khatu Shyam Ji and Maa Kali</b> - embodiments of courage, victory, and divine
                             energy. They inspire us to overcome challenges with faith and fortitude while ensuring that
-                            every MBK creation carries the essence of positivity, power, and purpose.
+                            every Briston creation carries the essence of positivity, power, and purpose.
 
                           </p>
                         </div>
                         <p className="abt-txt pt-2">
-                          Together, these divine forces form the spiritual cornerstone of MBK - guiding us as we design, develop, and deliver extraordinary real estate experiences.
+                          Together, these divine forces form the spiritual cornerstone of Briston - guiding us as we design, develop, and deliver extraordinary real estate experiences.
                         </p>
                       </div>
                         {/* <div className="page__number">5</div> */}

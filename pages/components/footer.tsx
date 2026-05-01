@@ -2,97 +2,93 @@ import Link from "next/link";
 export default function Footer() {
   return (
     <>
-         <footer className="main-footer mt-0">
+        <footer className="main-footer">
             <div className="main-footer__top">
                 <div className="container">
-                    <div className="row gutter-y-50">
-                        <div className="col-md-4 col-lg-4 col-xl-4 wow fadeInUp" data-wow-delay="00ms">
+                    <div className="row gutter-y-40">
+                        <div className="col-lg-4 col-md-12 wow fadeInUp" data-wow-delay="0ms">
                             <div className="footer-widget footer-widget--about">
-                                <Link href="/" className="footer-widget__logo">
-                                   <img src="images/logo.png" alt="Briston Group Logo" />
-                                    {/* Briston */}
+                                <Link href="/" className="footer-widget__logo mb-4 d-inline-block">
+                                    <img src="images/logo.png" alt="Briston Group Logo" className="img-fluid" />
                                 </Link>
-                               
-                                <div className="footer-widget__social-links">
-                                    <a href="https://www.facebook.com/bristonworld" target="_blank"><i className="fab fa-facebook-f" aria-hidden="true"></i><span className="sr-only">Facebook</span></a>
-                                    <a href="https://www.youtube.com/@bristonworld" target="_blank"><i className="fab fa-youtube"></i> <span className="sr-only">Youtube</span></a>
-                                    <a href="https://www.instagram.com/bristonworld" target="_blank"><i className="fab fa-instagram" aria-hidden="true"></i><span className="sr-only">Instagram</span></a>
-                                    <a href="https://www.linkedin.com/company/bristonworld"  target="_blank"><i className="fab fa-linkedin-in" aria-hidden="true"></i><span className="sr-only">Linkedin</span></a>
+                                <p className="footer-about-text">
+                                    Briston is a leading real estate development company in India, specializing in luxury residential projects. With a commitment to excellence and innovation, we create iconic living spaces that redefine urban living.
+                                </p>
+                                <div className="footer-widget__social-links mt-4">
+                                    <a href="https://www.facebook.com/bristonworld" target="_blank" rel="noopener noreferrer">
+                                        <i className="fab fa-facebook-f"></i>
+                                        <span className="sr-only">Facebook</span>
+                                    </a>
+                                    <a href="https://www.youtube.com/@bristonworld" target="_blank" rel="noopener noreferrer">
+                                        <i className="fab fa-youtube"></i>
+                                        <span className="sr-only">Youtube</span>
+                                    </a>
+                                    <a href="https://www.instagram.com/bristonworld" target="_blank" rel="noopener noreferrer">
+                                        <i className="fab fa-instagram"></i>
+                                        <span className="sr-only">Instagram</span>
+                                    </a>
+                                    <a href="https://www.linkedin.com/company/bristonworld" target="_blank" rel="noopener noreferrer">
+                                        <i className="fab fa-linkedin-in"></i>
+                                        <span className="sr-only">Linkedin</span>
+                                    </a>
                                 </div>
                             </div>
                         </div>
-                        <div className="col-md-4 col-lg-4 col-xl-4 wow fadeInUp" data-wow-delay="100ms">
+
+                        <div className="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="100ms">
                             <div className="footer-widget footer-widget--links">
                                 <h2 className="footer-widget__title">Quick Links</h2>
                                 <ul className="list-unstyled footer-widget__links">
-                                    <li>
-                                        <i className="fas fa-circle"></i>
-                                        <Link href="/">Home</Link>
-                                    </li>
-                                    <li>
-                                        <i className="fas fa-circle"></i>
-                                        <Link href="/residential">Residential</Link>
-                                    </li>
-                                     <li>
-                                        <i className="fas fa-circle"></i>
-                                        <Link href="/commercial">Commercial</Link>
-                                    </li>
-                                     <li>
-                                        <i className="fas fa-circle"></i>
-                                        <Link href="/retail">Retail</Link>
-                                    </li>
-                                    <li>
-                                        <i className="fas fa-circle"></i>
-                                        <Link href="/township">Township</Link>
-                                    </li>
-                                     <li>
-                                        <i className="fas fa-circle"></i>
-                                        <Link href="/about-us">About Us</Link>
-                                    </li>
-                                    <li>
-                                        <i className="fas fa-circle"></i>
-                                        <Link href="/contact-us">Contact Us</Link>
-                                    </li>
+                                    <li><i className="fas fa-circle"></i><Link href="/">Home</Link></li>
+                                    <li><i className="fas fa-circle"></i><Link href="/residential">Residential</Link></li>
+                                    <li><i className="fas fa-circle"></i><Link href="/commercial">Commercial</Link></li>
+                                    <li><i className="fas fa-circle"></i><Link href="/retail">Retail</Link></li>
+                                    <li><i className="fas fa-circle"></i><Link href="/township">Township</Link></li>
+                                    <li><i className="fas fa-circle"></i><Link href="/about-us">About Us</Link></li>
+                                    <li><i className="fas fa-circle"></i><Link href="/contact-us">Contact Us</Link></li>
                                 </ul>
                             </div>
                         </div>
-                        <div className="col-md-4 col-lg-4 col-xl-4 wow fadeInUp">
-                             <div className="footer-widget footer-widget--links">
-                                 <h2 className="footer-widget__title">Address</h2>
-                                 <p className="footer-widget__text">Briston India Pvt. Ltd.</p>
+
+                        <div className="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="200ms">
+                            <div className="footer-widget footer-widget--contact">
+                                <h2 className="footer-widget__title">Head Office</h2>
+                                <p className="footer-widget__text fw-bold text-white mb-2">Briston India Pvt. Ltd.</p>
                                 <p className="footer-widget__text">
                                     Unit No-203, 2nd floor, Tower- A,<br/>
-                                    Spazedge Towers, sector-47, <br/>
+                                    Spazedge Towers, Sector-47, <br/>
                                     Sohna Road, Gurugram, Haryana,<br/>
-                                    India , Pin- 122018
-                                </p> 
-                             </div>
+                                    India, Pin- 122018
+                                </p>
+                                <div className="mt-4">
+                                    <p className="footer-widget__text mb-1">
+                                        <i className="fas fa-envelope me-2 text-primary"></i> info@bristonworld.com
+                                    </p>
+                                    <p className="footer-widget__text">
+                                        <i className="fas fa-phone-alt me-2 text-primary"></i> +91 123 456 7890
+                                    </p>
+                                </div>
+                            </div>
                         </div>
                     </div>
-                    <div className="row pt-4">
-                        <div className="col-12">
-                            <p className="footer-widget__text"> 
-                               Briston is a leading real estate development company in India, specializing in luxury residential projects. With a commitment to excellence and innovation, we create iconic living spaces that redefine urban living. Our portfolio includes prestigious developments like in India, offering world-class amenities and unparalleled lifestyle experiences. 
+                </div>
+            </div>
+            
+            <div className="main-footer__bottom wow fadeInUp" data-wow-delay="0ms">
+                <div className="container">
+                    <div className="row align-items-center">
+                        <div className="col-md-6 text-center text-md-start">
+                            <p className="main-footer__copyright mb-0">
+                                &copy; {new Date().getFullYear()} Briston India Private Limited. All Rights Reserved.
+                            </p>
+                        </div>
+                        <div className="col-md-6 text-center text-md-end mt-3 mt-md-0">
+                            <p className="main-footer__copyright mb-0">
+                                Crafted with Excellence for Luxury Living.
                             </p>
                         </div>
                     </div>
                 </div>
-            </div>
-            <div className="main-footer__bottom  wow fadeInUp th-color-2" data-wow-delay="00ms">
-                <div className="container">
-                    <div className="main-footer__bottom__inner">
-                        <p className="main-footer__copyright"> &copy; Copyright <span className="dynamic-year"></span> Briston India Private Limited.</p>
-                         {/* <ul className="main-footer__bottom__list list-unstyled">
-                            <li><Link href="/contact">Contact Us</Link></li>
-                        </ul>  */}
-                    </div>
-                </div>
-            </div>
-            <div className="main-footer__shape-one">
-                <img src="images/footer-1-2.png" alt="image" />
-            </div>
-            <div className="main-footer__shape-two">
-                <img src="images/footer-1-1.png" alt="image" />
             </div>
         </footer>
     </>

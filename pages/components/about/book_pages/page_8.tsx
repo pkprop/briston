@@ -67,7 +67,7 @@ export default function Page8({dispatch,page}:{dispatch:any,page:number}) {
                              </div>
                              <div className="col-lg-12 pr">
                                <p className="vis-text">
-                                 At MBK Luxury Real Estate Group, our mission is to blend
+                                 At Briston Luxury Real Estate Group, our mission is to blend
                                  spirituality with sophistication, delivering developments that
                                  inspire pride and prosperity.
                                  We strive to craft each project
@@ -87,7 +87,7 @@ export default function Page8({dispatch,page}:{dispatch:any,page:number}) {
                              </div>
                              <div className="col-lg-12 pr">
                                <p className="vis-text">
-                                <b>Faith and Purpose:</b> Every MBK creation begins with divine
+                                <b>Faith and Purpose:</b> Every Briston creation begins with divine
                                  blessings and is guided by a higher purpose that aligns vision
                                  with virtue.
                                </p>
@@ -115,7 +115,7 @@ export default function Page8({dispatch,page}:{dispatch:any,page:number}) {
                                  Our projects are more than properties; they are living legacies designed to inspire generations to come.
                                </p>
                                <p className="vis-text-2">
-                                 <b>MBK Luxury Real Estate Group:</b>          
+                                 <b>Briston Luxury Real Estate Group:</b>          
                                   Building a Future Blessed by Faith, Strengthened by Vision, and Defined by Excellence.
                                </p>
                              </div>

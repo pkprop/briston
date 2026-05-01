@@ -28,17 +28,17 @@ export default function Page5({dispatch,page}:{dispatch:any,page:number}) {
                               <div className="col-lg-12 p-0-2">
                                 <h3 className="page-heading txt-th">Message from the Founders</h3>
                                 <p className="abt-txt">
-                                  At MBK, we don’t just build projects — we build possibilities, emotions, and experiences that
+                                  At Briston, we don’t just build projects — we build possibilities, emotions, and experiences that
                                   last a lifetime. Real estate, for us, transcends the conventional notion of concrete and glass.
                                   It’s a sacred responsibility — to shape environments where people thrive, families grow, and
                                   communities come alive. Every project is a manifestation of our belief that true luxury lies not
                                   just in aesthetics, but in the harmony between purpose and progress. With more than four
-                                  decades of combined experience in the real estate and development space, MBK is driven by
+                                  decades of combined experience in the real estate and development space, Briston is driven by
                                   a clear mission: to redefine Indian luxury real estate by setting new standards in quality,
                                   transparency, and visionary design. We believe that every square foot we develop must carry
                                   meaning — grounded in trust, elevated by innovation, and guided by integrity. As we look to
                                   the future, we remain committed to shaping communities that reflect the aspirations of a new
-                                  India — sophisticated, sustainable, and soulfully designed. Because at MBK, we don’t just
+                                  India — sophisticated, sustainable, and soulfully designed. Because at Briston, we don’t just
                                   create spaces to live in. We will create places to belong. Our commitment is to deliver not just
                                   homes, but elevated living experiences — spaces that inspire, nurture, and endure.
                                 </p>

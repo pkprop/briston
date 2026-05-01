@@ -34,73 +34,61 @@ export default function MainSlider() {
                 }}
               >
         <SwiperSlide className="active">
-        <div className="item ">
-                    <div className="main-slider-two__item">
-                        <div className="main-slider-two__bg" 
-                        // style={{ backgroundImage: "url(images/t3.jpg)" }}
-                        >
-                          <Image 
-                              src="/images/t3.jpg" 
-                              alt="About Briston Group" 
-                              priority
-                              fill
-                              fetchPriority="high"
-                              className="object-cover"
-                              // height="500"
-                              // width="1175"
-                          />
-                        </div>
-                        <div className="container">
-                            <div className="row gutter-y-40 align-items-end">
-                                <div className="col-xl-8 col-lg-9 col-md-12">
-                                    <div className="main-slider-two__content">
-                                        <h2 className="main-slider-two__title">Everything You Need, <span> Everywhere</span>  You Look .</h2>
-                                        <p className="main-slider-two__text">
-                                            The township is designed to be a self-sufficient ecosystem, where every essential service and amenity is within easy reach.
-                                        </p>
-                                       
-                                    </div>
+            <div className="item">
+                <div className="main-slider-two__item">
+                    <div className="main-slider-two__bg relative overflow-hidden">
+                        <Image 
+                            src="/images/slider-township-1.png" 
+                            alt="Luxury Township Ecosystem" 
+                            priority
+                            fill
+                            fetchPriority="high"
+                            className="object-cover"
+                        />
+                    </div>
+                    <div className="container">
+                        <div className="row gutter-y-40 align-items-end">
+                            <div className="col-xl-8 col-lg-9 col-md-12">
+                                <div className="main-slider-two__content glass-effect-dark">
+                                    <h2 className="main-slider-two__title text-white">Everything You Need, <br /> <span className="text-primary-color">Everywhere</span> You Look.</h2>
+                                    <p className="main-slider-two__text text-white/90">
+                                        The township is designed to be a self-sufficient ecosystem, where every essential service and amenity is within easy reach.
+                                    </p>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
+            </div>
         </SwiperSlide>
         <SwiperSlide>
-        <div className="item">
-                    <div className="main-slider-two__item">
-                        <div className="main-slider-two__bg" 
-                        // style={{ backgroundImage: "url(images/t4.jpg)" }}
-                        >
-                          <Image 
-                              src="/images/t4.jpg" 
-                              alt="About Briston Group" 
-                              priority
-                              fill
-                              fetchPriority="high"
-                              className="object-cover"
-                              // height="500"
-                              // width="1175"
-                          />
-                        </div>
-                        <div className="container">
-                            <div className="row gutter-y-40 align-items-end">
-                                <div className="col-xl-8 col-lg-9 col-md-12">
-                                    <div className="main-slider-two__content">
-                                        <h2 className="main-slider-two__title">
-                                            A Designed for <span>  Connection </span> and Convenience.
-                                        </h2>
-                                        <p className="main-slider-two__text">
-                                            The township fosters a sense of belonging and community, with thoughtfully designed spaces that encourage interaction and engagement among residents.
-                                        </p>
-                                       
-                                    </div>
+            <div className="item">
+                <div className="main-slider-two__item">
+                    <div className="main-slider-two__bg relative overflow-hidden">
+                        <Image 
+                            src="/images/slider-township-2.png" 
+                            alt="Community Connection" 
+                            fill
+                            className="object-cover"
+                        />
+                    </div>
+                    <div className="container">
+                        <div className="row gutter-y-40 align-items-end">
+                            <div className="col-xl-8 col-lg-9 col-md-12">
+                                <div className="main-slider-two__content glass-effect-dark">
+                                    <h2 className="main-slider-two__title text-white">Designed for <br /> <span className="text-primary-color">Connection</span> and Convenience.</h2>
+                                    <p className="main-slider-two__text text-white/90">
+                                        Our township fosters a sense of belonging and community, with thoughtfully designed spaces that encourage interaction and engagement.
+                                    </p>
                                 </div>
                             </div>
                         </div>
                     </div>
-                </div> 
+                </div>
+            </div> 
         </SwiperSlide>
+
+
       </Swiper>
                 
                 

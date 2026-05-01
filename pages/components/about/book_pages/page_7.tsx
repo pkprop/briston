@@ -38,12 +38,12 @@ export default function Page7({dispatch,page}:{dispatch:any,page:number}) {
                                        architectural realities that stand as testaments to
                                        precision, sustainability, and excellence. His
                                        technical expertise and executional discipline
-                                       ensure that every MBK project upholds the
+                                       ensure that every Briston project upholds the
                                        highest standards of design innovation,
                                        environmental harmony, and structural integrity.
                                        Known for his strategic foresight and practical
                                        insight, Mr. Sharma brings together creativity and
-                                       technical mastery to drive MBK’s mission
+                                       technical mastery to drive Briston’s mission
                                        
                                    </p>
                                </div>
@@ -59,27 +59,27 @@ export default function Page7({dispatch,page}:{dispatch:any,page:number}) {
                                    completion, reflects perfection and purpose. Guided by his belief in meticulous
                                    planning and flawless execution, he leads teams with clarity, commitment, and
                                    collaboration, ensuring seamless integration between architecture, engineering,
-                                   and design aesthetics. Under his leadership, MBK has emerged as a symbol of
+                                   and design aesthetics. Under his leadership, Briston has emerged as a symbol of
                                    trust, quality, and forward-thinking development. Each project under his
                                    supervision is a harmonious blend of modern luxury, functional design, and
                                    sustainable innovation, designed to meet the aspirations of today while
                                    anticipating the needs of tomorrow. He emphasizes the importance of green
                                    architecture, energy efficiency, and community-centric layouts, ensuring that
-                                   every MBK creation not only stands the test of time but also contributes positively
-                                   to its surroundings. Mr. Sharma’s philosophy aligns deeply with MBK’s promise of
-                                   perfection, efficiency, and enduring value. He envisions MBK not just as a
+                                   every Briston creation not only stands the test of time but also contributes positively
+                                   to its surroundings. Mr. Sharma’s philosophy aligns deeply with Briston’s promise of
+                                   perfection, efficiency, and enduring value. He envisions Briston not just as a
                                    developer of luxury spaces, but as a creator of holistic environments that nurture
                                    well-being, foster social connection, and celebrate architectural excellence. His
                                    approach to leadership is rooted in integrity, discipline, and an unrelenting pursuit
-                                   of quality, qualities that have shaped MBK’s identity in the competitive world of
-                                   real estate. Under his guidance, MBK continues to set new benchmarks in luxury
+                                   of quality, qualities that have shaped Briston’s identity in the competitive world of
+                                   real estate. Under his guidance, Briston continues to set new benchmarks in luxury
                                    real estate, consistently creating spaces that inspire, endure, and elevate
                                    lifestyles. From expansive farm estates and modern residential enclaves to
                                    integrated townships and infrastructure projects, his influence can be seen in
-                                   MBK’s growing portfolio of iconic developments. Each creation reflects his
+                                   Briston’s growing portfolio of iconic developments. Each creation reflects his
                                    unwavering belief that great design is not just about beauty—it’s about balance,
                                    purpose, and sustainability. Through innovation, dedication, and visionary
-                                   leadership, Mr. Sachin Sharma has positioned MBK as a name synonymous with
+                                   leadership, Mr. Sachin Sharma has positioned Briston as a name synonymous with
                                    sophistication, sustainability, and timeless elegance—a brand that transforms
                                    every project into a living experience, every structure into a legacy, and every
                                    vision into reality.
@@ -111,7 +111,7 @@ export default function Page7({dispatch,page}:{dispatch:any,page:number}) {
                                      His unmatched foresight and entrepreneurial spirit
                                      have guided landmark ventures in luxury real estate,
                                      sales leadership, and technology-driven property
-                                     solutions. As the Founder of MBK Luxury Real Estate
+                                     solutions. As the Founder of Briston Luxury Real Estate
                                      Group, he continues to redefine how people live,
                                      invest, and experience real estate — blending divine
                                      inspiration with world-class professionalism. A
@@ -139,10 +139,10 @@ export default function Page7({dispatch,page}:{dispatch:any,page:number}) {
                                      Award. These accolades reflect his leadership, innovation, and enduring influence in
                                      shaping India’s evolving real estate ecosystem. For Mr. Gehlot, real estate is not
                                      merely a business — it is a legacy built on trust, transparency, and transformation.
-                                     Guided by faith and driven by purpose, he continues to lead MBK Luxury Real Estate
+                                     Guided by faith and driven by purpose, he continues to lead Briston Luxury Real Estate
                                      Group with humility, vision, and clarity, ensuring that every project reflects the
                                      company’s core values of divinity, excellence, and enduring value. Under his
-                                     leadership, MBK stands as a symbol of what is possible when integrity meets
+                                     leadership, Briston stands as a symbol of what is possible when integrity meets
                                      innovation and when vision is guided by purpose — a legacy that continues to inspire
                                      the next generation of Indian real estate.
      

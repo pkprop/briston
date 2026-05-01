@@ -37,10 +37,10 @@ export default function Page4({dispatch,page}:{dispatch:any,page:number}) {
                                 <img src={'/images/profile/emblem.png'} />
                               </div>
                               <div className="col-lg-9 pl-0">
-                                <p className="abt-txt-2">The hexagonal emblem at the heart of the MBK logo is inspired by the Shree Yantra
+                                <p className="abt-txt-2">The hexagonal emblem at the heart of the Briston logo is inspired by the Shree Yantra
                                     of Goddess Lakshmi, the universal symbol of abundance, harmony, and prosperity.
                                     The six sides represent balance - between heaven and earth, material and spiritual,
-                                    creation and continuity. For MBK, this geometry reflects the very foundation of real
+                                    creation and continuity. For Briston, this geometry reflects the very foundation of real
                                     estate - structure, symmetry, and growth - all harmoniously aligned with divine
                                     blessings.</p>
                               </div>
@@ -66,11 +66,11 @@ export default function Page4({dispatch,page}:{dispatch:any,page:number}) {
                               </div>
                               <div className="col-lg-12">
                                 <p className="abt-txt-2">
-                                  The color palette of the MBK identity carries profound meaning rooted in both spirituality and global
+                                  The color palette of the Briston identity carries profound meaning rooted in both spirituality and global
       luxury aesthetics. The Royal Blue reflects Lord Shani Dev's divine energy - a hue that stands for integrity,
       depth, discipline, and trust. It represents our unwavering commitment to ethical excellence and stable
       growth. The Gold gradient signifies the blessings of Lord Kuber, the divine custodian of wealth. It reflects
-      prosperity, opulence, and success - values synonymous with MBK's approach to luxury real estate.
+      prosperity, opulence, and success - values synonymous with Briston's approach to luxury real estate.
       Together, blue and gold form a perfect harmony - the union of faith and fortune, tradition and innovation,
       design and destiny.
       
@@ -88,11 +88,11 @@ export default function Page4({dispatch,page}:{dispatch:any,page:number}) {
                               </div>
                               <div className="col-lg-12">
                                 <p className="abt-txt-2">
-                                    At MBK Luxury Real Estate Group, we believe that every structure is more than architecture - it is a
+                                    At Briston Luxury Real Estate Group, we believe that every structure is more than architecture - it is a
                                     manifestation of vision, energy, and divine intent. Our projects span Residential, Commercial, and
                                     Hospitality segments, each crafted to international standards of design and quality. Yet beyond luxury,
                                     our foundation remains spiritual - guided by divine inspiration and dedicated to creating environments
-                                    that nurture prosperity, happiness, and holistic well-being. The MBK emblem serves as our eternal
+                                    that nurture prosperity, happiness, and holistic well-being. The Briston emblem serves as our eternal
                                     reminder that real estate, when built with faith and integrity, becomes more than property - it becomes a
                                     legacy of purpose and prosperity.
       
@@ -105,17 +105,17 @@ export default function Page4({dispatch,page}:{dispatch:any,page:number}) {
                                   <div className="tdf">
                                     <span>
                                       <img src={'/images/profile/small_icon.png'} />
-                                      MBK - The Divine Blueprint of Modern Real Estate
+                                      Briston - The Divine Blueprint of Modern Real Estate
                                     </span>
                                   </div>
                               </div>
                               <div className="col-lg-12">
                                 <p className="abt-txt-2">
-                                    In essence, the MBK identity stands at the intersection of spiritual wisdom and global sophistication. It
+                                    In essence, the Briston identity stands at the intersection of spiritual wisdom and global sophistication. It
       celebrates India's sacred heritage while embracing the precision, innovation, and design sensibilities of
       the modern world. Every color, line, and symbol is a testament to our belief that success is not merely
       constructed - it is consecrated. Under the blessings of Mahakaal, Balaji, Khatu Shyam Ji, Maa Kali, and
-      Mahalakshmi, and with the energy of the Sun, Moon, and Kuber, MBK Luxury Real Estate Group continues
+      Mahalakshmi, and with the energy of the Sun, Moon, and Kuber, Briston Luxury Real Estate Group continues
       to redefine the meaning of growth - one divine creation at a time.
       
       
@@ -124,15 +124,15 @@ export default function Page4({dispatch,page}:{dispatch:any,page:number}) {
                             </div>
                             <div className="d-flex pt-2 abt-footer">
                               <div className="fc">
-                                <img src="/images/profile/small_icon_2.png" alt="mbk" />
+                                <img src="/images/profile/small_icon_2.png" alt="Briston" />
                                 <h6>Guided by blessings.</h6>
                               </div>
                               <div className=" fc">
-                                <img src="/images/profile/small_icon_2.png" alt="mbk" />
+                                <img src="/images/profile/small_icon_2.png" alt="Briston" />
                                 <h6>Built with belief.</h6>
                               </div>
                               <div className=" fc">
-                                <img src="/images/profile/small_icon_2.png" alt="mbk" />
+                                <img src="/images/profile/small_icon_2.png" alt="Briston" />
                                 <h6>Dedicated to excellence.</h6>
                               </div>
                             </div>
@@ -142,18 +142,18 @@ export default function Page4({dispatch,page}:{dispatch:any,page:number}) {
                           <div className="page__content">
                             <div className="row">
                               <div className="col-lg-12 mt-4">
-                                <Image className="m-a" src={'/images/profile/MBK_Table.png'} width={400} height={400} alt="" />
+                                <Image className="m-a" src={'/images/profile/Briston_Table.png'} width={400} height={400} alt="" />
                               </div>
                               <div className="col-lg-12 p-0-2">
-                                <h3 className="page-heading txt-th">About MBK Luxury Real Estate Group</h3>
+                                <h3 className="page-heading txt-th">About Briston Luxury Real Estate Group</h3>
                                 <p className="abt-txt">
-                                  Founded in 2025, MBK Luxury Real Estate Group represents the new era of Indian real estate
+                                  Founded in 2025, Briston Luxury Real Estate Group represents the new era of Indian real estate
                                     excellence where divine inspiration meets global development standards. Established by
-                                    three visionary leaders - Amit Kumar Gehlot, Sachin Sharma, and Akshay Khatana - MBK was
+                                    three visionary leaders - Amit Kumar Gehlot, Sachin Sharma, and Akshay Khatana - Briston was
                                     born with a mission to redefine luxury living through trust, innovation, and timeless design.
                                     Blessed by Mahakaal Ji, Balaji, Khatu Shyam Ji, and Maa Kali & Shri Vishnu Dwarkadhish Ji.
-                                    MBK merges spirituality with sophistication, creating developments that embody prosperity,
-                                    faith, and lasting value. At the heart of MBK is a culture shaped by faith, legacy, integrity, and
+                                    Briston merges spirituality with sophistication, creating developments that embody prosperity,
+                                    faith, and lasting value. At the heart of Briston is a culture shaped by faith, legacy, integrity, and
                                     innovation. These aren’t just words to us — they are principles that influence every decision
                                     we make, every partnership we build, and every detail we execute. We build with conscience,
                                     lead with clarity, and aspire to leave behind not just a portfolio of projects, but a legacy of

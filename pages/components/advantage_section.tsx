@@ -5,142 +5,76 @@ export default function AdvantageSection() {
       
         <section className="about-one section-space" id="about">
             <div className="container">
-                <div className="row">
-                    <div className="col-lg-12">
-                        <div className="sec-title text-center">
-                            <h2 className="sec-title__title bw-split-in-left">
-                                Briston is a leading real estate company with a deep commitment to the people we serve.
-                            </h2>
-                        </div>
-                    </div>
-
-                </div>
-                <div className="row gutter-y-50">
-                    <div className="col-lg-6 wow fadeInLeft" data-wow-duration='1500ms' data-wow-delay='300ms'>
-                        <div className="about-one__image">
-                            <div className="about-one__image__item">
-                                <div className="about-one__image__item__inner hover:shine relative w-full">
-                                    {/* <img src="/images/1.jpg" alt="about" loading="lazy" width="100%" className="about-one__image__one" /> */}
-                                    <Image 
-                                        src="/images/1.jpg" 
-                                        alt="About Briston" 
-                                        priority
-                                        fill
-                                        fetchPriority="high"
-                                        className="object-cover about-one__image__one"
-                                        // height="500"
-                                        // width="1175"
-                                    />
-                                </div>
-                            </div>
-                            {/* <!-- <div className="about-one__image__item-two hover:shine">
-                                <img src="assets/images/a2.jpg" alt="about" height="430" width="335" className="about-one__image__one">
-                            </div> --> */}
+                <div className="row align-items-center">
+                    <div className="col-lg-6 wow fadeInLeft" data-wow-delay="100ms">
+                        <div className="about-one__image relative min-h-[400px] rounded-2xl overflow-hidden shadow-2xl">
+                             <Image 
+                                src="/images/1.jpg" 
+                                alt="Briston Excellence" 
+                                fill
+                                className="object-cover"
+                            />
                         </div>
                     </div>
                     <div className="col-lg-6">
-                        <div className="about-one__content">
-                            <div className="sec-title text-start">
-                                <div className="sec-title__top justify-content-start">
-                                    <span className="line-left"></span>
-                                    <h6 className="sec-title__tagline bw-split-in-right">The Briston Advantage </h6>
-                                    <span className=""></span>
-                                </div>
-                                <h3 className="sec-title__title bw-split-in-left">
-                                    We are dedicated to creating exceptional spaces that blend modern design, premium quality, and innovative technology, ensuring comfort, style, and functionality for every client.
+                        <div className="about-one__content pt-4 lg:pt-0 lg:ps-5">
+                            <div className="sec-title text-start mb-4">
+                                <h6 className="sec-title__tagline bw-split-in-right">The Briston Advantage</h6>
+                                <h3 className="sec-title__title bw-split-in-left leading-tight">
+                                    Creating Exceptional Spaces with Modern Design & Premium Quality
                                 </h3>
                             </div>
-                            <p data-wow-duration='1500ms' data-wow-delay='300ms'>
-                               Briston Group is a leading real estate solutions company with a deep commitment to the people we serve. We take a dynamic and decisive approach to identifying high-potential property opportunities and transforming them into thriving residential and commercial projects. Our straightforward and effective business model focuses on delivering premium developments and comprehensive real estate services, from concept to completion.
+                            <p className="mb-4 text-muted">
+                               Briston Group is a leading real estate solutions company with a deep commitment to excellence. We identify high-potential property opportunities and transform them into thriving residential and commercial projects.
                             </p>
-                            <p  className="about-one__text wow fadeInUp" data-wow-duration='1500ms' data-wow-delay='300ms'>
-                                Headquartered in India and supported by a strong network of associate firms, we provide world-class real estate consultancy and investment guidance across the globe. In India, we assist investors, developers, and modern homeowners in establishing and expanding their property portfolios. With extensive market knowledge and experience, we guide our clients through every stage of the process, offering tailored solutions to bring their vision to life in the most efficient and impactful way possible.
-                            </p>
-                            <div className="about-one__features">
-                                <ul className="about-one__features__list list-unstyled">
-                                    <li className="wow fadeInUp" data-wow-duration="1500ms">
-                                        <i className="icon-check-star"></i>
-                                        <span>
-                                            Modern Design Aesthetics
-                                        </span>
-                                    </li>
-                                    <li className="wow fadeInUp" data-wow-duration="1600ms">
-                                        <i className="icon-check-star"></i>
-                                        <span>
-                                            Premium Quality Materials
-                                        </span>
-                                    </li>
-                                    <li className="wow fadeInUp" data-wow-duration="1700ms">
-                                        <i className="icon-check-star"></i>
-                                        <span>
-                                            Innovative Smart Technology
-                                        </span>
-                                    </li>
+                            <div className="about-one__features mb-5">
+                                <ul className="about-one__features__list list-unstyled grid grid-cols-1 md:grid-cols-2 gap-3">
+                                    {[
+                                        "Modern Design Aesthetics",
+                                        "Premium Quality Materials",
+                                        "Innovative Smart Technology",
+                                        "Sustainable Construction"
+                                    ].map((feature, i) => (
+                                        <li key={i} className="flex align-items-center gap-2">
+                                            <i className="fa fa-check-circle text-primary"></i>
+                                            <span>{feature}</span>
+                                        </li>
+                                    ))}
                                 </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-                            </div>
-                            {/* <!-- <div className="about-one__btn">
-                                <a href="about.html" className="zoomvilla-btn">More <i className="icon-angle-small-right"></i></a>
-                            </div> --> */}
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <section className="catagory-area section-space-bottom">
+        <section className="catagory-area pb-5">
             <div className="container">
-                <div className="row gutter-y-30">
-                    <div className="col-xl-4 col-lg-4 col-md-6 col-sm-6 wow fadeInUp" data-wow-duration='1500ms' data-wow-delay='100ms'>
-                        <div className="catagory-item">
-                            <div className="catagory-item__icon">
-                                <i className="fa fa-briefcase"></i>
+                <div className="stats-ribbon glass-effect rounded-[2rem] p-4 md:p-8 wow fadeInUp" data-wow-delay="100ms">
+                    <div className="row align-items-center">
+                        {[
+                            { icon: "icon-phone-call", count: "25+", label: "Years Experience" },
+                            { icon: "icon-user", count: "25K+", label: "Happy Customers" },
+                            { icon: "icon-trophy", count: "32", label: "Awards Won" }
+                        ].map((stat, i) => (
+                            <div key={i} className="col-md-4 stats-ribbon__col">
+                                <div className="stats-ribbon__item flex align-items-center justify-content-center gap-4">
+                                    <div className="stats-ribbon__icon-box">
+                                        <i className={stat.icon}></i>
+                                    </div>
+                                    <div className="stats-ribbon__content">
+                                        <h3 className="stats-ribbon__count">{stat.count}</h3>
+                                        <p className="stats-ribbon__label">{stat.label}</p>
+                                    </div>
+                                </div>
                             </div>
-                            <div className="catagory-item__content">
-                                <span className="catagory-item__number">25</span>
-                                <h3 className="catagory-item__title">Years of Experience</h3>
-                            </div>
-                            <span className="catagory-item__shape"></span>
-                        </div>
-                    </div>
-                    {/* <!-- <div className="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow fadeInUp" data-wow-duration='1500ms' data-wow-delay='300ms'>
-                        <div className="catagory-item">
-                            <div className="catagory-item__icon">
-                                <i className="fa fa-building"></i>
-                            </div>
-                            <div className="catagory-item__content">
-                                <span className="catagory-item__number">315</span>
-                                <h3 className="catagory-item__title">Projects  <br> Done</h3>
-                            </div>
-                            <span className="catagory-item__shape"></span>
-                        </div>
-                    </div> --> */}
-                    <div className="col-xl-4 col-lg-4 col-md-6 col-sm-6 wow fadeInUp" data-wow-duration='1500ms' data-wow-delay='500ms'>
-                        <div className="catagory-item">
-                            <div className="catagory-item__icon">
-                                <i className="fa fa-users"></i>
-                            </div>
-                            <div className="catagory-item__content">
-                                <span className="catagory-item__number">25K+</span>
-                                <h3 className="catagory-item__title">Satisfied Customers</h3>
-                            </div>
-                            <span className="catagory-item__shape"></span>
-                        </div>
-                    </div>
-                    <div className="col-xl-4 col-lg-4 col-md-6 col-sm-6 wow fadeInUp" data-wow-duration='1500ms' data-wow-delay='700ms'>
-                        <div className="catagory-item">
-                            <div className="catagory-item__icon">
-                                <i className="fa fa-award"></i>
-                            </div>
-                            <div className="catagory-item__content">
-                                <span className="catagory-item__number">32</span>
-                                <h3 className="catagory-item__title">Awards Winning</h3>
-                            </div>
-                            <span className="catagory-item__shape"></span>
-                        </div>
+                        ))}
                     </div>
                 </div>
             </div>
         </section>
+
+
 
     </>
   );

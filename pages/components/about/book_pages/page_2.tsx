@@ -40,7 +40,7 @@ export default function Page2({dispatch,page}:{dispatch:any,page:number}) {
                                   </tr>
                                   <tr>
                                   
-                                    <td align="left">The MBK Identity</td>
+                                    <td align="left">The Briston Identity</td>
                                     <td align="right">6</td>
                                   </tr>
                                   <tr>
@@ -54,7 +54,7 @@ export default function Page2({dispatch,page}:{dispatch:any,page:number}) {
                                   </tr>
       
                                   <tr>
-                                    <td align="left">Visionaries behind MBK</td>
+                                    <td align="left">Visionaries behind Briston</td>
                                     <td align="right">11</td>
                                   </tr>
                                   <tr>
@@ -70,7 +70,7 @@ export default function Page2({dispatch,page}:{dispatch:any,page:number}) {
                                     <td align="right">18</td>
                                   </tr>
                                   <tr>
-                                    <td align="left">The MBK Promise</td>
+                                    <td align="left">The Briston Promise</td>
                                     <td align="right">20</td>
                                   </tr>
                                   <tr>

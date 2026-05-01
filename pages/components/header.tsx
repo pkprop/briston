@@ -5,7 +5,9 @@ export default function Header() {
 const [isOpen, setIsOpen] = useState(false);
 const [expanded, setExpanded] = useState(false);
 const [scrolled, setScrolled] = useState(false);
+const [isDark, setIsDark] = useState(false);
   const pathname = usePathname();
+
   useEffect(() => {
     const handleScroll = () => {
       const offset = window.scrollY;
@@ -15,11 +17,29 @@ const [scrolled, setScrolled] = useState(false);
         setScrolled(false);
       }
     };
+    
+    // Theme Initialization
+    const savedTheme = localStorage.getItem('theme');
+    if (savedTheme === 'dark') {
+      setIsDark(true);
+      document.documentElement.setAttribute('data-theme', 'dark');
+    } else {
+      setIsDark(false);
+      document.documentElement.setAttribute('data-theme', 'light');
+    }
+
     window.addEventListener("scroll", handleScroll);
-    console.log("Pathname:", pathname);
     return () => window.removeEventListener("scroll", handleScroll);
     
   }, []);
+
+  const toggleTheme = () => {
+    const newTheme = !isDark ? 'dark' : 'light';
+    setIsDark(!isDark);
+    document.documentElement.setAttribute('data-theme', newTheme);
+    localStorage.setItem('theme', newTheme);
+  };
+
   return (
     <>
          <header className={`main-header main-header--one sticky-header sticky-header--normal ${scrolled ? "sticky-header--cloned active" : ""}`}>
@@ -29,7 +49,6 @@ const [scrolled, setScrolled] = useState(false);
                         <div className="main-header__logo logo-retina">
                             <Link href="/">
                                 <img src="images/logo.png" alt="Briston Group Logo" />
-                                {/* Briston */}
                             </Link>
                         </div>
                         <div className="main-header__middle">
@@ -50,21 +69,18 @@ const [scrolled, setScrolled] = useState(false);
                                     <li className={pathname === "/township" ? "current" : ""}>
                                         <Link href="/township">Township</Link>
                                     </li>
-                                    {/* <!-- <li>
-                                        <a href="./wellness.html">Wellness Concept</a>
-                                    </li> --> */}
                                      <li className={pathname === "/about-us" ? "current" : ""}>
                                         <Link href="/about-us">About Us</Link>
                                     </li>
-                                    {/* <li className={pathname === "/company-profile" ? "current" : ""}>
-                                        <Link href="/company-profile">Company Profile</Link>
-                                    </li> */}
                                     <li className={pathname === "/contact-us" ? "current" : ""}>
                                         <Link href="/contact-us">Contact Us</Link>
                                     </li>
                                 </ul>
                             </nav>
                             <div className="main-header__middle__right">
+                                <div className="theme-toggle" onClick={toggleTheme} title="Toggle Dark/Light Mode">
+                                    <i className={isDark ? "fas fa-sun" : "fas fa-moon"}></i>
+                                </div>
                                 <div className="mobile-nav__btn mobile-nav__toggler" onClick={()=>setExpanded(true)}>
                                     <span></span>
                                     <span></span>
@@ -72,6 +88,7 @@ const [scrolled, setScrolled] = useState(false);
                                 </div>
                             </div>
                         </div>
+
                         <div className="main-header__right">
                             <a href="#" className="main-header__laptop-menu header-right-sidebar__toggler" onClick={(e)=>{e.preventDefault();setIsOpen(true);}}><i className="icon-laptop-menu" aria-hidden="true"></i></a>
                         </div>
@@ -114,6 +131,10 @@ const [scrolled, setScrolled] = useState(false);
                         <Link href="/contact-us">Contact Us</Link>
                     </li>
                 </ul>
+                <div className="theme-toggle mt-4 mb-4" onClick={toggleTheme} title="Toggle Dark/Light Mode">
+                    <i className={isDark ? "fas fa-sun" : "fas fa-moon"}></i>
+                    <span className="ms-2 text-sm font-semibold">{isDark ? 'Light Mode' : 'Dark Mode'}</span>
+                </div>
             </div>
             <ul className="mobile-nav__contact list-unstyled">
                 <li>

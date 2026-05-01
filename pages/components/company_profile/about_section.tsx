@@ -20,7 +20,7 @@ export default function AboutSection() {
                                 <div className="about-one__image__item__inner hover:shine">
                                     {/* <img src="/images/21.jpg" alt="about" width="100%" className="about-one__image__one" /> */}
                                     <Image 
-                                        src="/images/MBK-Website_About_Us.jpg" 
+                                        src="/images/Briston-Website_About_Us.jpg" 
                                         alt="About Briston" 
                                         priority
                                         fetchPriority="high"

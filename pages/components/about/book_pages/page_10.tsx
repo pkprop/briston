@@ -60,7 +60,7 @@ export default function Page10({dispatch,page}:{dispatch:any,page:number}) {
                           <div className="page__content">
                               <div className="row">
                                 <div className="col-lg-12">
-                                  <h4 className="prom-title">The MBK Promise</h4>
+                                  <h4 className="prom-title">The Briston Promise</h4>
                                 </div>
                               </div>
                               <div className="row df-c">
@@ -74,12 +74,12 @@ export default function Page10({dispatch,page}:{dispatch:any,page:number}) {
                                  </p>
                                 </div>
                                 <div className="col-lg-4">
-                                  <Image src={'/images/profile/P-01.png'} width={768} height={577} alt="The Mbk Promise" />
+                                  <Image src={'/images/profile/P-01.png'} width={768} height={577} alt="The Briston Promise" />
                                 </div>
                               </div>
                               <div className="row df-c">
                                 <div className="col-lg-4">
-                                 <Image src={'/images/profile/P-02.png'} width={768} height={577} alt="The Mbk Promise" />
+                                 <Image src={'/images/profile/P-02.png'} width={768} height={577} alt="The Briston Promise" />
                                 </div>
                                 <div className="col-lg-8">
                                   <p className="text-p">Integrity as our culture: It guides every decision, every
@@ -98,12 +98,12 @@ export default function Page10({dispatch,page}:{dispatch:any,page:number}) {
                                     to add value for our clients every day.</p>
                                 </div>
                                 <div className="col-lg-4">
-                                      <Image src={'/images/profile/P-03.png'} width={768} height={577} alt="The Mbk Promise" />
+                                      <Image src={'/images/profile/P-03.png'} width={768} height={577} alt="The Briston Promise" />
                                 </div>
                               </div>
                               <div className="row df-c">
                                 <div className="col-lg-4">
-                                 <Image src={'/images/profile/P-04.png'} width={768} height={577} alt="The Mbk Promise" />
+                                 <Image src={'/images/profile/P-04.png'} width={768} height={577} alt="The Briston Promise" />
                                 </div>
                                 <div className="col-lg-8">
                                   <p className="text-p">Luxury as our language: Luxury is our language, spoken
@@ -121,7 +121,7 @@ export default function Page10({dispatch,page}:{dispatch:any,page:number}) {
                                     impact on the communities we serve.</p>
                                 </div>
                                 <div className="col-lg-4">
-                                    <Image src={'/images/profile/P-05.png'} width={768} height={577} alt="The Mbk Promise" />
+                                    <Image src={'/images/profile/P-05.png'} width={768} height={577} alt="The Briston Promise" />
                                 </div>
                               </div>
       

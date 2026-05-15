@@ -66,7 +66,7 @@ export default function Footer() {
                                         <i className="fas fa-envelope me-2 text-primary"></i> info@bristonworld.com
                                     </p>
                                     <p className="footer-widget__text">
-                                        <i className="fas fa-phone-alt me-2 text-primary"></i> +91 123 456 7890
+                                        <i className="fas fa-phone-alt me-2 text-primary"></i> <a href="tel:+919871354814" className="text-inherit">+91 9871354814</a>
                                     </p>
                                 </div>
                             </div>

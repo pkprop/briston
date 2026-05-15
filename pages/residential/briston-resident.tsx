@@ -177,15 +177,14 @@ export default function BristonResident() {
 
 
                 {/* Vision Section - Glassmorphism style */}
-                <section id="explore" className="section-space relative overflow-hidden bg-fixed" style={{ backgroundImage: 'url("/briston_images/WhatsApp Image 2026-05-12 at 13.56.39.jpeg")', backgroundSize: 'cover', backgroundPosition: 'center' }}>
-                    <div className="absolute inset-0 bg-white/70 backdrop-blur-[6px]"></div>
+                <section id="explore" className="section-space relative overflow-hidden bg-fixed" style={{ backgroundImage: 'url("/briston_images/hill-vision-bg.png")', backgroundSize: 'cover', backgroundPosition: 'center' }}>
                     <div className="container relative z-10">
                         <div className="text-center mb-16">
                             <h6 className="bg-[#c4a676] text-white inline-block px-8 py-2.5 uppercase tracking-[0.4em] font-bold mb-8 text-[10px] md:text-xs rounded-full shadow-lg">
                                 OUR VISION
                             </h6>
-                            <h2 className="text-4xl md:text-6xl font-serif text-[#333] mb-6 leading-tight">Get Ready For Your <br /> Lifetime Journey!</h2>
-                            <p className="text-gray-700 max-w-2xl mx-auto text-lg">Where homes, comfort and luxury meet. Every detail is crafted for your ultimate lifestyle.</p>
+                            <h2 className="text-4xl md:text-6xl font-serif text-white mb-6 leading-tight drop-shadow-lg">Get Ready For Your <br /> Lifetime Journey!</h2>
+                            <p className="text-white max-w-2xl mx-auto text-lg drop-shadow-md">Where homes, comfort and luxury meet. Every detail is crafted for your ultimate lifestyle.</p>
                         </div>
                         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
                             {[
@@ -199,10 +198,10 @@ export default function BristonResident() {
                                 { title: "High-speed Elevators", icon: "fa-arrows-alt-v" }
                             ].map((item, idx) => (
                                 <div key={idx} className="glass-card p-6 md:p-10 text-center rounded-[2.5rem] border border-white/40 shadow-xl flex flex-col items-center group hover:bg-white/40 transition-all duration-500">
-                                    <div className="w-20 h-20 bg-white/80 rounded-3xl flex items-center justify-center mb-8 text-3xl text-gray-700 shadow-inner group-hover:scale-110 transition-transform">
+                                    <div className="w-20 h-20 bg-white/80 rounded-3xl flex items-center justify-center mb-8 text-3xl text-[#c4a676] shadow-inner group-hover:scale-110 transition-transform">
                                         <i className={`fas ${item.icon}`}></i>
                                     </div>
-                                    <h4 className="text-xl font-medium text-gray-800">{item.title}</h4>
+                                    <h4 className="text-xl font-medium text-white drop-shadow-md">{item.title}</h4>
                                 </div>
                             ))}
                         </div>
@@ -346,60 +345,68 @@ export default function BristonResident() {
 
                 {/* Modal for Enquiry Form */}
                 {isModalOpen && (
-                    <div className="fixed inset-0 z-[9999] flex items-center justify-center p-4 md:p-8">
-                        <div className="fixed inset-0 bg-black/95 backdrop-blur-xl" onClick={() => setIsModalOpen(false)}></div>
-                        <div className="bg-white rounded-[2rem] md:rounded-[4rem] shadow-2xl overflow-y-auto max-h-[90vh] flex flex-col lg:flex-row max-w-6xl w-full relative z-10 animate-in fade-in zoom-in duration-300 scrollbar-hide">
+                    <div className="fixed inset-0 z-[9999] flex items-center justify-center p-4">
+                        <div className="fixed inset-0 bg-black/80 backdrop-blur-md" onClick={() => setIsModalOpen(false)}></div>
+                        <div className="bg-white rounded-[2rem] shadow-2xl overflow-hidden max-h-[95vh] flex flex-col lg:flex-row max-w-4xl w-full relative z-10 animate-in fade-in zoom-in duration-300">
+                            {/* Close Button */}
                             <button
                                 onClick={() => setIsModalOpen(false)}
-                                className="absolute top-4 right-4 md:top-10 md:right-10 w-10 h-10 md:w-12 md:h-12 rounded-full bg-black/5 hover:bg-black/10 flex items-center justify-center text-xl md:text-2xl transition-all z-20 text-gray-800"
+                                className="absolute top-4 right-4 w-8 h-8 rounded-full bg-black/5 hover:bg-black/10 flex items-center justify-center transition-all z-30 text-gray-800"
                             >
-                                <i className="fas fa-times"></i>
+                                <i className="fas fa-times text-sm"></i>
                             </button>
 
-                            <div className="lg:w-1/3 p-8 md:p-16 bg-[#c4a676] text-white flex flex-col justify-center shrink-0">
-                                <h6 className="uppercase tracking-[0.3em] font-bold mb-4 text-[10px] opacity-80">CONTACT US</h6>
-                                <h3 className="text-2xl md:text-5xl font-serif mb-6 md:mb-8 leading-tight">Let's Find Your <br className="hidden md:block" /> Dream Home!</h3>
-                                <p className="opacity-80 mb-8 md:mb-12 text-sm leading-relaxed">Fill out the form and our luxury consultant will be in touch shortly to guide you through Briston Residency.</p>
-                                <div className="space-y-6 md:space-y-8">
-                                    <div className="flex items-center gap-4 md:gap-5">
-                                        <div className="w-8 h-8 md:w-10 md:h-10 rounded-full bg-white/20 flex items-center justify-center shrink-0">
-                                            <i className="fas fa-phone-alt text-xs md:text-sm"></i>
+                            {/* Left Side - Compact Info */}
+                            <div className="lg:w-[38%] p-8 md:p-12 bg-[#c4a676] bg-gradient-to-br from-[#c4a676] to-[#a38a5f] text-white flex flex-col justify-center shrink-0 relative overflow-hidden">
+                                <div className="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none">
+                                    <div className="absolute -top-10 -right-10 w-40 h-40 bg-white rounded-full blur-3xl"></div>
+                                    <div className="absolute -bottom-10 -left-10 w-40 h-40 bg-black rounded-full blur-3xl"></div>
+                                </div>
+                                
+                                <div className="relative z-10">
+                                    <h6 className="uppercase tracking-[0.4em] font-bold mb-3 text-[9px] opacity-90">RESERVE NOW</h6>
+                                    <h3 className="text-3xl md:text-4xl font-serif mb-4 leading-tight">Your Luxury <br /> Haven Awaits</h3>
+                                    <p className="opacity-80 mb-8 text-xs leading-relaxed max-w-[240px]">Connect with our elite property consultants for an exclusive walkthrough.</p>
+                                    
+                                    <div className="space-y-5">
+                                        <div className="flex items-center gap-3">
+                                            <div className="w-8 h-8 rounded-lg bg-white/10 backdrop-blur-md flex items-center justify-center shrink-0 border border-white/20">
+                                                <i className="fas fa-phone-alt text-[10px]"></i>
+                                            </div>
+                                            <span className="text-[13px] font-medium">+91 9871354814</span>
                                         </div>
-                                        <span className="font-medium text-xs md:text-base">+91 72910 04132</span>
-                                    </div>
-                                    <div className="flex items-center gap-4 md:gap-5">
-                                        <div className="w-8 h-8 md:w-10 md:h-10 rounded-full bg-white/20 flex items-center justify-center shrink-0">
-                                            <i className="fas fa-envelope text-xs md:text-sm"></i>
+                                        <div className="flex items-center gap-3">
+                                            <div className="w-8 h-8 rounded-lg bg-white/10 backdrop-blur-md flex items-center justify-center shrink-0 border border-white/20">
+                                                <i className="fas fa-envelope text-[10px]"></i>
+                                            </div>
+                                            <span className="text-[13px] font-medium">sales@briston.co.in</span>
                                         </div>
-                                        <span className="font-medium text-xs md:text-base">sales@briston.co.in</span>
-                                    </div>
-                                    <div className="flex items-center gap-4 md:gap-5">
-                                        <div className="w-8 h-8 md:w-10 md:h-10 rounded-full bg-white/20 flex items-center justify-center shrink-0">
-                                            <i className="fas fa-globe text-xs md:text-sm"></i>
-                                        </div>
-                                        <span className="font-medium text-xs md:text-base">www.briston.co.in</span>
                                     </div>
                                 </div>
                             </div>
-                            <div className="lg:w-2/3 p-8 md:p-16 bg-white overflow-visible">
-                                <form className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
-                                    <div className="space-y-2">
-                                        <label className="text-[10px] uppercase tracking-widest font-bold text-gray-400 ml-1">First Name</label>
-                                        <input type="text" placeholder="e.g. John" className="w-full bg-gray-50 border border-gray-100 px-6 py-4 rounded-xl focus:ring-2 focus:ring-[#c4a676] focus:bg-white outline-none transition-all text-gray-800" />
+
+                            {/* Right Side - Form */}
+                            <div className="lg:w-[62%] p-8 md:p-10 bg-white overflow-y-auto scrollbar-hide">
+                                <form className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                    <div className="space-y-1.5">
+                                        <label className="text-[9px] uppercase tracking-widest font-bold text-gray-400 ml-1">First Name</label>
+                                        <input type="text" placeholder="e.g. John" className="w-full bg-gray-50 border border-gray-100 px-4 py-3 rounded-xl focus:ring-1 focus:ring-[#c4a676] focus:bg-white outline-none transition-all text-sm text-gray-800" />
                                     </div>
-                                    <div className="space-y-2">
-                                        <label className="text-[10px] uppercase tracking-widest font-bold text-gray-400 ml-1">Last Name</label>
-                                        <input type="text" placeholder="e.g. Doe" className="w-full bg-gray-50 border border-gray-100 px-6 py-4 rounded-xl focus:ring-2 focus:ring-[#c4a676] focus:bg-white outline-none transition-all text-gray-800" />
+                                    <div className="space-y-1.5">
+                                        <label className="text-[9px] uppercase tracking-widest font-bold text-gray-400 ml-1">Last Name</label>
+                                        <input type="text" placeholder="e.g. Doe" className="w-full bg-gray-50 border border-gray-100 px-4 py-3 rounded-xl focus:ring-1 focus:ring-[#c4a676] focus:bg-white outline-none transition-all text-sm text-gray-800" />
                                     </div>
-                                    <div className="space-y-2 md:col-span-2">
-                                        <label className="text-[10px] uppercase tracking-widest font-bold text-gray-400 ml-1">Email Address</label>
-                                        <input type="email" placeholder="john.doe@example.com" className="w-full bg-gray-50 border border-gray-100 px-6 py-4 rounded-xl focus:ring-2 focus:ring-[#c4a676] focus:bg-white outline-none transition-all text-gray-800" />
+                                    <div className="space-y-1.5 md:col-span-2">
+                                        <label className="text-[9px] uppercase tracking-widest font-bold text-gray-400 ml-1">Email Address</label>
+                                        <input type="email" placeholder="john.doe@example.com" className="w-full bg-gray-50 border border-gray-100 px-4 py-3 rounded-xl focus:ring-1 focus:ring-[#c4a676] focus:bg-white outline-none transition-all text-sm text-gray-800" />
                                     </div>
-                                    <div className="space-y-2 md:col-span-2">
-                                        <label className="text-[10px] uppercase tracking-widest font-bold text-gray-400 ml-1">Message</label>
-                                        <textarea placeholder="Tell us about your requirements..." className="w-full bg-gray-50 border border-gray-100 px-6 py-4 rounded-xl focus:ring-2 focus:ring-[#c4a676] focus:bg-white outline-none transition-all h-32 md:h-40 resize-none text-gray-800"></textarea>
+                                    <div className="space-y-1.5 md:col-span-2">
+                                        <label className="text-[9px] uppercase tracking-widest font-bold text-gray-400 ml-1">Message</label>
+                                        <textarea placeholder="How can we help you?" className="w-full bg-gray-50 border border-gray-100 px-4 py-3 rounded-xl focus:ring-1 focus:ring-[#c4a676] focus:bg-white outline-none transition-all h-24 resize-none text-sm text-gray-800"></textarea>
                                     </div>
-                                    <button className="bg-[#c4a676] text-white px-10 py-4 rounded-2xl text-lg font-serif hover:bg-[#b39565] transition-all md:col-span-2 shadow-xl shadow-[#c4a676]/20 transform hover:-translate-y-1">Submit Request</button>
+                                    <button className="bg-[#c4a676] text-white px-8 py-3.5 rounded-xl text-sm font-serif font-bold uppercase tracking-widest hover:bg-black transition-all md:col-span-2 shadow-lg shadow-[#c4a676]/10 transform hover:-translate-y-0.5">
+                                        Submit Request
+                                    </button>
                                 </form>
                             </div>
                         </div>

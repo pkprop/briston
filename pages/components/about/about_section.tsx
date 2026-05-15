@@ -20,13 +20,12 @@ export default function AboutSection() {
                                 <div className="about-one__image__item__inner hover:shine">
                                     {/* <img src="/images/21.jpg" alt="about" width="100%" className="about-one__image__one" /> */}
                                     <Image 
-                                        src="/images/Briston-Website_About_Us.jpg" 
-                                        alt="About Briston Group" 
+                                        src="/images/about-vision.png" 
+                                        alt="Our Vision and Mission - Briston Group" 
                                         priority
-                                        fetchPriority="high"
-                                        className="object-cover"
-                                        height="500"
-                                        width="650"
+                                        className="object-cover rounded-2xl shadow-2xl"
+                                        height={600}
+                                        width={800}
                                     />
                                 </div>
                                

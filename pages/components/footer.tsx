@@ -41,6 +41,7 @@ export default function Footer() {
                                 <ul className="list-unstyled footer-widget__links">
                                     <li><i className="fas fa-circle"></i><Link href="/">Home</Link></li>
                                     <li><i className="fas fa-circle"></i><Link href="/residential">Residential</Link></li>
+                                    <li><i className="fas fa-circle"></i><Link href="/residential/briston-resident">Briston Resident</Link></li>
                                     <li><i className="fas fa-circle"></i><Link href="/commercial">Commercial</Link></li>
                                     <li><i className="fas fa-circle"></i><Link href="/retail">Retail</Link></li>
                                     <li><i className="fas fa-circle"></i><Link href="/township">Township</Link></li>

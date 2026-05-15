@@ -48,11 +48,11 @@ export default function Services() {
                                         className="object-cover transition-transform duration-700 group-hover:scale-110"
                                     />
                                     <div className="expertise-card__overlay"></div>
-                                    <div className="expertise-card__icon">
+                                </div>
+                                <div className="expertise-card__content relative">
+                                    <div className="expertise-card__icon" style={{ bottom: 'auto', top: '-25px', right: '25px' }}>
                                         <i className={`fa fa-${service.icon}`}></i>
                                     </div>
-                                </div>
-                                <div className="expertise-card__content">
                                     <h4 className="expertise-card__title">{service.title}</h4>
                                     <p className="expertise-card__text">{service.text}</p>
                                     <div className="expertise-card__footer">

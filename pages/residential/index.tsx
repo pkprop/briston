@@ -19,7 +19,7 @@ import VideoSection from "../components/residential/video_section";
 import AboutSection from "../components/residential/about_section";
 import ModernLivingSection from "../components/residential/modern_living_section";
 export default function Home() {
- useEffect(() => {
+  useEffect(() => {
     (async () => {
       if (typeof window !== "undefined") {
         const WOW = (await import("wowjs")).WOW;
@@ -39,14 +39,14 @@ export default function Home() {
         <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&amp;display=swap" rel="stylesheet" />
         <link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@160..700&amp;family=Saira:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet" />
       </Head>
-    <div className="page-wrapper">
-      <Header />
-      <VideoSection />
-      <AboutSection />
-      <ModernLivingSection />
-      <Footer />
-    </div>
-     
+      <div className="page-wrapper">
+        <Header />
+        <VideoSection />
+        <AboutSection />
+        <ModernLivingSection />
+        <Footer />
+      </div>
+
     </>
   );
 }

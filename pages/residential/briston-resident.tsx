@@ -1,0 +1,458 @@
+"use client";
+import { useEffect, useState } from "react";
+import Head from "next/head";
+import Header from "../components/header";
+import Footer from "../components/footer";
+import { Swiper, SwiperSlide } from "swiper/react";
+import { Navigation, Pagination, Autoplay, EffectFade } from "swiper/modules";
+
+// Import Swiper styles
+import "swiper/css";
+import "swiper/css/navigation";
+import "swiper/css/pagination";
+import "swiper/css/effect-fade";
+
+const heroImages = [
+    "/briston_images/WhatsApp Image 2026-05-12 at 13.56.54.jpeg",
+    "/briston_images/WhatsApp Image 2026-05-12 at 13.57.02.jpeg",
+    "/briston_images/WhatsApp Image 2026-05-12 at 13.56.39.jpeg",
+    "/briston_images/WhatsApp Image 2026-05-12 at 13.56.36.jpeg",
+];
+
+const amenities = [
+    { name: "Infinity Pool", image: "/images/amenity-leisure.png" },
+    { name: "State-of-the-art Gym", image: "/images/amenity-fitness.png" },
+    { name: "Private Cinema", image: "/images/amenity-cinema.png" },
+    { name: "Zen Garden", image: "/images/amenity-garden.png" },
+    { name: "Wellness Spa", image: "/images/amenity-wellness.png" },
+    { name: "Kids Play Zone", image: "/images/amenity-kids.png" },
+    { name: "Luxury Lounge", image: "/images/amenity-lounge.png" },
+    { name: "Fine Dining", image: "/images/amenity-culinary.png" },
+];
+
+const siteImages = [
+    "/briston_images/WhatsApp Image 2026-05-12 at 13.56.43.jpeg",
+    "/briston_images/WhatsApp Image 2026-05-12 at 13.56.46.jpeg",
+    "/briston_images/WhatsApp Image 2026-05-12 at 13.56.49.jpeg",
+    "/briston_images/WhatsApp Image 2026-05-12 at 13.57.00.jpeg",
+    "/briston_images/WhatsApp Image 2026-05-12 at 13.57.01.jpeg",
+    "/briston_images/WhatsApp Image 2026-05-12 at 13.57.05.jpeg",
+];
+
+export default function BristonResident() {
+    const [isModalOpen, setIsModalOpen] = useState(false);
+
+    useEffect(() => {
+        (async () => {
+            if (typeof window !== "undefined") {
+                const WOW = (await import("wowjs")).WOW;
+                new WOW({ live: false }).init();
+            }
+        })();
+    }, []);
+
+    return (
+        <>
+            <Head>
+                <title>Briston Residency | Build Fast. Build Smart. Build Briston.</title>
+                <meta name="description" content="Get ready for your lifetime journey with Briston Residency. Explore our exclusive residential, commercial, and retail projects." />
+            </Head>
+
+            <div className="page-wrapper bg-[#f5f2ed]">
+                <Header />
+
+                {/* Cinematic Video Background Section - Modern & Elegant Layout */}
+                <section className="relative w-full aspect-video min-h-[70vh] md:min-h-[60vh] max-h-[100vh] overflow-hidden flex items-center py-20">
+                    <div className="absolute inset-0 z-0">
+                        <video
+                            src="/briston_images/WhatsApp Video 2026-05-12 at 14.15.56.mp4"
+                            autoPlay
+                            muted
+                            loop
+                            playsInline
+                            className="w-full h-full object-cover"
+                        ></video>
+                        <div className="absolute inset-0 bg-gradient-to-r from-black/90 via-black/40 to-transparent md:bg-gradient-to-r md:from-black/90 md:via-black/50 md:to-transparent bg-black/60 md:bg-transparent"></div>
+                    </div>
+                    <div className="container relative z-10">
+                        <div className="max-w-3xl wow fadeInLeft" data-wow-delay="200ms">
+                            <h6 className="bg-[#c4a676] text-white inline-block px-4 py-1.5 uppercase tracking-[0.4em] font-bold mb-6 md:mb-8 text-[10px] md:text-xs rounded-sm shadow-lg">THE VISION</h6>
+                            <h2 className="text-4xl md:text-8xl font-serif text-white mb-6 md:mb-8 leading-tight drop-shadow-[0_5px_15px_rgba(0,0,0,0.8)]">
+                                Live the <br /> <span className="italic text-white">Extraordinary</span> Life
+                            </h2>
+                            <p className="text-lg md:text-2xl text-white mb-8 md:mb-12 leading-relaxed font-normal drop-shadow-lg max-w-xl">
+                                A legacy of trust, built with precision and passion. <br className="hidden md:block" />
+                                Witness the birth of a new landmark in luxury.
+                            </p>
+                            <div className="flex flex-col sm:flex-row gap-4 md:gap-6">
+                                <button onClick={() => setIsModalOpen(true)} className="bg-white text-black px-10 py-4 rounded-full text-base font-bold hover:bg-[#c4a676] hover:text-white transition-all shadow-2xl w-full sm:w-auto">Enquire Now</button>
+                                <button className="flex items-center gap-4 text-white group w-full sm:w-auto justify-center sm:justify-start">
+                                    <div className="w-12 h-12 md:w-16 md:h-16 rounded-full border border-white/40 flex items-center justify-center backdrop-blur-md group-hover:bg-white group-hover:text-black transition-all shadow-xl">
+                                        <i className="fas fa-play ml-1 text-sm md:text-base"></i>
+                                    </div>
+                                    <span className="font-bold tracking-widest text-xs md:text-sm uppercase drop-shadow-md">Watch Story</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                {/* Hero Section with Slider */}
+                <section className="relative h-screen overflow-hidden">
+                    <Swiper
+                        modules={[Navigation, Pagination, Autoplay, EffectFade]}
+                        effect="fade"
+                        navigation
+                        pagination={{ clickable: true }}
+                        autoplay={{ delay: 5000, disableOnInteraction: false }}
+                        className="h-full w-full"
+                    >
+                        {heroImages.map((src, idx) => (
+                            <SwiperSlide key={idx}>
+                                <div className="relative h-full w-full">
+                                    <img
+                                        src={src}
+                                        alt={`Hero ${idx + 1}`}
+                                        className="w-full h-full object-cover transform scale-105"
+                                    />
+                                    <div className="absolute inset-0 bg-black/40"></div>
+                                    <div className="absolute inset-0 flex items-center justify-center text-center">
+                                        <div className="container px-4">
+                                            <h6 className="bg-[#c4a676] text-white inline-block px-6 py-2 uppercase tracking-[0.4em] font-bold mb-10 text-[10px] md:text-xs rounded-full shadow-xl wow fadeInUp" data-wow-delay="200ms">
+                                                A LEGACY OF EXCELLENCE
+                                            </h6>
+                                            <h1 className="text-5xl md:text-8xl font-serif text-white mb-8 wow fadeInUp leading-[1.1] drop-shadow-[0_5px_15px_rgba(0,0,0,0.8)]" data-wow-delay="400ms">
+                                                Build Fast. Build Smart. <br />
+                                                <span className="text-[#c4a676]">Build Briston.</span>
+                                            </h1>
+                                            <p className="text-lg md:text-2xl text-white max-w-2xl mx-auto wow fadeInUp mb-14 font-medium tracking-wide leading-relaxed drop-shadow-lg" data-wow-delay="600ms">
+                                                Discover the epitome of lifestyle living. Briston Residency sets the global standard for luxury with commanding views and precision engineering.
+                                            </p>
+                                            <div className="wow fadeInUp flex flex-col md:flex-row items-center justify-center gap-6" data-wow-delay="800ms">
+                                                <a href="#explore" className="!bg-[#c4a676] !text-white px-10 py-4 !rounded-full text-base font-bold hover:!bg-black hover:!text-[#c4a676] transition-all duration-500 shadow-[0_15px_30px_rgba(196,166,118,0.3)] uppercase tracking-widest text-center flex items-center justify-center min-w-[190px] border-none">
+                                                    Explore Living
+                                                </a>
+                                                <button onClick={() => setIsModalOpen(true)} className="!bg-[#c4a676] !text-white px-10 py-4 !rounded-full text-base font-bold hover:!bg-black hover:!text-[#c4a676] transition-all duration-500 shadow-[0_15px_30px_rgba(196,166,118,0.3)] uppercase tracking-widest text-center flex items-center justify-center min-w-[190px] border-none outline-none appearance-none">
+                                                    Contact Us
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </SwiperSlide>
+                        ))}
+                    </Swiper>
+                </section>
+
+                {/* VR View Section */}
+                <section className="section-space bg-[#f5f2ed] text-gray-900 relative overflow-hidden pb-0">
+                    <div className="container px-4">
+                        <div className="sec-title text-center mb-20 wow fadeInUp">
+                            <h6 className="bg-[#c4a676] text-white inline-block px-8 py-2.5 uppercase tracking-[0.4em] font-bold mb-10 text-[10px] md:text-xs rounded-full shadow-lg">VIRTUAL TOUR</h6>
+                            <h2 className="text-4xl md:text-7xl font-serif mb-8 leading-tight">360° Immersive <br /> Experience</h2>
+                            <p className="text-gray-600 max-w-2xl mx-auto text-lg leading-relaxed mb-10">Step inside the future of luxury. Experience the precision engineering and architectural brilliance of Briston Residency through our high-definition virtual reality tour.</p>
+                        </div>
+                    </div>
+                    <div className="w-full h-[70vh] md:h-[90vh] relative shadow-2xl wow fadeIn">
+                        <iframe
+                            src="https://www.asrdigi.com/briston/"
+                            className="w-full h-full border-none"
+                            allowFullScreen
+                            loading="lazy"
+                            title="Briston Residency VR Tour"
+                        ></iframe>
+                        <div className="absolute bottom-10 left-10 hidden md:flex items-center gap-4 bg-white/80 backdrop-blur-md px-6 py-3 rounded-full border border-black/5 shadow-lg pointer-events-none">
+                            <div className="w-2 h-2 rounded-full bg-red-500 animate-pulse"></div>
+                            <span className="text-[10px] uppercase tracking-widest font-bold text-gray-800">LIVE 360° VIEW</span>
+                        </div>
+                    </div>
+                </section>
+
+                {/* Vision Section - Glassmorphism style */}
+                <section id="explore" className="section-space relative overflow-hidden bg-fixed" style={{ backgroundImage: 'url("/briston_images/WhatsApp Image 2026-05-12 at 13.56.39.jpeg")', backgroundSize: 'cover', backgroundPosition: 'center' }}>
+                    <div className="absolute inset-0 bg-white/70 backdrop-blur-[6px]"></div>
+                    <div className="container relative z-10">
+                        <div className="text-center mb-16">
+                            <h6 className="bg-[#c4a676] text-white inline-block px-8 py-2.5 uppercase tracking-[0.4em] font-bold mb-8 text-[10px] md:text-xs rounded-full shadow-lg">
+                                OUR VISION
+                            </h6>
+                            <h2 className="text-4xl md:text-6xl font-serif text-[#333] mb-6 leading-tight">Get Ready For Your <br /> Lifetime Journey!</h2>
+                            <p className="text-gray-700 max-w-2xl mx-auto text-lg">Where homes, comfort and luxury meet. Every detail is crafted for your ultimate lifestyle.</p>
+                        </div>
+                        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                            {[
+                                { title: "Security (CCTV, guard)", icon: "fa-shield-alt" },
+                                { title: "Water supply", icon: "fa-faucet" },
+                                { title: "Power backup", icon: "fa-bolt" },
+                                { title: "Fire safety", icon: "fa-fire-extinguisher" },
+                                { title: "Lush Greenery", icon: "fa-leaf" },
+                                { title: "Modern Clubhouse", icon: "fa-users" },
+                                { title: "Jogging Track", icon: "fa-running" },
+                                { title: "High-speed Elevators", icon: "fa-arrows-alt-v" }
+                            ].map((item, idx) => (
+                                <div key={idx} className="glass-card p-6 md:p-10 text-center rounded-[2.5rem] border border-white/40 shadow-xl flex flex-col items-center group hover:bg-white/40 transition-all duration-500">
+                                    <div className="w-20 h-20 bg-white/80 rounded-3xl flex items-center justify-center mb-8 text-3xl text-gray-700 shadow-inner group-hover:scale-110 transition-transform">
+                                        <i className={`fas ${item.icon}`}></i>
+                                    </div>
+                                    <h4 className="text-xl font-medium text-gray-800">{item.title}</h4>
+                                </div>
+                            ))}
+                        </div>
+                    </div>
+                </section>
+
+                {/* Stats Section */}
+                <section className="section-space bg-[#f5f2ed]">
+                    <div className="container">
+                        <div className="sec-title text-center mb-16">
+                            <h6 className="bg-[#c4a676] text-white inline-block px-8 py-2.5 uppercase tracking-[0.4em] font-bold mb-8 text-[10px] md:text-xs rounded-full shadow-lg">
+                                OVERVIEW
+                            </h6>
+                            <h3 className="text-4xl md:text-6xl font-serif text-[#333]">Project Excellence at a Glance</h3>
+                        </div>
+                        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                            {[
+                                { label: "375+", sub: "Luxury Residences" },
+                                { label: "1-5", sub: "BR Floors" },
+                                { label: "Top Location", sub: "Exclusive Sites" },
+                                { label: "50+", sub: "World Class Amenities" }
+                            ].map((stat, idx) => (
+                                <div key={idx} className="glass-card-light p-8 md:p-12 text-center rounded-[3rem] border border-[#e5e1da] shadow-lg flex flex-col items-center">
+                                    <div className="w-16 h-16 bg-[#c4a676]/10 rounded-full flex items-center justify-center mb-6 text-2xl text-[#c4a676]">
+                                        <i className={`fas ${idx === 0 ? 'fa-home' : idx === 1 ? 'fa-layer-group' : idx === 2 ? 'fa-map-marker-alt' : 'fa-star'}`}></i>
+                                    </div>
+                                    <h2 className="text-5xl font-serif text-[#333] mb-3">{stat.label}</h2>
+                                    <p className="text-gray-500 uppercase tracking-widest text-xs font-bold">{stat.sub}</p>
+                                </div>
+                            ))}
+                        </div>
+                    </div>
+                </section>
+
+                {/* Strategic Location Section */}
+                <section className="section-space bg-[#f5f2ed]">
+                    <div className="container">
+                        <div className="row g-8">
+                            <div className="col-lg-6 wow fadeInLeft">
+                                <div className="relative rounded-[3rem] overflow-hidden shadow-2xl group">
+                                    <img src="/briston_images/WhatsApp Image 2026-05-12 at 14.13.30.jpeg" alt="Japanese Corporation Magnet" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+                                    <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent flex items-end p-12">
+                                        <p className="text-white text-lg font-medium">Strategically located near major MNC hubs like Suzuki.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div className="col-lg-6 wow fadeInRight">
+                                <div className="relative rounded-[3rem] overflow-hidden shadow-2xl group">
+                                    <img src="/briston_images/WhatsApp Image 2026-05-12 at 14.13.31.jpeg" alt="Tourism Hotspot" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+                                    <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent flex items-end p-12">
+                                        <p className="text-white text-lg font-medium">A thriving tourism hotspot with proximity to forts and tiger reserves.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                {/* Ground Reality - Video Showcase */}
+                <section className="section-space bg-white">
+                    <div className="container">
+                        <div className="sec-title text-center mb-16">
+                            <h6 className="bg-[#c4a676] text-white inline-block px-8 py-2.5 uppercase tracking-[0.4em] font-bold mb-8 text-[10px] md:text-xs rounded-full shadow-lg">
+                                GROUND REALITY
+                            </h6>
+                            <h3 className="text-4xl md:text-6xl font-serif text-[#333] mb-6">Project Walkthroughs</h3>
+                            <p className="text-gray-500 max-w-2xl mx-auto text-lg">Experience the construction pace and site quality through our latest raw footage from the field.</p>
+                        </div>
+                        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                            {[
+                                "/briston_images/WhatsApp Video 2026-05-12 at 13.57.35.mp4",
+                                "/briston_images/WhatsApp Video 2026-05-12 at 13.57.49.mp4",
+                                "/briston_images/WhatsApp Video 2026-05-12 at 14.12.56.mp4",
+                                "/briston_images/WhatsApp Video 2026-05-12 at 14.13.23.mp4"
+                            ].map((video, idx) => (
+                                <div key={idx} className="relative rounded-[2rem] overflow-hidden shadow-2xl bg-black aspect-[9/16] group">
+                                    <video
+                                        src={video}
+                                        className="w-full h-full object-cover transition-opacity duration-500"
+                                        controls
+                                        muted
+                                        playsInline
+                                    ></video>
+                                </div>
+                            ))}
+                        </div>
+                    </div>
+                </section>
+
+
+
+                {/* Actual Site Progress Gallery */}
+                <section className="section-space bg-white">
+                    <div className="container">
+                        <div className="sec-title text-center mb-16">
+                            <h6 className="bg-[#c4a676] text-white inline-block px-8 py-2.5 uppercase tracking-[0.4em] font-bold mb-8 text-[10px] md:text-xs rounded-full shadow-lg">
+                                SITE PROGRESS
+                            </h6>
+                            <h3 className="text-4xl md:text-6xl font-serif text-[#333] mb-6">Real Moments from the Ground</h3>
+                            <p className="text-gray-500 max-w-2xl mx-auto text-lg italic">Witness the transformation of Briston Residency in real-time.</p>
+                        </div>
+                        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                            {siteImages.map((src, idx) => (
+                                <div key={idx} className={`relative overflow-hidden rounded-3xl shadow-xl group cursor-pointer`}>
+                                    <img src={src} alt="Site Progress" className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" />
+                                    <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-center">
+                                        <div className="w-16 h-16 bg-white rounded-full flex items-center justify-center text-[#c4a676]">
+                                            <i className="fas fa-search-plus text-xl"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            ))}
+                        </div>
+                    </div>
+                </section>
+
+                {/* Amenities Section - Circular Icons */}
+                <section className="section-space-large bg-[#0a0a0a] text-white relative pt-0 pb-60">
+                    <div className="container text-center relative z-10">
+                        <h6 className="bg-[#c4a676] text-white inline-block px-8 py-2.5 uppercase tracking-[0.4em] font-bold mt-12 mb-8 text-[10px] md:text-xs rounded-full shadow-[0_10px_30px_rgba(196,166,118,0.3)] mt-3">
+                            WORLD-CLASS AMENITIES
+                        </h6>
+                        <h2 className="text-4xl md:text-7xl font-serif mt-12 mb-20 text-white leading-tight drop-shadow-[0_10px_30px_rgba(0,0,0,1)] tracking-wide">Experience the Extraordinary</h2>
+
+                        <div className="grid grid-cols-2 md:grid-cols-4 gap-y-12 md:gap-y-20 gap-x-4 md:gap-x-16">
+                            {amenities.map((item, idx) => (
+                                <div key={idx} className="flex flex-col items-center group">
+                                    <div className="w-32 h-32 md:w-64 md:h-64 rounded-full overflow-hidden mb-8 md:mb-12 border-[4px] md:border-[8px] border-[#222] transition-all duration-700 group-hover:border-[#c4a676] shadow-[0_30px_60px_rgba(0,0,0,0.6)] relative bg-[#1a1a1a]">
+                                        <img src={item.image} alt={item.name} className="w-full h-full object-cover transition-all duration-700 group-hover:opacity-60 group-hover:scale-110" />
+                                        <div className="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                                    </div>
+                                    <h4 className="text-xl md:text-2xl font-serif text-white group-hover:text-[#c4a676] transition-colors duration-300 tracking-wider drop-shadow-md">{item.name}</h4>
+                                    <div className="w-0 h-[1px] bg-[#c4a676] mt-4 group-hover:w-20 transition-all duration-500 shadow-lg"></div>
+                                </div>
+                            ))}
+                        </div>
+                    </div>
+                </section>
+
+
+
+                {/* Modal for Enquiry Form */}
+                {isModalOpen && (
+                    <div className="fixed inset-0 z-[9999] flex items-center justify-center p-4 md:p-8">
+                        <div className="fixed inset-0 bg-black/95 backdrop-blur-xl" onClick={() => setIsModalOpen(false)}></div>
+                        <div className="bg-white rounded-[2rem] md:rounded-[4rem] shadow-2xl overflow-y-auto max-h-[90vh] flex flex-col lg:flex-row max-w-6xl w-full relative z-10 animate-in fade-in zoom-in duration-300 scrollbar-hide">
+                            <button
+                                onClick={() => setIsModalOpen(false)}
+                                className="absolute top-4 right-4 md:top-10 md:right-10 w-10 h-10 md:w-12 md:h-12 rounded-full bg-black/5 hover:bg-black/10 flex items-center justify-center text-xl md:text-2xl transition-all z-20 text-gray-800"
+                            >
+                                <i className="fas fa-times"></i>
+                            </button>
+
+                            <div className="lg:w-1/3 p-8 md:p-16 bg-[#c4a676] text-white flex flex-col justify-center shrink-0">
+                                <h6 className="uppercase tracking-[0.3em] font-bold mb-4 text-[10px] opacity-80">CONTACT US</h6>
+                                <h3 className="text-2xl md:text-5xl font-serif mb-6 md:mb-8 leading-tight">Let's Find Your <br className="hidden md:block" /> Dream Home!</h3>
+                                <p className="opacity-80 mb-8 md:mb-12 text-sm leading-relaxed">Fill out the form and our luxury consultant will be in touch shortly to guide you through Briston Residency.</p>
+                                <div className="space-y-6 md:space-y-8">
+                                    <div className="flex items-center gap-4 md:gap-5">
+                                        <div className="w-8 h-8 md:w-10 md:h-10 rounded-full bg-white/20 flex items-center justify-center shrink-0">
+                                            <i className="fas fa-phone-alt text-xs md:text-sm"></i>
+                                        </div>
+                                        <span className="font-medium text-xs md:text-base">+91 72910 04132</span>
+                                    </div>
+                                    <div className="flex items-center gap-4 md:gap-5">
+                                        <div className="w-8 h-8 md:w-10 md:h-10 rounded-full bg-white/20 flex items-center justify-center shrink-0">
+                                            <i className="fas fa-envelope text-xs md:text-sm"></i>
+                                        </div>
+                                        <span className="font-medium text-xs md:text-base">sales@briston.co.in</span>
+                                    </div>
+                                    <div className="flex items-center gap-4 md:gap-5">
+                                        <div className="w-8 h-8 md:w-10 md:h-10 rounded-full bg-white/20 flex items-center justify-center shrink-0">
+                                            <i className="fas fa-globe text-xs md:text-sm"></i>
+                                        </div>
+                                        <span className="font-medium text-xs md:text-base">www.briston.co.in</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div className="lg:w-2/3 p-8 md:p-16 bg-white overflow-visible">
+                                <form className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
+                                    <div className="space-y-2">
+                                        <label className="text-[10px] uppercase tracking-widest font-bold text-gray-400 ml-1">First Name</label>
+                                        <input type="text" placeholder="e.g. John" className="w-full bg-gray-50 border border-gray-100 px-6 py-4 rounded-xl focus:ring-2 focus:ring-[#c4a676] focus:bg-white outline-none transition-all text-gray-800" />
+                                    </div>
+                                    <div className="space-y-2">
+                                        <label className="text-[10px] uppercase tracking-widest font-bold text-gray-400 ml-1">Last Name</label>
+                                        <input type="text" placeholder="e.g. Doe" className="w-full bg-gray-50 border border-gray-100 px-6 py-4 rounded-xl focus:ring-2 focus:ring-[#c4a676] focus:bg-white outline-none transition-all text-gray-800" />
+                                    </div>
+                                    <div className="space-y-2 md:col-span-2">
+                                        <label className="text-[10px] uppercase tracking-widest font-bold text-gray-400 ml-1">Email Address</label>
+                                        <input type="email" placeholder="john.doe@example.com" className="w-full bg-gray-50 border border-gray-100 px-6 py-4 rounded-xl focus:ring-2 focus:ring-[#c4a676] focus:bg-white outline-none transition-all text-gray-800" />
+                                    </div>
+                                    <div className="space-y-2 md:col-span-2">
+                                        <label className="text-[10px] uppercase tracking-widest font-bold text-gray-400 ml-1">Message</label>
+                                        <textarea placeholder="Tell us about your requirements..." className="w-full bg-gray-50 border border-gray-100 px-6 py-4 rounded-xl focus:ring-2 focus:ring-[#c4a676] focus:bg-white outline-none transition-all h-32 md:h-40 resize-none text-gray-800"></textarea>
+                                    </div>
+                                    <button className="bg-[#c4a676] text-white px-10 py-4 rounded-2xl text-lg font-serif hover:bg-[#b39565] transition-all md:col-span-2 shadow-xl shadow-[#c4a676]/20 transform hover:-translate-y-1">Submit Request</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                )}
+
+                <Footer />
+            </div>
+
+            <style jsx>{`
+        .font-serif { font-family: 'Playfair Display', serif; }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(8px);
+        }
+        .glass-card-light {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(4px);
+        }
+        .bw-btn {
+            transition: all 0.3s ease;
+        }
+        .bw-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .mt-3{
+            margin-top: 3rem !important;
+        }
+        .section-space{
+            padding-top: 80px;
+            padding-bottom: 120px;
+        }
+        .section-space-large{
+            padding-top: 120px;
+            padding-bottom: 120px;
+        }
+        @media (max-width: 768px) {
+            .section-space {
+                padding-top: 60px;
+                padding-bottom: 80px;
+            }
+            .section-space-large {
+                padding-top: 80px;
+                padding-bottom: 80px;
+            }
+        }
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+        .scrollbar-hide {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        @keyframes zoom-in {
+            from { opacity: 0; transform: scale(0.95) translateY(10px); }
+            to { opacity: 1; transform: scale(1) translateY(0); }
+        }
+        .animate-in {
+            animation: zoom-in 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+      `}</style>
+        </>
+    );
+}

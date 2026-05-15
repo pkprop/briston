@@ -32,58 +32,56 @@ export default function AboutSection() {
                     </div>
                 </div>
             </div>
-            <div className="about-two__funfact">
-                <ul className="about-two__funfact__list list-unstyled">
-                    <li className="about-two__funfact__item wow fadeInUp" data-wow-duration='1500ms' data-wow-delay='100ms'>
-                        <div className="about-two__funfact__card">
-                            <div className="about-two__funfact__card__icon">
-                                <i className="icon-buildings"></i>
+            <div className="about-two__funfact mt-5">
+                <div className="container">
+                    <ul className="list-unstyled grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <li className="wow fadeInUp" data-wow-duration='1500ms' data-wow-delay='100ms'>
+                            <div className="stat-card">
+                                <div className="stat-card__icon-box">
+                                    <i className="icon-buildings"></i>
+                                </div>
+                                <div className="stat-card__content">
+                                    <h3 className="stat-card__count count-box">
+                                        <span className="count-text" data-stop="2" data-speed="1500">2</span>
+                                        <span>k+</span>
+                                    </h3>
+                                    <p className="stat-card__text">Building Renovation</p>
+                                </div>
+                                <i className="icon-buildings stat-card__bg-icon"></i>
                             </div>
-                            <div className="about-two__funfact__card__content">
-                                <h3 className="about-two__funfact__card__count count-box">
-                                    <span className="count-text" data-stop="2" data-speed="1500">2</span>
-                                    <span>k+</span>
-                                </h3>
-                                <p className="about-two__funfact__card__text">Building Renovation</p>
+                        </li>
+                        <li className="wow fadeInUp" data-wow-duration='1500ms' data-wow-delay='300ms'>
+                            <div className="stat-card">
+                                <div className="stat-card__icon-box">
+                                    <i className="icon-support"></i>
+                                </div>
+                                <div className="stat-card__content">
+                                    <h3 className="stat-card__count count-box">
+                                        <span className="count-text" data-stop="3" data-speed="1500">3</span>
+                                        <span>k+</span>
+                                    </h3>
+                                    <p className="stat-card__text">Team Support</p>
+                                </div>
+                                <i className="icon-support stat-card__bg-icon"></i>
                             </div>
-                        </div>
-                    </li>
-                    <li className="about-two__funfact__item wow fadeInUp" data-wow-duration='1500ms' data-wow-delay='300ms'>
-                        <div className="about-two__funfact__card">
-                            <div className="about-two__funfact__card__icon">
-                                <i className="icon-support"></i>
+                        </li>
+                        <li className="wow fadeInUp" data-wow-duration='1500ms' data-wow-delay='500ms'>
+                            <div className="stat-card">
+                                <div className="stat-card__icon-box">
+                                    <i className="icon-trophy"></i>
+                                </div>
+                                <div className="stat-card__content">
+                                    <h3 className="stat-card__count count-box">
+                                        <span className="count-text" data-stop="2" data-speed="1500">2</span>
+                                        <span>k+</span>
+                                    </h3>
+                                    <p className="stat-card__text">Awards Won</p>
+                                </div>
+                                <i className="icon-trophy stat-card__bg-icon"></i>
                             </div>
-                            <div className="about-two__funfact__card__content">
-                                <h3 className="about-two__funfact__card__count count-box">
-                                    <span className="count-text" data-stop="3" data-speed="1500">3</span>
-                                    <span>k+</span>
-                                </h3>
-                                <p className="about-two__funfact__card__text">Team Support</p>
-                            </div>
-                        </div>
-                    </li>
-                    <li className="about-two__funfact__item wow fadeInUp" data-wow-duration='1500ms' data-wow-delay='500ms'>
-                        <div className="about-two__funfact__card">
-                            <div className="about-two__funfact__card__icon">
-                                <i className="icon-trophy"></i>
-                            </div>
-                            <div className="about-two__funfact__card__content">
-                                <h3 className="about-two__funfact__card__count count-box">
-                                    <span className="count-text" data-stop="2" data-speed="1500">2</span>
-                                    <span>k+</span>
-                                </h3>
-                                <p className="about-two__funfact__card__text">Awards Won</p>
-                            </div>
-                        </div>
-                    </li>
-
-                    {/* <!-- <li className="about-two__funfact__item about-two__funfact__item--two wow fadeInRight" data-wow-duration='1500ms' data-wow-delay='500ms'>
-                        <div className="house-solituions">
-                            <a href="about.html" className="house-solituions__icon"><i className="icon-arrow-up"></i></a>
-                            <img src="assets/images/shapes/text-round-1-1.png" alt="image">
-                        </div>
-                    </li> --> */}
-                </ul>
+                        </li>
+                    </ul>
+                </div>
             </div>
           
 

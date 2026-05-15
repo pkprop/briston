@@ -4393,14 +4393,7 @@ body.megamenu-popup-active .mobile-nav__content {
 }
 
 .contact-four__inner::after {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  height: 100%;
-  width: 322px;
-  background-color: #556277;
-  clip-path: polygon(0 0, 100% 0, 20% 50%, 100% 100%, 0 100%);
+  display: none;
 }
 
 @media (max-width: 991px) {

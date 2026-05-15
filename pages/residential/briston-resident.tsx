@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import Head from "next/head";
+import Link from "next/link";
 import Header from "../components/header";
 import Footer from "../components/footer";
 import { Swiper, SwiperSlide } from "swiper/react";
@@ -62,7 +63,7 @@ export default function BristonResident() {
                 <Header />
 
                 {/* Cinematic Video Background Section - Modern & Elegant Layout */}
-                <section className="relative w-full aspect-video min-h-[70vh] md:min-h-[60vh] max-h-[100vh] overflow-hidden flex items-center py-20">
+                <section className="relative w-full aspect-video min-h-[70vh] md:min-h-[85vh] max-h-[100vh] overflow-hidden flex items-center pt-32 pb-20">
                     <div className="absolute inset-0 z-0">
                         <video
                             src="/briston_images/WhatsApp Video 2026-05-12 at 14.15.56.mp4"
@@ -73,6 +74,8 @@ export default function BristonResident() {
                             className="w-full h-full object-cover"
                         ></video>
                         <div className="absolute inset-0 bg-gradient-to-r from-black/90 via-black/40 to-transparent md:bg-gradient-to-r md:from-black/90 md:via-black/50 md:to-transparent bg-black/60 md:bg-transparent"></div>
+                        {/* Bottom blend to transition into the next light-colored section */}
+                        {/* <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#f5f2ed] to-transparent"></div> */}
                     </div>
                     <div className="container relative z-10">
                         <div className="max-w-3xl wow fadeInLeft" data-wow-delay="200ms">
@@ -86,13 +89,41 @@ export default function BristonResident() {
                             </p>
                             <div className="flex flex-col sm:flex-row gap-4 md:gap-6">
                                 <button onClick={() => setIsModalOpen(true)} className="bg-white text-black px-10 py-4 rounded-full text-base font-bold hover:bg-[#c4a676] hover:text-white transition-all shadow-2xl w-full sm:w-auto">Enquire Now</button>
-                                <button className="flex items-center gap-4 text-white group w-full sm:w-auto justify-center sm:justify-start">
+                                {/* <button className="flex items-center gap-4 text-white group w-full sm:w-auto justify-center sm:justify-start">
                                     <div className="w-12 h-12 md:w-16 md:h-16 rounded-full border border-white/40 flex items-center justify-center backdrop-blur-md group-hover:bg-white group-hover:text-black transition-all shadow-xl">
                                         <i className="fas fa-play ml-1 text-sm md:text-base"></i>
                                     </div>
                                     <span className="font-bold tracking-widest text-xs md:text-sm uppercase drop-shadow-md">Watch Story</span>
-                                </button>
+                                </button> */}
                             </div>
+                        </div>
+                    </div>
+                </section>
+                {/* VR View Section - Enhanced Spacing and Blending */}
+                <section className="bg-[#f5f2ed] text-gray-900 relative overflow-hidden pt-24 pb-32">
+                    <div className="container px-4">
+                        <div className="sec-title text-center mb-20 wow fadeInUp">
+                            <h6 className="bg-[#c4a676] text-white inline-block px-8 py-2.5 uppercase tracking-[0.4em] font-bold mb-10 text-[10px] md:text-xs rounded-full shadow-lg">VIRTUAL TOUR</h6>
+                            <h2 className="text-4xl md:text-7xl font-serif mb-8 leading-tight">360° Immersive <br /> Experience</h2>
+                            <p className="text-gray-600 max-w-2xl mx-auto text-lg leading-relaxed mb-10">Step inside the future of luxury. Experience the precision engineering and architectural brilliance of Briston Residency through our high-definition virtual reality tour.</p>
+                            <div className="flex justify-center">
+                                <Link href="/residential/virtual-tour" className="!bg-[#c4a676] !text-white px-8 py-3.5 !rounded-full text-[10px] md:text-xs font-bold uppercase tracking-[0.3em] hover:!bg-black transition-all duration-500 shadow-lg flex items-center gap-3">
+                                    Launch 360° Tour <i className="fas fa-external-link-alt text-[10px]"></i>
+                                </Link>
+                            </div>
+                        </div>
+                    </div>
+                    <div className="w-full h-[70vh] md:h-[90vh] relative shadow-2xl wow fadeIn">
+                        <iframe
+                            src="https://www.asrdigi.com/briston/"
+                            className="w-full h-full border-none shadow-inner"
+                            allowFullScreen
+                            loading="lazy"
+                            title="Briston Residency VR Tour"
+                        ></iframe>
+                        <div className="absolute bottom-10 left-10 hidden md:flex items-center gap-4 bg-white/90 backdrop-blur-md px-6 py-3 rounded-full border border-black/5 shadow-xl pointer-events-none">
+                            <div className="w-2 h-2 rounded-full bg-red-500 animate-pulse"></div>
+                            <span className="text-[10px] uppercase tracking-widest font-bold text-gray-800">LIVE 360° VIEW</span>
                         </div>
                     </div>
                 </section>
@@ -143,29 +174,7 @@ export default function BristonResident() {
                     </Swiper>
                 </section>
 
-                {/* VR View Section */}
-                <section className="section-space bg-[#f5f2ed] text-gray-900 relative overflow-hidden pb-0">
-                    <div className="container px-4">
-                        <div className="sec-title text-center mb-20 wow fadeInUp">
-                            <h6 className="bg-[#c4a676] text-white inline-block px-8 py-2.5 uppercase tracking-[0.4em] font-bold mb-10 text-[10px] md:text-xs rounded-full shadow-lg">VIRTUAL TOUR</h6>
-                            <h2 className="text-4xl md:text-7xl font-serif mb-8 leading-tight">360° Immersive <br /> Experience</h2>
-                            <p className="text-gray-600 max-w-2xl mx-auto text-lg leading-relaxed mb-10">Step inside the future of luxury. Experience the precision engineering and architectural brilliance of Briston Residency through our high-definition virtual reality tour.</p>
-                        </div>
-                    </div>
-                    <div className="w-full h-[70vh] md:h-[90vh] relative shadow-2xl wow fadeIn">
-                        <iframe
-                            src="https://www.asrdigi.com/briston/"
-                            className="w-full h-full border-none"
-                            allowFullScreen
-                            loading="lazy"
-                            title="Briston Residency VR Tour"
-                        ></iframe>
-                        <div className="absolute bottom-10 left-10 hidden md:flex items-center gap-4 bg-white/80 backdrop-blur-md px-6 py-3 rounded-full border border-black/5 shadow-lg pointer-events-none">
-                            <div className="w-2 h-2 rounded-full bg-red-500 animate-pulse"></div>
-                            <span className="text-[10px] uppercase tracking-widest font-bold text-gray-800">LIVE 360° VIEW</span>
-                        </div>
-                    </div>
-                </section>
+
 
                 {/* Vision Section - Glassmorphism style */}
                 <section id="explore" className="section-space relative overflow-hidden bg-fixed" style={{ backgroundImage: 'url("/briston_images/WhatsApp Image 2026-05-12 at 13.56.39.jpeg")', backgroundSize: 'cover', backgroundPosition: 'center' }}>

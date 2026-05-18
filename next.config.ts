@@ -2,8 +2,8 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   /* config options here */
-  reactStrictMode: true,
   output: 'export',
+  reactStrictMode: true,
   images: { unoptimized: true },
   experimental: { optimizeCss: true },
   devIndicators: {
@@ -11,7 +11,5 @@ const nextConfig: NextConfig = {
   },
 
 };
-
-
 
 export default nextConfig;

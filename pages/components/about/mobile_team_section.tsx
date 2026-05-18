@@ -1,4 +1,4 @@
-import React,{useState,useEffect} from 'react';
+import React, { useState, useEffect } from 'react';
 export default function MobileTeamSection() {
     const founders = [
         {
@@ -24,24 +24,17 @@ export default function MobileTeamSection() {
         },
         {
             id: 4,
-            name: "Manish Gombar",
-            image: "/profile_images/Manish Gombar.png",
-            title: "Director & Chief Business Officer",
-            bio: "A seasoned business leader with a strong vision for growth and innovation, Manish Gombar plays a key role in driving Briston's business expansion and customer success. With deep market expertise and strategic leadership, he focuses on building strong partnerships, enhancing customer experiences, and creating new growth opportunities in the real estate sector. His dedication to organizational excellence and business intelligence ensures that Briston remains at the forefront of the luxury real estate market."
-        },
-        {
-            id: 5,
             name: "Ruby Nisha",
             image: "/profile_images/Rubi Nisha.png",
             title: "Vice President - Sales & Distribution",
             bio: "Ruby Nisha is a dynamic sales leader known for her expertise in client relationship management, business growth, and strategic sales planning. As Vice President - Sales & Distribution at Briston, she plays a key role in driving revenue growth, expanding market reach, and delivering exceptional customer experiences through strong leadership and market insight. Her focus on high-touch service and distribution efficiency is a cornerstone of the group's market presence."
         },
         {
-            id: 8,
-            name: "Amreek Singh",
-            image: "/profile_images/amreek.png",
-            title: "Director",
-            bio: "Amreek Singh is a Director at Briston India Private Limited, bringing extensive experience in construction management, land acquisition, and stakeholder relations. Known for his deep understanding of landowner values and real estate development, he plays a vital role in strengthening partnerships and ensuring quality-driven project execution. His practical expertise and commitment to transparency continue to contribute to the growth and credibility of Briston."
+            id: 5,
+            name: "Manish Gombar",
+            image: "/profile_images/Manish Gombar.png",
+            title: "Director & Chief Business Officer",
+            bio: "A seasoned business leader with a strong vision for growth and innovation, Manish Gombar plays a key role in driving Briston's business expansion and customer success. With deep market expertise and strategic leadership, he focuses on building strong partnerships, enhancing customer experiences, and creating new growth opportunities in the real estate sector. His dedication to organizational excellence and business intelligence ensures that Briston remains at the forefront of the luxury real estate market."
         }
     ];
 
@@ -64,7 +57,7 @@ export default function MobileTeamSection() {
                 <div className="space-y-6">
                     {founders.map((founder) => (
                         <div key={founder.id} className="bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100">
-                            <div 
+                            <div
                                 className="p-6 flex items-center gap-4"
                                 onClick={() => setActiveId(activeId === founder.id ? 0 : founder.id)}
                             >
@@ -79,12 +72,12 @@ export default function MobileTeamSection() {
                                     <i className="fas fa-chevron-down text-gray-400"></i>
                                 </div>
                             </div>
-                            
-                            <div 
+
+                            <div
                                 className={`overflow-hidden transition-all duration-500 ease-in-out ${activeId === founder.id ? 'max-h-[500px] opacity-100' : 'max-h-0 opacity-0'}`}
                             >
-                                <div className="px-6 pb-6 pt-0 border-t border-gray-50 mt-2">
-                                    <p className="text-gray-600 text-sm leading-relaxed pt-4">
+                                <div className="px-6 pb-6 pt-0 border-t border-gray-50">
+                                    <p className="text-gray-600 text-sm leading-relaxed text-justify">
                                         {founder.bio}
                                     </p>
                                 </div>

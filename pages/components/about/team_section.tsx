@@ -19,12 +19,12 @@ export default function TeamSection() {
             title: "Director",
             bio: "Rahul Shokeen is the Director of Briston India Private Limited, playing a pivotal role in driving the company's growth, vision, and success in the real estate industry. Known for his strategic leadership and commitment to excellence, he has contributed significantly to establishing Briston as a trusted name in residential and commercial real estate development. With extensive industry experience, Rahul Shokeen has successfully led projects that reflect innovation, modern architecture, and sustainable growth. His strong understanding of market trends, customer expectations, and investment opportunities enables the company to deliver premium, value-driven developments. Recognized for his customer-centric approach and professional integrity, Rahul believes in creating spaces that combine luxury, comfort, and functionality."
         },
-        {
-            name: "Amreek Singh",
-            image: "/profile_images/amreek.png",
-            title: "Director",
-            bio: "Amreek Singh is a Director at Briston India Private Limited, bringing extensive experience in construction management, land acquisition, and stakeholder relations. Known for his deep understanding of landowner values and real estate development, he plays a vital role in strengthening partnerships and ensuring quality-driven project execution. His practical expertise and commitment to transparency continue to contribute to the growth and credibility of Briston."
-        },
+        // {
+        //     name: "Amreek Singh",
+        //     image: "/profile_images/amreek.png",
+        //     title: "Director",
+        //     bio: "Amreek Singh is a Director at Briston India Private Limited, bringing extensive experience in construction management, land acquisition, and stakeholder relations. Known for his deep understanding of landowner values and real estate development, he plays a vital role in strengthening partnerships and ensuring quality-driven project execution. His practical expertise and commitment to transparency continue to contribute to the growth and credibility of Briston."
+        // },
         {
             name: "Ruby Nisha",
             image: "/profile_images/Rubi Nisha.png",
@@ -71,7 +71,7 @@ export default function TeamSection() {
                             <div className="lg:w-2/3 flex flex-col">
                                 <h6 className="text-[#c4a676] font-bold tracking-widest text-[10px] uppercase mb-2">{founder.title}</h6>
                                 <h3 className="text-2xl font-serif text-gray-900 mb-4">{founder.name}</h3>
-                                <p className="text-gray-600 text-sm leading-relaxed line-clamp-6 lg:line-clamp-none">
+                                <p className="text-gray-600 text-sm leading-relaxed line-clamp-6 lg:line-clamp-none text-justify">
                                     {founder.bio}
                                 </p>
                             </div>

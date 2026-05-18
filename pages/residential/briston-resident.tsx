@@ -174,10 +174,18 @@ export default function BristonResident() {
                     </Swiper>
                 </section>
 
-
+                {/* Section Divider - Clean Transition */}
+                <div className="relative h-4 md:h-8 bg-[#f5f2ed] overflow-hidden">
+                    <div className="absolute inset-0">
+                        <svg className="w-full h-full" viewBox="0 0 100 10" preserveAspectRatio="none">
+                            <path d="M0 10 C 25 0, 75 0, 100 10 L 100 0 L 0 0 Z" fill="#f5f2ed"/>
+                        </svg>
+                    </div>
+                </div>
 
                 {/* Vision Section - Glassmorphism style */}
-                <section id="explore" className="section-space relative overflow-hidden bg-fixed" style={{ backgroundImage: 'url("/briston_images/hill-vision-bg.png")', backgroundSize: 'cover', backgroundPosition: 'center' }}>
+                <section id="explore" className="relative overflow-hidden bg-fixed pt-20 md:pt-32 pb-24 md:pb-32" style={{ backgroundImage: 'url("/briston_images/hill-vision-bg.png")', backgroundSize: 'cover', backgroundPosition: 'center' }}>
+                    <div className="absolute inset-0 bg-gradient-to-b from-[#f5f2ed] via-transparent to-transparent h-32 top-0"></div>
                     <div className="container relative z-10">
                         <div className="text-center mb-16">
                             <h6 className="bg-[#c4a676] text-white inline-block px-8 py-2.5 uppercase tracking-[0.4em] font-bold mb-8 text-[10px] md:text-xs rounded-full shadow-lg">

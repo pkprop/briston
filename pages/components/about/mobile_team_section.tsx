@@ -16,6 +16,13 @@ export default function MobileTeamSection() {
             bio: "A dynamic entrepreneur and visionary leader, Chahana Gehlot brings over 14 years of experience in the real estate industry. With expertise in sales, marketing, strategy, and operations, she has played a key role in building strong customer relationships and high-performing teams. As the Managing Director of Briston Builder Firm, she is committed to delivering quality developments, driving innovation, and ensuring customer satisfaction through transparency, trust, and excellence. Her leadership and deep understanding of market trends continue to contribute to the firm's growth and success."
         },
         {
+            id: 5,
+            name: "Manish Gombar",
+            image: "/profile_images/Manish Gombar.png",
+            title: "Director & Chief Business Officer",
+            bio: "A seasoned business leader with a strong vision for growth and innovation, Manish Gombar plays a key role in driving Briston's business expansion and customer success. With deep market expertise and strategic leadership, he focuses on building strong partnerships, enhancing customer experiences, and creating new growth opportunities in the real estate sector. His dedication to organizational excellence and business intelligence ensures that Briston remains at the forefront of the luxury real estate market."
+        },
+        {
             id: 3,
             name: "Rahul Shokeen",
             image: "/profile_images/Rahul.jpeg",
@@ -28,13 +35,6 @@ export default function MobileTeamSection() {
             image: "/profile_images/Rubi Nisha.png",
             title: "Vice President - Sales & Distribution",
             bio: "Ruby Nisha is a dynamic sales leader known for her expertise in client relationship management, business growth, and strategic sales planning. As Vice President - Sales & Distribution at Briston, she plays a key role in driving revenue growth, expanding market reach, and delivering exceptional customer experiences through strong leadership and market insight. Her focus on high-touch service and distribution efficiency is a cornerstone of the group's market presence."
-        },
-        {
-            id: 5,
-            name: "Manish Gombar",
-            image: "/profile_images/Manish Gombar.png",
-            title: "Director & Chief Business Officer",
-            bio: "A seasoned business leader with a strong vision for growth and innovation, Manish Gombar plays a key role in driving Briston's business expansion and customer success. With deep market expertise and strategic leadership, he focuses on building strong partnerships, enhancing customer experiences, and creating new growth opportunities in the real estate sector. His dedication to organizational excellence and business intelligence ensures that Briston remains at the forefront of the luxury real estate market."
         }
     ];
 

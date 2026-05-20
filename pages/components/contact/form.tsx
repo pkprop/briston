@@ -47,28 +47,29 @@ export default function Form() {
         <div className="container">
           <div className="contact-four__inner">
             <div className="row gutter-y-30">
-              <div className="col-lg-4">
-                <div className="contact-sidebar bg-[#f4f5f7] p-4 rounded-3xl h-100">
-                  <div className="sec-title text-start mb-4">
-                    <h6 className="sec-title__tagline text-[#710404]">Contact Details</h6>
-                    <h3 className="sec-title__title" style={{ fontSize: "24px" }}>
-                      Get In Touch
-                    </h3>
-                  </div>
-                  <ul className="list-unstyled space-y-4">
-                    <li className="d-flex align-items-start">
+              <div className="col-lg-5">
+                <div className="sec-title text-start mb-4">
+                  <h6 className="sec-title__tagline text-[#710404]">Contact Details</h6>
+                  <h3 className="sec-title__title" style={{ fontSize: "24px" }}>
+                    Get In Touch
+                  </h3>
+                </div>
+                <div className="row g-4">
+                  {/* Card 1: Corporate Office - Full Width */}
+                  <div className="col-12">
+                    <div className="contact-card bg-[#f4f5f7] p-4 rounded-3xl d-flex align-items-start shadow-sm transition-all duration-300 hover:shadow-md hover:-translate-y-1">
                       <div
                         className="icon-box"
                         style={{
-                          width: "40px",
-                          height: "40px",
+                          width: "48px",
+                          height: "48px",
                           borderRadius: "50%",
                           backgroundColor: "#710404",
                           color: "white",
                           display: "flex",
                           alignItems: "center",
                           justifyContent: "center",
-                          fontSize: "16px",
+                          fontSize: "18px",
                           flexShrink: 0,
                         }}
                       >
@@ -87,20 +88,24 @@ export default function Form() {
                           New Delhi, India
                         </p>
                       </div>
-                    </li>
-                    <li className="d-flex align-items-start mt-4">
+                    </div>
+                  </div>
+
+                  {/* Card 2: Email Address - Half Width */}
+                  <div className="col-md-6 col-12">
+                    <div className="contact-card bg-[#f4f5f7] p-4 rounded-3xl d-flex align-items-start shadow-sm transition-all duration-300 hover:shadow-md hover:-translate-y-1 h-100">
                       <div
                         className="icon-box"
                         style={{
-                          width: "40px",
-                          height: "40px",
+                          width: "48px",
+                          height: "48px",
                           borderRadius: "50%",
                           backgroundColor: "#710404",
                           color: "white",
                           display: "flex",
                           alignItems: "center",
                           justifyContent: "center",
-                          fontSize: "16px",
+                          fontSize: "18px",
                           flexShrink: 0,
                         }}
                       >
@@ -115,25 +120,29 @@ export default function Form() {
                         </h4>
                         <a
                           href="mailto:info@briston.co.in"
-                          className="text-gray-600 text-sm"
+                          className="text-gray-600 text-sm break-all"
                         >
                           info@briston.co.in
                         </a>
                       </div>
-                    </li>
-                    <li className="d-flex align-items-start mt-4">
+                    </div>
+                  </div>
+
+                  {/* Card 3: Phone Number - Half Width */}
+                  <div className="col-md-6 col-12">
+                    <div className="contact-card bg-[#f4f5f7] p-4 rounded-3xl d-flex align-items-start shadow-sm transition-all duration-300 hover:shadow-md hover:-translate-y-1 h-100">
                       <div
                         className="icon-box"
                         style={{
-                          width: "40px",
-                          height: "40px",
+                          width: "48px",
+                          height: "48px",
                           borderRadius: "50%",
                           backgroundColor: "#710404",
                           color: "white",
                           display: "flex",
                           alignItems: "center",
                           justifyContent: "center",
-                          fontSize: "16px",
+                          fontSize: "18px",
                           flexShrink: 0,
                         }}
                       >
@@ -150,11 +159,11 @@ export default function Form() {
                           +91 9871354814
                         </a>
                       </div>
-                    </li>
-                  </ul>
+                    </div>
+                  </div>
                 </div>
               </div>
-              <div className="col-lg-8">
+              <div className="col-lg-7">
                 <div className="contact-four__form">
                   <div className="sec-title text-start">
                     <div className="sec-title__top justify-content-start">

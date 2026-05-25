@@ -53,31 +53,31 @@ export default function Header() {
                                 </Link>
                             </div>
                             <div className="main-header__middle">
-                                <nav id="nav" className="main-header__nav main-menu">
-                                    <ul className="main-menu__list">
+                                <nav id="nav" className="main-header__nav main-menu font-display uppercase tracking-tight font-bold text-lg">
+                                    <ul className="main-menu__list flex gap-8">
                                         <li className={pathname === "/" ? "current" : ""}>
-                                            <Link href="/">Home</Link>
+                                            <Link href="/" className="hover:text-brand-primary transition-colors">Home</Link>
                                         </li>
                                         <li className={`dropdown ${pathname === "/residential" || pathname.startsWith("/residential/") ? "current" : ""}`}>
-                                            <Link href="/residential">Residential</Link>
-                                            <ul>
-                                                <li><Link href="/residential/briston-resident">Briston Hill View</Link></li>
+                                            <Link href="/residential" className="hover:text-brand-primary transition-colors">Residential</Link>
+                                            <ul className="bg-background border-2 border-foreground shadow-2xl">
+                                                <li><Link href="/residential/briston-resident" className="hover:bg-brand-primary hover:text-white">Briston Hill View</Link></li>
                                             </ul>
                                         </li>
                                         <li className={pathname === "/commercial" ? "current" : ""}>
-                                            <Link href="/commercial">Commercial</Link>
+                                            <Link href="/commercial" className="hover:text-brand-primary transition-colors">Commercial</Link>
                                         </li>
                                         <li className={pathname === "/retail" ? "current" : ""}>
-                                            <Link href="/retail">Retail</Link>
+                                            <Link href="/retail" className="hover:text-brand-primary transition-colors">Retail</Link>
                                         </li>
                                         <li className={pathname === "/township" ? "current" : ""}>
-                                            <Link href="/township">Township</Link>
+                                            <Link href="/township" className="hover:text-brand-primary transition-colors">Township</Link>
                                         </li>
                                         <li className={pathname === "/about-us" ? "current" : ""}>
-                                            <Link href="/about-us">About Us</Link>
+                                            <Link href="/about-us" className="hover:text-brand-primary transition-colors">About Us</Link>
                                         </li>
                                         <li className={pathname === "/contact-us" ? "current" : ""}>
-                                            <Link href="/contact-us">Contact Us</Link>
+                                            <Link href="/contact-us" className="hover:text-brand-primary transition-colors">Contact Us</Link>
                                         </li>
                                     </ul>
                                 </nav>

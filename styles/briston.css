@@ -10702,9 +10702,9 @@ body.megamenu-popup-active .mobile-nav__content {
 .home-services-box {
   position: relative;
   z-index: 9;
-  margin-top: -100px;
+  margin-top: 0;
   background-color: var(--zoomvilla-white, #FFFFFF) !important;
-  border-radius: 40px 40px 0 0;
+  border-radius: 0 0;
   box-shadow: 0 -15px 35px rgba(0, 0, 0, 0.05);
 }
 

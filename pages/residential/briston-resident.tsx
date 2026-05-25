@@ -40,6 +40,44 @@ const siteImages = [
     "/briston_images/WhatsApp Image 2026-05-12 at 13.57.05.jpeg",
 ];
 
+const nearLocations = [
+    {
+        image: "/briston_images/near_1.jpeg",
+        title: "Japanese Corporation Magnet",
+        desc: "After MNCs like Suzuki, more Japanese giants are arriving. Strategically located near major MNC hubs like Suzuki."
+    },
+    {
+        image: "/briston_images/near_2.jpeg",
+        title: "Tourism Hotspot",
+        desc: "Fort, Tiger Reserve. A thriving tourism hotspot with proximity to forts and tiger reserves."
+    },
+    {
+        image: "/briston_images/near_3.jpeg",
+        title: "Educational Hubs",
+        desc: "Surrounded by premium educational institutes and universities offering world-class facilities."
+    },
+    {
+        image: "/briston_images/near_4.jpeg",
+        title: "Healthcare Centers",
+        desc: "Close proximity to top-tier multi-specialty hospitals and healthcare infrastructure."
+    },
+    {
+        image: "/briston_images/near_5.jpeg",
+        title: "Seamless Connectivity",
+        desc: "Excellent connectivity to major highways, expressways, and upcoming transit corridors."
+    },
+    {
+        image: "/briston_images/near_6.jpeg",
+        title: "Retail & Entertainment",
+        desc: "Minutes away from premium shopping malls, multiplexes, and vibrant entertainment zones."
+    },
+    {
+        image: "/briston_images/near_7.jpeg",
+        title: "Lush Green Surroundings",
+        desc: "Wake up to breathtaking views of pristine nature and expansive green landscapes."
+    }
+];
+
 export default function BristonResident() {
     const [isModalOpen, setIsModalOpen] = useState(false);
 
@@ -244,26 +282,68 @@ export default function BristonResident() {
                     </div>
                 </section>
 
+
+
                 {/* Strategic Location Section */}
                 <section className="section-space bg-[#f5f2ed]">
                     <div className="container">
-                        <div className="row g-8">
-                            <div className="col-lg-6 wow fadeInLeft">
-                                <div className="relative rounded-[3rem] overflow-hidden shadow-2xl group">
-                                    <img src="/briston_images/WhatsApp Image 2026-05-12 at 14.13.30.jpeg" alt="Japanese Corporation Magnet" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
-                                    <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent flex items-end p-12">
-                                        <p className="text-white text-lg font-medium">Strategically located near major MNC hubs like Suzuki.</p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div className="col-lg-6 wow fadeInRight">
-                                <div className="relative rounded-[3rem] overflow-hidden shadow-2xl group">
-                                    <img src="/briston_images/WhatsApp Image 2026-05-12 at 14.13.31.jpeg" alt="Tourism Hotspot" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
-                                    <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent flex items-end p-12">
-                                        <p className="text-white text-lg font-medium">A thriving tourism hotspot with proximity to forts and tiger reserves.</p>
-                                    </div>
-                                </div>
-                            </div>
+                        <div className="sec-title text-center mb-16 wow fadeInUp">
+                            <h6 className="bg-[#c4a676] text-white inline-block px-8 py-2.5 uppercase tracking-[0.4em] font-bold mb-8 text-[10px] md:text-xs rounded-full shadow-lg">
+                                NEIGHBORHOOD
+                            </h6>
+                            <h3 className="text-4xl md:text-6xl font-serif text-[#333]">Strategic Location</h3>
+                        </div>
+                        <div className="px-4 md:px-8">
+                            <Swiper
+                                modules={[Navigation, Pagination, Autoplay]}
+                                navigation
+                                pagination={{ clickable: true }}
+                                autoplay={{ delay: 3000, disableOnInteraction: false }}
+                                spaceBetween={30}
+                                slidesPerView={1}
+                                breakpoints={{
+                                    768: {
+                                        slidesPerView: 2,
+                                    }
+                                }}
+                                className="w-full pb-16"
+                            >
+                                {nearLocations.map((loc, idx) => (
+                                    <SwiperSlide key={idx}>
+                                        <div className="relative rounded-[3rem] overflow-hidden shadow-2xl group h-[500px] md:h-[600px] flex flex-col">
+                                            <div className="relative flex-grow overflow-hidden">
+                                                <img src={loc.image} alt={loc.title} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+                                                
+                                                {/* Top Right Logo Placeholder */}
+                                                {/* <div className="absolute top-8 right-8 z-20">
+                                                    <img src="/images/logo.png" alt="Briston" className="h-10 md:h-14 object-contain filter drop-shadow-[0_2px_4px_rgba(0,0,0,0.5)]" />
+                                                </div> */}
+                                                
+                                                {/* Dark Gradient Overlay */}
+                                                {/* <div className="absolute inset-0 bg-gradient-to-t from-[#1a1a1a] via-black/40 to-transparent z-10 flex flex-col justify-end p-8 md:p-12 pb-6">
+                                                    <h3 className="text-4xl md:text-[3.5rem] font-serif text-[#e4ce9d] drop-shadow-lg mb-4 leading-[1.1] max-w-[90%] font-medium">
+                                                        {loc.title.split(' ').map((word, i, arr) => (
+                                                            <span key={i}>
+                                                                {word}
+                                                                {i === 0 && arr.length > 2 && <br/>}
+                                                                {i !== 0 && i !== arr.length - 1 && ' '}
+                                                            </span>
+                                                        ))}
+                                                    </h3>
+                                                    <p className="text-[#d1d1d1] text-sm md:text-base leading-relaxed drop-shadow-md">
+                                                        {loc.desc}
+                                                    </p>
+                                                </div> */}
+                                            </div>
+                                            
+                                            {/* Bottom Bar */}
+                                            {/* <div className="bg-[#8a724e] py-4 px-4 text-center text-black font-semibold text-[10px] md:text-[13px] tracking-wide shrink-0">
+                                                Call for more info: <i className="fab fa-whatsapp mx-1 text-black"></i> +91 72910 04132 <span className="mx-2 opacity-50">|</span> <i className="fas fa-globe mx-1 text-black"></i> www.briston.co.in
+                                            </div> */}
+                                        </div>
+                                    </SwiperSlide>
+                                ))}
+                            </Swiper>
                         </div>
                     </div>
                 </section>
@@ -326,23 +406,24 @@ export default function BristonResident() {
                     </div>
                 </section>
 
-                {/* Amenities Section - Circular Icons */}
-                <section className="section-space-large bg-[#0a0a0a] text-white relative pt-0 pb-60">
-                    <div className="container text-center relative z-10">
-                        <h6 className="bg-[#c4a676] text-white inline-block px-8 py-2.5 uppercase tracking-[0.4em] font-bold mt-12 mb-8 text-[10px] md:text-xs rounded-full shadow-[0_10px_30px_rgba(196,166,118,0.3)] mt-3">
-                            WORLD-CLASS AMENITIES
-                        </h6>
-                        <h2 className="text-4xl md:text-7xl font-serif mt-12 mb-20 text-white leading-tight drop-shadow-[0_10px_30px_rgba(0,0,0,1)] tracking-wide">Experience the Extraordinary</h2>
-
-                        <div className="grid grid-cols-2 md:grid-cols-4 gap-y-12 md:gap-y-20 gap-x-4 md:gap-x-16">
+                {/* Amenities Section */}
+                <section className="section-space bg-[#f5f2ed]">
+                    <div className="container">
+                        <div className="sec-title text-center mb-16">
+                            <h6 className="bg-[#c4a676] text-white inline-block px-8 py-2.5 uppercase tracking-[0.4em] font-bold mb-8 text-[10px] md:text-xs rounded-full shadow-lg">
+                                WORLD-CLASS AMENITIES
+                            </h6>
+                            <h2 className="text-4xl md:text-6xl font-serif text-[#333] mb-6">Experience the Extraordinary</h2>
+                        </div>
+                        <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
                             {amenities.map((item, idx) => (
-                                <div key={idx} className="flex flex-col items-center group">
-                                    <div className="w-32 h-32 md:w-64 md:h-64 rounded-full overflow-hidden mb-8 md:mb-12 border-[4px] md:border-[8px] border-[#222] transition-all duration-700 group-hover:border-[#c4a676] shadow-[0_30px_60px_rgba(0,0,0,0.6)] relative bg-[#1a1a1a]">
-                                        <img src={item.image} alt={item.name} className="w-full h-full object-cover transition-all duration-700 group-hover:opacity-60 group-hover:scale-110" />
-                                        <div className="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                                <div key={idx} className="group relative rounded-3xl overflow-hidden shadow-xl aspect-square">
+                                    <img src={item.image} alt={item.name} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+                                    <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent"></div>
+                                    <div className="absolute inset-x-0 bottom-0 p-6 translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                                        <div className="w-8 h-1 bg-[#c4a676] mb-4 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                                        <h4 className="text-xl md:text-2xl font-medium text-white">{item.name}</h4>
                                     </div>
-                                    <h4 className="text-xl md:text-2xl font-serif text-white group-hover:text-[#c4a676] transition-colors duration-300 tracking-wider drop-shadow-md">{item.name}</h4>
-                                    <div className="w-0 h-[1px] bg-[#c4a676] mt-4 group-hover:w-20 transition-all duration-500 shadow-lg"></div>
                                 </div>
                             ))}
                         </div>

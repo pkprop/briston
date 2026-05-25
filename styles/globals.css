@@ -1,42 +1,64 @@
 @import "tailwindcss";
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-brand-primary: oklch(45% 0.15 20); /* Deep crimson */
+  --color-brand-secondary: oklch(25% 0.05 250); /* Slate blue-black */
+  --color-background: oklch(98% 0.01 250);
+  --color-foreground: oklch(10% 0.01 250);
+  
+  --font-display: var(--font-saira);
+  --font-sans: var(--font-figtree);
+  --font-mono: var(--font-readex-pro);
+
+  --ease-architectural: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-snappy: cubic-bezier(0.175, 0.885, 0.32, 1.275);
 }
 
-:root[data-theme="light"] {
-  --background: #ffffff;
-  --foreground: #171717;
+:root {
+  --background: oklch(98% 0.01 250);
+  --foreground: oklch(10% 0.01 250);
+  
+  /* Spacing Scale - Fluid */
+  --space-xs: clamp(0.5rem, 0.5vw, 0.75rem);
+  --space-sm: clamp(1rem, 1vw, 1.5rem);
+  --space-md: clamp(1.5rem, 2vw, 2rem);
+  --space-lg: clamp(2rem, 4vw, 4rem);
+  --space-xl: clamp(4rem, 8vw, 8rem);
+  --space-2xl: clamp(6rem, 12vw, 12rem);
 }
 
 :root[data-theme="dark"] {
-  --background: #1a1a1a;
-  --foreground: #ededed;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --background: oklch(15% 0.02 250);
+  --foreground: oklch(98% 0.01 250);
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  :root:not([data-theme="light"]) {
+    --background: oklch(15% 0.02 250);
+    --foreground: oklch(98% 0.01 250);
   }
 }
 
 body {
-  /* background: var(--background); */
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-figtree), sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
 }
+
+h1, h2, h3, h4, h5, h6, .font-display {
+  font-family: var(--font-saira), sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+/* Bold Impeccable Utility Classes */
+.bg-brand-primary { background-color: var(--color-brand-primary); }
+.text-brand-primary { color: var(--color-brand-primary); }
+
 .box-img-1{
   height: 150px !important;
 }
@@ -44,31 +66,31 @@ body {
 /* Dynamic Header per Theme */
 [data-theme='light'] .main-header,
 [data-theme='light'] .sticky-header--cloned {
-  background: linear-gradient(135deg, #710404 0%, #4a0202 100%) !important;
-  box-shadow: 0 10px 30px -10px rgba(113, 4, 4, 0.5) !important;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  background: var(--background) !important;
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.1) !important;
+  border-bottom: 2px solid var(--foreground);
 }
 
 [data-theme='light'] .main-menu__list > li > a {
-  color: #ffffff !important;
-  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  color: var(--foreground) !important;
+  text-shadow: none;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
 }
 
 [data-theme='light'] .main-menu__list > li > a::before,
 [data-theme='light'] .main-menu__list > li > a::after {
-  background-color: #ffffff !important;
-  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  background-color: var(--foreground) !important;
 }
 
 [data-theme='light'] .theme-toggle i,
 [data-theme='light'] .main-header__laptop-menu i {
-  color: #ffffff !important;
-  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  color: var(--foreground) !important;
 }
 
 [data-theme='light'] .mobile-nav__toggler span {
-  background-color: #ffffff !important;
-  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  background-color: var(--foreground) !important;
 }
 
 /* Smooth transitions for theme switching */
@@ -78,44 +100,44 @@ body {
 .theme-toggle i, 
 .mobile-nav__toggler span,
 .main-header__laptop-menu i {
-  transition: all 0.3s ease-in-out !important;
+  transition: all 0.4s var(--ease-architectural) !important;
 }
 
-/* Category Area Hover Effects */
+/* Category Area Hover Effects (Bolder) */
 .catagory-card {
-  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  transition: all 0.5s var(--ease-snappy);
   cursor: pointer;
-  background-color: #f4f5f6;
-  border: 1px solid transparent;
+  background-color: oklch(96% 0.01 250);
+  border: 2px solid transparent;
 }
 
 .catagory-card:hover {
-  transform: translateY(-8px);
-  background-color: #ffffff;
-  box-shadow: 0 15px 30px rgba(113, 4, 4, 0.1) !important;
-  border-color: rgba(113, 4, 4, 0.1);
+  transform: translateY(-8px) scale(1.02);
+  background-color: var(--background);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25) !important;
+  border-color: var(--color-brand-primary);
 }
 
 .catagory-card .catagory-icon-ring {
   width: 80px;
   height: 80px;
-  border: 6px solid transparent;
-  border-left-color: #710404;
-  border-bottom-color: #710404;
+  border: 8px solid transparent;
+  border-left-color: var(--color-brand-primary);
+  border-bottom-color: var(--color-brand-primary);
   transform: rotate(45deg);
-  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
-  transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  transition: transform 0.6s var(--ease-architectural);
 }
 
 .catagory-card:hover .catagory-icon-ring {
   transform: rotate(225deg);
+  border-width: 10px;
 }
 
 .catagory-card .catagory-icon-inner {
   transform: rotate(-45deg);
-  transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  transition: transform 0.6s var(--ease-architectural);
 }
 
 .catagory-card:hover .catagory-icon-inner {
-  transform: rotate(-225deg);
+  transform: rotate(-225deg) scale(1.1);
 }

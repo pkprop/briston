@@ -9,6 +9,23 @@
 !.yarn/plugins
 !.yarn/releases
 !.yarn/versions
+./yarn.lock
+/.agents
+/.codex
+/.claude
+/.claude-plugin
+/.cursor
+/.gemini
+/.github
+/.impeccable
+/.kiro
+/.opencode
+/.pi
+/.qoder
+/.rovodev
+/.trae
+/.trae-cn
+/skill
 
 # testing
 /coverage
@@ -39,3 +56,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# AI
+STYLE.md
+PRODUCT.md
+DEVELOP.md
+AGENTS.md
+DESIGN.md
+CLAUDE.md
